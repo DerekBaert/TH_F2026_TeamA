@@ -12,7 +12,7 @@ func SceneSwitch():
 		4:
 			get_tree().change_scene_to_file("res://Minigames!/button_mash.tscn")
 		5:
-			get_tree().change_scene_to_file("res://space_mash.tscn")
+			get_tree().change_scene_to_file("res://CHALMERS' MINIGAME #4/tireGame.tscn")
 		_:
 			pass
 pass
