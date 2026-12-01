@@ -6,6 +6,7 @@ extends CharacterBody2D
 @export var gravity: int = speed * 8
 @onready var animations: AnimatedSprite2D = $AnimatedSprite2D
 signal hit
+var Win: bool = true
 
 enum State{IDLE, WALK, JUMP, DOWN, Squished}
 var current_state: State = State.IDLE
@@ -72,6 +73,8 @@ func _on_area_2d_body_entered(body: Node2D) -> void: #add defeat thing
 	if body.is_in_group("Trash"):
 		hit.emit()
 		current_state = State.Squished 
+		Win = false
+		print(Win)
 
 
 func _on_hit() -> void:

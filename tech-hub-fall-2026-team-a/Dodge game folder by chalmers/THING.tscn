@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://jo43amv54y4g"]
 
 [ext_resource type="PackedScene" uid="uid://ovlx30wpjsle" path="res://Dodge game folder by chalmers/dodgeraccoon.tscn" id="2_epypp"]
-[ext_resource type="PackedScene" uid="uid://bso7lejyybem4" path="res://Dodge game folder by chalmers/land.tscn" id="3_cti10"]
+[ext_resource type="PackedScene" uid="uid://bkha484qymv8c" path="res://Dodge game folder by chalmers/land.tscn" id="3_cti10"]
 [ext_resource type="PackedScene" uid="uid://ccya6kn8b0jmr" path="res://Dodge game folder by chalmers/fallinggarbage.tscn" id="4_0hol4"]
+[ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="4_mgvbg"]
 
 [sub_resource type="GDScript" id="GDScript_epypp"]
 script/source = "extends Node
@@ -56,39 +57,38 @@ func _on_player_hit() -> void:
 	print(\"Player got hit\")
 "
 
+[sub_resource type="Curve2D" id="Curve2D_mgvbg"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -523, 0, 0, 0, 0, 0, 660, -8)
+}
+point_count = 2
+
 [node name="Main microgame" type="Node2D" unique_id=1186444040]
 script = SubResource("GDScript_epypp")
-
-[node name="Mob" parent="." unique_id=323349407 instance=ExtResource("4_0hol4")]
-position = Vector2(-94, -358)
-disable_mode = 1
-collision_mask = 1
-
-[node name="Mob2" parent="." unique_id=1764495173 instance=ExtResource("4_0hol4")]
-position = Vector2(-271, -351)
-disable_mode = 1
-collision_mask = 1
-
-[node name="Mob3" parent="." unique_id=479433716 instance=ExtResource("4_0hol4")]
-position = Vector2(137, -358)
-disable_mode = 1
-collision_mask = 1
-
-[node name="Mob4" parent="." unique_id=198716036 instance=ExtResource("4_0hol4")]
-position = Vector2(290, -352)
-collision_mask = 1
 
 [node name="Node2D" parent="." unique_id=430544565 instance=ExtResource("3_cti10")]
 position = Vector2(76, 958)
 scale = Vector2(1.5600014, 1)
 
+[node name="MobPath" type="Path2D" parent="." unique_id=1088918566]
+position = Vector2(899.8064, 29)
+scale = Vector2(1.3896873, 1)
+curve = SubResource("Curve2D_mgvbg")
+
+[node name="MobSpawnLocation" type="PathFollow2D" parent="MobPath" unique_id=55527931]
+position = Vector2(659.99994, -8)
+rotation = -0.006762365
+progress = 1183.0267
+
 [node name="Node2D2" parent="." unique_id=603843382 instance=ExtResource("3_cti10")]
-position = Vector2(16, -54)
+position = Vector2(-39, -1155.0001)
 rotation = 1.5853796
+scale = Vector2(1.8481498, 1.1084605)
 
 [node name="Node2D3" parent="." unique_id=623883196 instance=ExtResource("3_cti10")]
-position = Vector2(1974.0001, -55)
+position = Vector2(2108.0002, -1107)
 rotation = 1.5767611
+scale = Vector2(1.8481498, 1.1084605)
 
 [node name="Player" parent="." unique_id=588413158 instance=ExtResource("2_epypp")]
 position = Vector2(909, 582)
@@ -99,24 +99,30 @@ scale = Vector2(0.3, 0.3)
 [node name="Camera2D" type="Camera2D" parent="." unique_id=426400365]
 position = Vector2(963, 502)
 
-[node name="Mob5" parent="." unique_id=579203569 instance=ExtResource("4_0hol4")]
-position = Vector2(815, 190)
+[node name="Mob" parent="." unique_id=323349407 instance=ExtResource("4_0hol4")]
+position = Vector2(881, 57)
 disable_mode = 1
 collision_mask = 1
 
-[node name="Mob6" parent="." unique_id=417200297 instance=ExtResource("4_0hol4")]
-position = Vector2(638, 197)
+[node name="Mob2" parent="." unique_id=1764495173 instance=ExtResource("4_0hol4")]
+position = Vector2(722, 71)
 disable_mode = 1
 collision_mask = 1
 
-[node name="Mob7" parent="." unique_id=1006820548 instance=ExtResource("4_0hol4")]
-position = Vector2(1046, 190)
+[node name="Mob3" parent="." unique_id=479433716 instance=ExtResource("4_0hol4")]
+position = Vector2(1186, 45)
 disable_mode = 1
 collision_mask = 1
 
-[node name="Mob8" parent="." unique_id=874934788 instance=ExtResource("4_0hol4")]
-position = Vector2(1199, 196)
+[node name="Mob4" parent="." unique_id=198716036 instance=ExtResource("4_0hol4")]
+position = Vector2(1012, 51)
 collision_mask = 1
+
+[node name="Timer" parent="." unique_id=235282551 instance=ExtResource("4_mgvbg")]
+offset_left = 118.0
+offset_top = 885.0
+offset_right = 118.0
+offset_bottom = 885.0
 
 [connection signal="hit" from="Player" to="." method="_on_player_hit"]
 [connection signal="timeout" from="MobTimer" to="." method="_on_mob_timer_timeout"]
