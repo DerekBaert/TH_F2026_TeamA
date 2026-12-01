@@ -70,7 +70,7 @@ position = Vector2(333, 808.00006)
 scale = Vector2(0.775, 0.775)
 
 [node name="Bed" parent="." unique_id=45186695 instance=ExtResource("5_t2u54")]
-position = Vector2(1529, 196)
+position = Vector2(1531, 196)
 
 [node name="Platform5" parent="." unique_id=792226513 instance=ExtResource("2_wbv6k")]
 position = Vector2(1666.9999, 663.00006)
@@ -111,5 +111,6 @@ wait_time = 7.33
 one_shot = true
 autostart = true
 
+[connection signal="Win" from="Bed" to="." method="_on_bed_win"]
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="TimerEnded"]
 [connection signal="timeout" from="Move" to="." method="_on_time_timeout"]

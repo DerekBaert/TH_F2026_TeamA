@@ -12,3 +12,10 @@ func _physics_process(delta):
 		animation.play("BuffIdle")
 		
 	
+
+
+func _on_button_pressed() -> void:
+	animation.play("Lifting")
+	if animation.current_animation != "Lifting":
+		animation.play("BuffIdle")
+	pass # Replace with function body.

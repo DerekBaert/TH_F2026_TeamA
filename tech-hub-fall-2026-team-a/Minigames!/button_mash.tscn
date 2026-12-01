@@ -61,3 +61,4 @@ scale = Vector2(0.3, 0.3)
 
 [connection signal="timerEnded" from="Timer" to="." method="_on_timer_timer_ended"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button" to="BuffRaccoon" method="_on_button_pressed"]
