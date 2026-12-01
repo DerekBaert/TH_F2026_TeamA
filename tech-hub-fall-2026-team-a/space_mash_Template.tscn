@@ -1,27 +1,10 @@
-[gd_scene format=3 uid="uid://c78wpd5whplri"]
+[gd_scene format=3 uid="uid://bd7ncetl7tvwq"]
 
 [ext_resource type="Script" uid="uid://cinob505l256s" path="res://space_mash.gd" id="1_7uap0"]
-[ext_resource type="Texture2D" uid="uid://q4u226gas7r7" path="res://Image_90995ED4-C229-4536-B4C4-45D9FF8E72EB.png" id="2_0cwdn"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="2_yixau"]
 [ext_resource type="PackedScene" uid="uid://b1qijfsgepwxx" path="res://buff_raccoon.tscn" id="3_yixau"]
 [ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="4_k8g5v"]
 [ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="5_53q1d"]
-[ext_resource type="Texture2D" uid="uid://og7udb76tx4c" path="res://Image_01B4DAEA-1B17-41E0-9ECD-DB30D205EEE0.png" id="7_8k4l4"]
-[ext_resource type="Texture2D" uid="uid://b5akfg1jr5mtk" path="res://Image_267D7BAF-C91F-49E6-A955-AB698A9D2DD1.png" id="8_44d3r"]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_ykfwc"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("7_8k4l4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_44d3r")
-}],
-"loop": 0,
-"name": &"mash",
-"speed": 120.0
-}]
 
 [node name="SpaceMash" type="Control" unique_id=383932915]
 layout_mode = 3
@@ -39,11 +22,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-
-[node name="Image90995ed4C2294536B4c445d9ff8e72eb" type="Sprite2D" parent="Panel" unique_id=378239332]
-position = Vector2(963.99994, 517)
-scale = Vector2(0.81271183, 0.652439)
-texture = ExtResource("2_0cwdn")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=342202280]
 layout_mode = 0
@@ -63,16 +41,27 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "1"
 
+[node name="Label" type="Label" parent="." unique_id=1184361643]
+layout_mode = 0
+offset_left = 731.0
+offset_top = 815.0
+offset_right = 1260.0
+offset_bottom = 898.0
+theme_override_font_sizes/font_size = 60
+text = "PRESS [SPACEBAR]"
+
 [node name="BuffRaccoon" parent="." unique_id=1970439701 instance=ExtResource("3_yixau")]
-position = Vector2(1003, 429)
-scale = Vector2(0.75, 0.75)
+position = Vector2(1005.00006, 636)
+scale = Vector2(0.3, 0.3)
 
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("4_k8g5v")]
+visible = false
 z_index = 1
 layout_mode = 1
 
 [node name="Outscreen" parent="." unique_id=264902749 instance=ExtResource("5_53q1d")]
 layer = 0
+visible = false
 
 [node name="Timer" parent="Outscreen" unique_id=1075798 instance=ExtResource("2_yixau")]
 z_index = 3
@@ -80,12 +69,5 @@ offset_left = 105.0
 offset_top = 917.0
 offset_right = 105.0
 offset_bottom = 917.0
-seconds = 7
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Outscreen/Timer" unique_id=1560543478]
-position = Vector2(848.00006, -331)
-scale = Vector2(0.4927966, 0.47804877)
-sprite_frames = SubResource("SpriteFrames_ykfwc")
-animation = &"mash"
 
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]
