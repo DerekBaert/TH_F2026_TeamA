@@ -1,6 +1,6 @@
 extends CharacterBody2D
 signal hit
-@export var speed: int = 700
+@export var speed: int = 500
 @export var acceleration: int = 30
 @export var jump_speed: int = -speed * 3
 @export var gravity: int = speed * 6
