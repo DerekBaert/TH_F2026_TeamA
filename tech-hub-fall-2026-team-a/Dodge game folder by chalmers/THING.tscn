@@ -4,13 +4,14 @@
 [ext_resource type="PackedScene" uid="uid://bkha484qymv8c" path="res://Dodge game folder by chalmers/land.tscn" id="3_cti10"]
 [ext_resource type="PackedScene" uid="uid://ccya6kn8b0jmr" path="res://Dodge game folder by chalmers/fallinggarbage.tscn" id="4_0hol4"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="4_mgvbg"]
+[ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="5_u6k2w"]
 
 [sub_resource type="GDScript" id="GDScript_epypp"]
 script/source = "extends Node
 
 @export var mob_scene: PackedScene
 var score
-
+var Win: bool = true
 
 func game_over() -> void: ### <SIGNAL> Connect with \"hit\" signal of Player scene
 	$ScoreTimer.stop()
@@ -54,7 +55,14 @@ func _ready(): ### <SIGNAL> Connect with \"start_game\" signal of HUD scene
 
 
 func _on_player_hit() -> void:
-	print(\"Player got hit\")
+	Win = false
+
+
+func _on_timer_timer_ended() -> void: #THIS IS A PLACEHOLDER, WILL BE REPLACED LATER
+	if Win == false:
+		Func.gobackLose()
+	else:
+		Func.gobackWin()
 "
 
 [sub_resource type="Curve2D" id="Curve2D_mgvbg"]
@@ -96,9 +104,6 @@ scale = Vector2(0.3, 0.3)
 
 [node name="MobTimer" type="Timer" parent="." unique_id=74455349]
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=426400365]
-position = Vector2(963, 502)
-
 [node name="Mob" parent="." unique_id=323349407 instance=ExtResource("4_0hol4")]
 position = Vector2(881, 57)
 disable_mode = 1
@@ -125,5 +130,12 @@ offset_right = 118.0
 offset_bottom = 885.0
 seconds = 6
 
+[node name="Transition" parent="." unique_id=665164855 instance=ExtResource("5_u6k2w")]
+offset_left = 10.0
+offset_top = -8.0
+offset_right = 10.0
+offset_bottom = -8.0
+
 [connection signal="hit" from="Player" to="." method="_on_player_hit"]
 [connection signal="timeout" from="MobTimer" to="." method="_on_mob_timer_timeout"]
+[connection signal="timerEnded" from="Timer" to="." method="_on_timer_timer_ended"]

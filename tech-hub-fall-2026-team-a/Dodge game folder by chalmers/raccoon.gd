@@ -75,7 +75,3 @@ func _on_area_2d_body_entered(body: Node2D) -> void: #add defeat thing
 		current_state = State.Squished 
 		Win = false
 		print(Win)
-
-
-func _on_hit() -> void:
-	current_state = State.Squished 
