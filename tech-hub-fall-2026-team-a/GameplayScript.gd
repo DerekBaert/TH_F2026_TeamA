@@ -6,7 +6,7 @@ func SceneSwitch():
 		1:
 			get_tree().change_scene_to_file("res://Minigames!/Goingtobed.tscn")
 		2:
-			get_tree().change_scene_to_file("res://Minigames!/dodgeminigame.tscn")
+			get_tree().change_scene_to_file("res://Dodge game folder by chalmers/THING.tscn")
 		3:
 			get_tree().change_scene_to_file("res://Minigames!/space_mash.tscn")
 		4:

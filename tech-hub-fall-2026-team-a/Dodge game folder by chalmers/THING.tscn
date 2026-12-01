@@ -1,4 +1,4 @@
-S[gd_scene format=3 uid="uid://bsrow36s7p6q7"]
+[gd_scene format=3 uid="uid://jo43amv54y4g"]
 
 [ext_resource type="PackedScene" uid="uid://ovlx30wpjsle" path="res://Dodge game folder by chalmers/dodgeraccoon.tscn" id="2_epypp"]
 [ext_resource type="PackedScene" uid="uid://bso7lejyybem4" path="res://Dodge game folder by chalmers/land.tscn" id="3_cti10"]
@@ -99,22 +99,22 @@ scale = Vector2(0.3, 0.3)
 [node name="Camera2D" type="Camera2D" parent="." unique_id=426400365]
 position = Vector2(963, 502)
 
-[node name="Mob" parent="." unique_id=323349407 instance=ExtResource("4_0hol4")]
+[node name="Mob5" parent="." unique_id=579203569 instance=ExtResource("4_0hol4")]
 position = Vector2(815, 190)
 disable_mode = 1
 collision_mask = 1
 
-[node name="Mob2" parent="." unique_id=1764495173 instance=ExtResource("4_0hol4")]
+[node name="Mob6" parent="." unique_id=417200297 instance=ExtResource("4_0hol4")]
 position = Vector2(638, 197)
 disable_mode = 1
 collision_mask = 1
 
-[node name="Mob3" parent="." unique_id=479433716 instance=ExtResource("4_0hol4")]
+[node name="Mob7" parent="." unique_id=1006820548 instance=ExtResource("4_0hol4")]
 position = Vector2(1046, 190)
 disable_mode = 1
 collision_mask = 1
 
-[node name="Mob4" parent="." unique_id=198716036 instance=ExtResource("4_0hol4")]
+[node name="Mob8" parent="." unique_id=874934788 instance=ExtResource("4_0hol4")]
 position = Vector2(1199, 196)
 collision_mask = 1
 
