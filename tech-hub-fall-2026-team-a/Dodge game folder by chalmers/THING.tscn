@@ -123,6 +123,7 @@ offset_left = 118.0
 offset_top = 885.0
 offset_right = 118.0
 offset_bottom = 885.0
+seconds = 6
 
 [connection signal="hit" from="Player" to="." method="_on_player_hit"]
 [connection signal="timeout" from="MobTimer" to="." method="_on_mob_timer_timeout"]

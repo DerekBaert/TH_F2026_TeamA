@@ -1,5 +1,5 @@
 extends RigidBody2D
-var seconds := 10
+var seconds := 6
 func _ready():
 	gravity_scale = 0.0
 	var mob_types = Array($AnimatedSprite2D.sprite_frames.get_animation_names())
