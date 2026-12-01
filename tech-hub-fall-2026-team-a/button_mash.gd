@@ -20,3 +20,13 @@ func WinCondition():
 func _on_timer_timer_ended() -> void:
 	Func.gobackLose()
 	pass # Replace with function body.
+
+
+func _on_button_button_up() -> void:
+	$Outscreen/Button/AnimatedSprite2D.frame = 0
+	pass # Replace with function body.
+
+
+func _on_button_button_down() -> void:
+	$Outscreen/Button/AnimatedSprite2D.frame = 1
+	pass # Replace with function body.

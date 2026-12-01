@@ -1,6 +1,6 @@
 extends Control
 var points : int = 0
-var pointsmax = 10
+var pointsmax = 20
 var win = false
 
 func _process(_delta):
