@@ -1,4 +1,4 @@
-S[gd_scene format=3 uid="uid://bsrow36s7p6q7"]
+[gd_scene format=3 uid="uid://bsrow36s7p6q7"]
 
 [ext_resource type="PackedScene" uid="uid://ovlx30wpjsle" path="res://Dodge game folder by chalmers/dodgeraccoon.tscn" id="2_epypp"]
 [ext_resource type="PackedScene" uid="uid://bso7lejyybem4" path="res://Dodge game folder by chalmers/land.tscn" id="3_cti10"]
