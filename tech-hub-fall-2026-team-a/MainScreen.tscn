@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c6pn80qdeeafj" path="res://Placeholders/IMG_6200 (2).jpg" id="1_cshku"]
 [ext_resource type="Texture2D" uid="uid://bm5o2adfcaxgo" path="res://Ryan the Raccoon.png" id="2_i8u74"]
+[ext_resource type="PackedScene" uid="uid://blk2y3iy3k03w" path="res://StartButton.tscn" id="3_ih8ls"]
 
 [node name="Control" type="Control" unique_id=1024039238]
 layout_mode = 3
@@ -27,3 +28,6 @@ flip_v = true
 position = Vector2(1721, -75)
 scale = Vector2(0.15416665, 0.15416667)
 texture = ExtResource("2_i8u74")
+
+[node name="Node2D" parent="." unique_id=1815976959 instance=ExtResource("3_ih8ls")]
+position = Vector2(1124, 332)

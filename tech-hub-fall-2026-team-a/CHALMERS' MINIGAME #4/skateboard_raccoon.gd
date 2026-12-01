@@ -9,6 +9,7 @@ signal hit
 func _ready():
 	$AnimatedSprite2D.play()
 	$AnimatedSprite2D.animation = "roll"
+	await get_tree().create_timer(1).timeout
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
