@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 		win = true
 		WinCondition()
 func WinCondition():
-	print("YIPPPEEEE XANDER STINKY")
+	print("YIPPPEEE")
 	Func.gobackWin()
 	
 

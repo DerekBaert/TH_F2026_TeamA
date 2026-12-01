@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://03y2k2ncccq0"]
 
-[ext_resource type="PackedScene" uid="uid://bsrow36s7p6q7" path="res://Dodge game folder by chalmers/THING.tscn" id="1_igc17"]
+[ext_resource type="PackedScene" uid="uid://dvdhryn4ceg5v" path="res://Dodge game folder by chalmers/dodgegamefloorandroof.tscn" id="1_igc17"]
 [ext_resource type="PackedScene" uid="uid://dyr3fswjrvdtm" path="res://Dodge game folder by chalmers/morefallinggarbage.tscn" id="2_nxpny"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="3_nxpny"]
 
