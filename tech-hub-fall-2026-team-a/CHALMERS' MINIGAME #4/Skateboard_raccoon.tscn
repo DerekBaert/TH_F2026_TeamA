@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://beoux0hpw1f35"]
 
-[ext_resource type="Script" uid="uid://jtlbn4mhhile" path="res://CHALMERS' MINIGAME #4/tire_raccoon.gd" id="1_3k1bt"]
+[ext_resource type="Script" uid="uid://jtlbn4mhhile" path="res://CHALMERS' MINIGAME #4/skateboard_raccoon.gd" id="1_3k1bt"]
 [ext_resource type="Texture2D" uid="uid://bsa48gbevr6kp" path="res://CHALMERS' MINIGAME #4/download (2).png" id="6_dfic5"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sm7o8"]

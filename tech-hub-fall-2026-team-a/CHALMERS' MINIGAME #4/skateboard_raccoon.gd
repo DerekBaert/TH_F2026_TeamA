@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-
+var WIN = false
 var SPEED = 400.0
 const JUMP_VELOCITY = -600.0
 signal hit
@@ -9,6 +9,7 @@ signal hit
 func _ready():
 	$AnimatedSprite2D.play()
 	$AnimatedSprite2D.animation = "roll"
+	await get_tree().create_timer(1).timeout
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -32,7 +33,9 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		print("touched teleporter")
 		position = Vector2(70, 199)
 	else:
+		WIN = true
 		hit.emit()
 		print("touched")
 		SPEED = 0
 		$AnimatedSprite2D.animation = "Stopped"
+		print(WIN) #victory thingy

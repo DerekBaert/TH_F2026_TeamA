@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://blk2y3iy3k03w"]
+
+[ext_resource type="Script" uid="uid://cghd8fkakmwde" path="res://StartButton.gd" id="1_tdweq"]
+
+[node name="Node2D" type="Node2D" unique_id=1815976959]
+
+[node name="Button" type="Button" parent="." unique_id=607019954]
+offset_right = 345.48386
+offset_bottom = 85.0
+theme_override_font_sizes/font_size = 42
+text = "START BUTTON"
+script = ExtResource("1_tdweq")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

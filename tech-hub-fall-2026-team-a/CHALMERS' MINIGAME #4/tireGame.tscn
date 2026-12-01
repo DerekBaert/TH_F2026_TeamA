@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://cf0dvdjnc853s"]
 
-[ext_resource type="PackedScene" uid="uid://beoux0hpw1f35" path="res://CHALMERS' MINIGAME #4/tire_raccoon.tscn" id="1_8rfo0"]
+[ext_resource type="PackedScene" uid="uid://beoux0hpw1f35" path="res://CHALMERS' MINIGAME #4/Skateboard_raccoon.tscn" id="1_8rfo0"]
 [ext_resource type="PackedScene" uid="uid://da2v4ppaf14hc" path="res://CHALMERS' MINIGAME #4/victory.tscn" id="2_qr7mb"]
 [ext_resource type="PackedScene" uid="uid://bso7lejyybem4" path="res://CHALMERS' MINIGAME #4/platforms.tscn" id="3_o3jjb"]
 [ext_resource type="PackedScene" uid="uid://bkha484qymv8c" path="res://Dodge game folder by chalmers/land.tscn" id="4_qr7mb"]
 [ext_resource type="PackedScene" uid="uid://cultjrswldndq" path="res://CHALMERS' MINIGAME #4/TeleportBackToStart.tscn" id="5_o3jjb"]
+[ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="6_ectoh"]
 
 [node name="game scene" type="Node2D" unique_id=1588718868]
 position = Vector2(53, 25)
@@ -46,3 +47,9 @@ rotation = 1.5528715
 [node name="wall" parent="." unique_id=162013737 instance=ExtResource("4_qr7mb")]
 position = Vector2(-216, 573)
 rotation = -1.5765656
+
+[node name="Timer" parent="." unique_id=235282551 instance=ExtResource("6_ectoh")]
+offset_left = 107.0
+offset_top = -389.0
+offset_right = 107.0
+offset_bottom = -389.0
