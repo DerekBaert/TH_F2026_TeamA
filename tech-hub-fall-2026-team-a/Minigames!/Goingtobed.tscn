@@ -43,7 +43,7 @@ scale = Vector2(0.07142857, 0.5)
 texture = ExtResource("6_nisqu")
 
 [node name="Platform4" parent="." unique_id=183026001 instance=ExtResource("2_wbv6k")]
-position = Vector2(1006.00006, 350.00003)
+position = Vector2(1006.00006, 386)
 scale = Vector2(11.085, 1.589)
 
 [node name="Shelf1_png3" type="Sprite2D" parent="Platform4" unique_id=595143472]
@@ -95,6 +95,7 @@ rotation = 1.5707964
 scale = Vector2(10, 200)
 
 [node name="Outscreen" parent="." unique_id=264902749 instance=ExtResource("9_t5vfk")]
+visible = false
 
 [node name="Timer" parent="Outscreen" unique_id=235282551 instance=ExtResource("9_t2u54")]
 z_index = 2
@@ -105,6 +106,7 @@ offset_bottom = 914.0
 seconds = 6
 
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("10_t2u54")]
+visible = false
 
 [node name="Move" type="Timer" parent="." unique_id=956549261]
 wait_time = 7.33
