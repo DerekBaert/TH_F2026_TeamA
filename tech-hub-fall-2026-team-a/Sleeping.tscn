@@ -1,9 +1,50 @@
 [gd_scene format=3 uid="uid://dy0q741swlkyw"]
 
 [ext_resource type="Script" uid="uid://cwn61l0dqx26w" path="res://GameplayScript.gd" id="1_erorw"]
-[ext_resource type="Texture2D" uid="uid://tk41vi0kcqf3" path="res://SleepingRaccoon/Image_5DE72370-39C0-4916-8927-FD0434E297EC.png" id="2_erorw"]
 [ext_resource type="PackedScene" uid="uid://cvd3n730ngyof" path="res://UI/LivesBar.tscn" id="2_kthky"]
+[ext_resource type="Texture2D" uid="uid://dxib64loukf84" path="res://SleepingRaccoon/Image_2D1799F8-54D4-4377-97EF-50628331F55B.png" id="2_yvtnx"]
+[ext_resource type="Texture2D" uid="uid://d4c4exfp1y2rb" path="res://SleepingRaccoon/Image_6752B3C0-45CA-47C1-BDB4-1ABEAB615166.png" id="3_l0ojr"]
+[ext_resource type="Texture2D" uid="uid://cutfdoychysjg" path="res://SleepingRaccoon/Image_0AC7F52B-4672-46ED-B5FD-0F055533BE80.png" id="4_3cwba"]
 [ext_resource type="PackedScene" uid="uid://dn0so0b8s8dyl" path="res://UI/scorebar.tscn" id="4_irv2v"]
+[ext_resource type="Texture2D" uid="uid://dgfund0jhvgeu" path="res://Raccoon Win/Image_52499C06-9D0F-4767-B04B-B03885361661.png" id="5_0hidj"]
+[ext_resource type="Texture2D" uid="uid://cawhc7qaygqqc" path="res://Raccoon Win/Image_A1BED957-716C-4DBA-B014-C90ED7155243.png" id="6_r80wl"]
+[ext_resource type="Texture2D" uid="uid://d3jihg045x7p0" path="res://Raccoon Win/Image_F8F22F0F-0E05-40FE-BA00-AD3FD774BF9C.png" id="7_gf185"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"Lose",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_yvtnx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_l0ojr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3cwba")
+}],
+"loop": 2,
+"name": &"Sleep",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_0hidj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_r80wl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gf185")
+}],
+"loop": 0,
+"name": &"Win",
+"speed": 3.0
+}]
 
 [sub_resource type="Animation" id="Animation_erorw"]
 length = 0.001
@@ -75,18 +116,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_erorw")
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=382703642]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 1.0
-offset_top = -2.0
-offset_right = 61.0
-offset_bottom = -2.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("2_erorw")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1807783802]
+position = Vector2(990, 510)
+sprite_frames = SubResource("SpriteFrames_ryflk")
+animation = &"Sleep"
+frame_progress = 0.25390035
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=32261322]
 libraries/ = SubResource("AnimationLibrary_erorw")

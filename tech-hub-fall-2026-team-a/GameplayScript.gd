@@ -1,14 +1,18 @@
 extends Control
-var Minigame :int = randi_range(1,1)
+var Minigame :int = randi_range(1,4)
 
 func SceneSwitch():
 	match Minigame:
 		1:
-			get_tree().change_scene_to_file("res://Goingtobed.tscn")
+			get_tree().change_scene_to_file("res://Minigames!/Goingtobed.tscn")
 		2:
-			get_tree().change_scene_to_file("res://Dodge game folder by chalmers/node_2d.tscn")
+			get_tree().change_scene_to_file("res://Minigames!/dodgeminigame.tscn")
 		3:
-			pass
+			get_tree().change_scene_to_file("res://Minigames!/space_mash.tscn")
+		4:
+			get_tree().change_scene_to_file("res://Minigames!/button_mash.tscn")
+		5:
+			get_tree().change_scene_to_file("res://space_mash.tscn")
 		_:
 			pass
 pass
