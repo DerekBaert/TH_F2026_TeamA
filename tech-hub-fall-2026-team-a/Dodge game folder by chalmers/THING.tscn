@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://jo43amv54y4g"]
 
+[ext_resource type="Texture2D" uid="uid://b6eqtfravwlw8" path="res://Image_EB335D90-EBDB-4FD0-91FB-0C5EC2C36D9C.png" id="1_yhc48"]
 [ext_resource type="PackedScene" uid="uid://ovlx30wpjsle" path="res://Dodge game folder by chalmers/dodgeraccoon.tscn" id="2_epypp"]
 [ext_resource type="PackedScene" uid="uid://bkha484qymv8c" path="res://Dodge game folder by chalmers/land.tscn" id="3_cti10"]
 [ext_resource type="PackedScene" uid="uid://ccya6kn8b0jmr" path="res://Dodge game folder by chalmers/fallinggarbage.tscn" id="4_0hol4"]
@@ -74,6 +75,10 @@ point_count = 2
 [node name="Main microgame" type="Node2D" unique_id=1186444040]
 script = SubResource("GDScript_epypp")
 
+[node name="ImageEb335d90Ebdb4fd091fb0c5ec2c36d9c" type="Sprite2D" parent="." unique_id=1866453760]
+position = Vector2(970, 492)
+texture = ExtResource("1_yhc48")
+
 [node name="Node2D" parent="." unique_id=430544565 instance=ExtResource("3_cti10")]
 position = Vector2(76, 958)
 scale = Vector2(1.5600014, 1)
@@ -100,7 +105,7 @@ scale = Vector2(1.8481498, 1.1084605)
 
 [node name="Player" parent="." unique_id=588413158 instance=ExtResource("2_epypp")]
 position = Vector2(909, 582)
-scale = Vector2(0.3, 0.3)
+scale = Vector2(0.8, 0.8)
 
 [node name="MobTimer" type="Timer" parent="." unique_id=74455349]
 
