@@ -1,6 +1,9 @@
 extends Control
 var Minigame :int = randi_range(1,5)
 func _ready() -> void:
+	if Var.Lives == 0:
+		get_tree().change_scene_to_file("res://Gameover.tscn")
+	
 	if Var.SpeedupScore >=5:
 		Var.SpeedupScore = 0
 		Var.timeMult += 0.1
