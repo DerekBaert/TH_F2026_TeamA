@@ -65,7 +65,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
-size = Vector2(178, 138.66667)
+size = Vector2(254.66669, 241.33334)
 
 [node name="Mob" type="RigidBody2D" unique_id=323349407 groups=["Trash"]]
 collision_mask = 0
@@ -74,18 +74,18 @@ metadata/_edit_vertical_guides_ = [-182.0]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1490883678]
 rotation = 0.018913452
-scale = Vector2(0.78579706, 0.71202517)
+scale = Vector2(1.104, 1)
 sprite_frames = SubResource("SpriteFrames_4y2s6")
 animation = &"new_animation"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=309136221]
-position = Vector2(1.75, 0)
+position = Vector2(-1.499999, -1.5)
 scale = Vector2(0.75, 0.75)
 shape = SubResource("RectangleShape2D_onrkg")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1734421362]
 position = Vector2(159, 117)
-rect = Rect2(-219, -158, 125, 133)
+rect = Rect2(-238, -158, 158, 151)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="tree_entered" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_tree_entered"]
