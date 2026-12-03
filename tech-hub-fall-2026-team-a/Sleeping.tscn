@@ -160,9 +160,9 @@ autoplay = &"Transition"
 [node name="LivesBar" parent="." unique_id=1821822899 instance=ExtResource("2_kthky")]
 layout_mode = 0
 offset_left = 289.0
-offset_top = 901.0
+offset_top = 1115.0
 offset_right = 289.0
-offset_bottom = 901.0
+offset_bottom = 1115.0
 
 [node name="ChangeMinigames" type="Timer" parent="." unique_id=462532374]
 wait_time = 5.0

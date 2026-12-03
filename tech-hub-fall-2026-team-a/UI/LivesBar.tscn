@@ -1,85 +1,81 @@
 [gd_scene format=3 uid="uid://cvd3n730ngyof"]
 
 [ext_resource type="Script" uid="uid://b8li1j7xkp040" path="res://Lives.gd" id="1_2vtla"]
-[ext_resource type="Texture2D" uid="uid://dawtq7wtw7txh" path="res://life/Image_FBD91DCB-6936-476A-BD6A-8E4C348E7EA1.png" id="2_678wi"]
-[ext_resource type="Texture2D" uid="uid://d3c0rcj57l240" path="res://life/Image_B09091D2-C412-4B75-BFA9-0D05F696386A.png" id="3_iqdf1"]
-[ext_resource type="Texture2D" uid="uid://b05xc4pob8sf3" path="res://life/Image_97CE202F-C2F1-422A-A562-464A24325011.png" id="4_pc6n0"]
-[ext_resource type="Texture2D" uid="uid://cwa0dieygu8yy" path="res://life/Image_2EBFB8FA-0C88-4C77-A080-6FEAD8D3A0ED.png" id="5_u6ujf"]
-[ext_resource type="Texture2D" uid="uid://t18l2a10gsnt" path="res://life/Image_2ECE96F2-FF67-4E59-B36F-379C70FA0929.png" id="6_s255u"]
-[ext_resource type="Texture2D" uid="uid://b4vh6gg0t2ssl" path="res://life/Image_39646A0C-07C0-4808-BE40-9D6E86749553.png" id="7_wuqnf"]
-[ext_resource type="Texture2D" uid="uid://c1aew4e0cp7s2" path="res://life/Image_F3EBB278-62F0-405F-AE83-615AD730CF4A.png" id="8_wn77m"]
-[ext_resource type="Texture2D" uid="uid://df5thk0yikcy2" path="res://life/Image_EA08162B-E2FB-4852-8DB7-62A56AB0364C.png" id="9_xvw7s"]
-[ext_resource type="Texture2D" uid="uid://d170cj7v1oacv" path="res://life/Image_BA1E14C6-8F5A-4F39-8D36-EDC3219D9FE2.png" id="10_f3pff"]
-[ext_resource type="Texture2D" uid="uid://djcrgihmovwgu" path="res://life/Image_A7BD48FA-D5A9-42D4-8FCC-526BF098716A.png" id="11_aqqpd"]
-[ext_resource type="Texture2D" uid="uid://cj5qmb4djvu4e" path="res://life/Image_C14CEE7A-47D1-47F1-AEB1-CC298349D517.png" id="12_drpaq"]
-[ext_resource type="Texture2D" uid="uid://bh4kyq4n4au0u" path="res://life/Image_8D3AB225-29EA-42E0-B1CA-11FF1536E9F3.png" id="13_ux3nr"]
-[ext_resource type="Texture2D" uid="uid://q7i0ygrsdftq" path="res://life/Image_F3420114-6F2B-4D18-A009-5E7E333A451D.png" id="14_8c4rc"]
-[ext_resource type="Texture2D" uid="uid://dwnbvxw20w66g" path="res://life/Image_0D69E8E8-A794-4E23-BBC3-C32BF7C8BDC9.png" id="15_jr1lr"]
-[ext_resource type="Texture2D" uid="uid://dw3tos8a1pvdx" path="res://life/Image_49DF8DFF-E59C-4DF3-A0AE-ED669BE2487D.png" id="16_4mjeq"]
-[ext_resource type="Texture2D" uid="uid://buwwutu2lrepm" path="res://life/Image_E49224EC-8F32-4C3B-9C28-4FB58A85D576.png" id="17_ne7wb"]
-[ext_resource type="Texture2D" uid="uid://5x12g5nkomrd" path="res://life/Image_9B778182-D89D-4BEB-8690-8CE049629C4B.png" id="18_wvqu5"]
-[ext_resource type="Texture2D" uid="uid://cg85fko4td7vv" path="res://life/Image_E608D1AD-7440-4A46-9C62-F2376A155AD1.png" id="19_6jx7c"]
-[ext_resource type="Texture2D" uid="uid://dlfl2wu122cre" path="res://life/Image_971B6A98-0B86-4FC6-9BA4-CD78BF621BA4.png" id="20_ksekw"]
+[ext_resource type="Texture2D" uid="uid://b0jjoa2osrgkn" path="res://TrashBin/Image_0DBD21E4-4698-4BBE-BC0D-B51865357F88.png" id="2_p47br"]
+[ext_resource type="Texture2D" uid="uid://csm6xsivcxy51" path="res://TrashBin/Image_F5E94E26-7CBD-4A16-90AA-C0FCE2EFCD88.png" id="3_qbk4w"]
+[ext_resource type="Texture2D" uid="uid://cf6o3dp12oc4x" path="res://TrashBin/Image_46A9F652-EBB8-4DF3-837E-E01FDBBD6AB7.png" id="4_7j13h"]
+[ext_resource type="Texture2D" uid="uid://baep33m5fsitb" path="res://TrashBin/Image_DF041858-9753-4F58-9537-BF55071358F4.png" id="5_3gr67"]
+[ext_resource type="Texture2D" uid="uid://bgeljnq1fmqsn" path="res://TrashBin/Image_44F3584A-CFDE-44AD-8AF5-466D96201514.png" id="6_3vn0y"]
+[ext_resource type="Texture2D" uid="uid://ndgxq4iakapw" path="res://TrashBin/Image_0DD6765A-703C-4085-A3E2-26810D3813AD.png" id="7_ylj55"]
+[ext_resource type="Texture2D" uid="uid://b158fnvowgx0a" path="res://TrashBin/Image_7CE0906E-8A16-4913-97DC-BA96BE06CB82.png" id="8_gtsjd"]
+[ext_resource type="Texture2D" uid="uid://cut6lyvjmfr62" path="res://TrashBin/Image_681FFF47-FF16-44BB-92A7-FDE41F67C8A0.png" id="9_74osp"]
+[ext_resource type="Texture2D" uid="uid://c4gtqcva2o4gd" path="res://TrashBin/Image_363ED525-6405-4FDB-B025-991CA121AFA7.png" id="10_3qn02"]
+[ext_resource type="Texture2D" uid="uid://ds6b8eftb1bba" path="res://TrashBin/Image_288D8D06-1B85-4184-965D-D77D9DAE136E.png" id="11_pb07h"]
+[ext_resource type="Texture2D" uid="uid://b75c1d0s803x" path="res://TrashBin/Image_B804E133-4E6A-496B-A132-DC55D191F3B9.png" id="12_bcai6"]
+[ext_resource type="Texture2D" uid="uid://6ld6yn1tdmiu" path="res://TrashBin/Image_B8E0058B-656D-46D4-B0F6-DAAFB1E4C842.png" id="13_6mgem"]
+[ext_resource type="Texture2D" uid="uid://bbv3f1th5dlyh" path="res://TrashBin/Image_43D5E3AE-893D-477D-81B2-54B8742CE3CD.png" id="14_6tr41"]
+[ext_resource type="Texture2D" uid="uid://cy2ovmv7fwpse" path="res://TrashBin/Image_1D121B60-0B13-404D-9BB9-42F3563202C8.png" id="15_mas1a"]
+[ext_resource type="Texture2D" uid="uid://nr2nvgnktind" path="res://TrashBin/Image_71F57637-2209-4FB4-87D3-5BE72FADF907.png" id="16_n7otg"]
+[ext_resource type="Texture2D" uid="uid://dq2dfxr6lh7h7" path="res://TrashBin/Image_E9B574A7-8095-4CDB-BA84-0A793D4DFDA4.png" id="17_bh7ru"]
+[ext_resource type="Texture2D" uid="uid://dasok4cu835rc" path="res://TrashBin/Image_C7E0AEA8-E470-4196-ADC7-BB7282AF4A2A.png" id="18_l8vw5"]
+[ext_resource type="Texture2D" uid="uid://p2b8mbsvfygm" path="res://TrashBin/Image_A660CDBA-F4EF-43BB-9943-59FA81B93A31.png" id="19_8ussg"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_678wi")
+"texture": ExtResource("2_p47br")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_iqdf1")
+"texture": ExtResource("3_qbk4w")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_pc6n0")
+"texture": ExtResource("4_7j13h")
 }, {
 "duration": 1.0,
-"texture": ExtResource("5_u6ujf")
+"texture": ExtResource("5_3gr67")
 }, {
 "duration": 1.0,
-"texture": ExtResource("6_s255u")
+"texture": ExtResource("6_3vn0y")
 }, {
 "duration": 1.0,
-"texture": ExtResource("7_wuqnf")
+"texture": ExtResource("7_ylj55")
 }, {
 "duration": 1.0,
-"texture": ExtResource("8_wn77m")
+"texture": ExtResource("8_gtsjd")
 }, {
 "duration": 1.0,
-"texture": ExtResource("9_xvw7s")
+"texture": ExtResource("9_74osp")
 }, {
 "duration": 1.0,
-"texture": ExtResource("10_f3pff")
+"texture": ExtResource("10_3qn02")
 }, {
 "duration": 1.0,
-"texture": ExtResource("11_aqqpd")
+"texture": ExtResource("11_pb07h")
 }, {
 "duration": 1.0,
-"texture": ExtResource("12_drpaq")
+"texture": ExtResource("12_bcai6")
 }, {
 "duration": 1.0,
-"texture": ExtResource("13_ux3nr")
+"texture": ExtResource("13_6mgem")
 }, {
 "duration": 1.0,
-"texture": ExtResource("14_8c4rc")
+"texture": ExtResource("14_6tr41")
 }, {
 "duration": 1.0,
-"texture": ExtResource("15_jr1lr")
+"texture": ExtResource("15_mas1a")
 }, {
 "duration": 1.0,
-"texture": ExtResource("16_4mjeq")
+"texture": ExtResource("16_n7otg")
 }, {
 "duration": 1.0,
-"texture": ExtResource("17_ne7wb")
+"texture": ExtResource("17_bh7ru")
 }, {
 "duration": 1.0,
-"texture": ExtResource("18_wvqu5")
+"texture": ExtResource("18_l8vw5")
 }, {
 "duration": 1.0,
-"texture": ExtResource("19_6jx7c")
-}, {
-"duration": 1.0,
-"texture": ExtResource("20_ksekw")
+"texture": ExtResource("19_8ussg")
 }],
 "loop": 0,
 "name": &"LiveLost",
@@ -92,25 +88,25 @@ anchors_preset = 0
 script = ExtResource("1_2vtla")
 
 [node name="Live1" type="AnimatedSprite2D" parent="." unique_id=2942053]
-position = Vector2(178, 225)
+position = Vector2(178, 0)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_ryflk")
 animation = &"LiveLost"
 
 [node name="Live2" type="AnimatedSprite2D" parent="." unique_id=321935783]
-position = Vector2(586, 220)
+position = Vector2(572, 0)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_ryflk")
 animation = &"LiveLost"
 
 [node name="Live3" type="AnimatedSprite2D" parent="." unique_id=1462458578]
-position = Vector2(1039, 222)
+position = Vector2(971, 0)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_ryflk")
 animation = &"LiveLost"
 
 [node name="Live4" type="AnimatedSprite2D" parent="." unique_id=1706845662]
-position = Vector2(1487, 221)
+position = Vector2(1374, 0)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_ryflk")
 animation = &"LiveLost"

@@ -98,7 +98,7 @@ grow_vertical = 2
 script = ExtResource("1_8ys6j")
 
 [node name="Digit1" type="AnimatedSprite2D" parent="." unique_id=1501570079]
-position = Vector2(481, 143)
+position = Vector2(453.00003, 143)
 scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_ryflk")
 

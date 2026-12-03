@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://b0sf0d36boya8"]
+
+[ext_resource type="Texture2D" uid="uid://bbj18fcc4q1av" path="res://GameOverAssets/Image_2EEB2CDE-A1E8-4E8F-A410-C2AF32290530.png" id="1_vohrh"]
+[ext_resource type="Texture2D" uid="uid://cbov0x75qpq7l" path="res://GameOverAssets/Image_63A31430-793B-4589-8217-8295E950DA1D.png" id="2_2kxuh"]
+[ext_resource type="Texture2D" uid="uid://ccgyp447a0bu4" path="res://GameOverAssets/Image_7EB3C30A-4A03-43EC-B691-A69341603BB8.png" id="3_joxp5"]
+[ext_resource type="Texture2D" uid="uid://bnlwjjcbyqb4l" path="res://GameOverAssets/Image_50143E2A-9E8B-414B-96C7-858C454E778B.png" id="4_wkjtq"]
+[ext_resource type="Texture2D" uid="uid://bxl8bb3hx1xbf" path="res://GameOverAssets/Image_7421D1A9-37DE-47E9-98A1-E53B7F70584D.png" id="5_fnw3h"]
+[ext_resource type="Texture2D" uid="uid://mcu5hhlfshrg" path="res://GameOverAssets/Image_C351DDEF-15BA-48AC-B6A3-10856CCFF5B0.png" id="6_bsraq"]
+[ext_resource type="Texture2D" uid="uid://8jbt3l16b1w8" path="res://GameOverAssets/Image_E5A8299F-2959-47DE-8BDE-C4E1C0903276.png" id="7_q361p"]
+[ext_resource type="Texture2D" uid="uid://dqipk6pywfsi6" path="res://GameOverAssets/Image_334CB054-450F-4166-843B-355ACC980755.png" id="8_iqblv"]
+[ext_resource type="Texture2D" uid="uid://dqb2bqcbv44eu" path="res://GameOverAssets/Image_BBCD1FC4-1DC4-4A2C-ACFF-8DE2F622708F.png" id="9_ybc6t"]
+[ext_resource type="Texture2D" uid="uid://bulqn8m0wrux2" path="res://GameOverAssets/Image_AC0546F8-4871-4320-B119-EA73EE344115.png" id="10_tmfc1"]
+[ext_resource type="Texture2D" uid="uid://dthjbussdqe0n" path="res://GameOverAssets/Image_11D9738F-6152-4156-B6E5-2031897D032A.png" id="11_tfpya"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vohrh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2kxuh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_joxp5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_wkjtq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fnw3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_bsraq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_q361p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_iqblv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ybc6t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tmfc1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tfpya")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Control" type="Control" unique_id=2117261155]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1241229925]
+position = Vector2(994, 510)
+sprite_frames = SubResource("SpriteFrames_ryflk")
+autoplay = "default"
+frame = 10
+frame_progress = 1.0
