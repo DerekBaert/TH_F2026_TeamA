@@ -2,21 +2,34 @@
 
 [ext_resource type="Script" uid="uid://cwn61l0dqx26w" path="res://GameplayScript.gd" id="1_erorw"]
 [ext_resource type="PackedScene" uid="uid://cvd3n730ngyof" path="res://UI/LivesBar.tscn" id="2_kthky"]
+[ext_resource type="Texture2D" uid="uid://c8eexp3kjmrla" path="res://Raccoon Losing/Image_3E2279A5-48A9-49D5-A3B1-BAFAE7C9DBFB.png" id="2_trkh6"]
 [ext_resource type="Texture2D" uid="uid://dxib64loukf84" path="res://SleepingRaccoon/Image_2D1799F8-54D4-4377-97EF-50628331F55B.png" id="2_yvtnx"]
 [ext_resource type="Texture2D" uid="uid://d4c4exfp1y2rb" path="res://SleepingRaccoon/Image_6752B3C0-45CA-47C1-BDB4-1ABEAB615166.png" id="3_l0ojr"]
+[ext_resource type="Texture2D" uid="uid://b0q0p2ohh6oyv" path="res://Raccoon Losing/Image_2E77D107-386C-499B-B13D-FDB047E3B38D.png" id="3_ptgqh"]
 [ext_resource type="Texture2D" uid="uid://cutfdoychysjg" path="res://SleepingRaccoon/Image_0AC7F52B-4672-46ED-B5FD-0F055533BE80.png" id="4_3cwba"]
+[ext_resource type="Texture2D" uid="uid://b3qk4rtl1d14j" path="res://Raccoon Losing/Image_456E5B85-8685-4CD7-B4B8-FE4E0BDE27AE.png" id="4_8svjx"]
 [ext_resource type="PackedScene" uid="uid://dn0so0b8s8dyl" path="res://UI/scorebar.tscn" id="4_irv2v"]
 [ext_resource type="Texture2D" uid="uid://dgfund0jhvgeu" path="res://Raccoon Win/Image_52499C06-9D0F-4767-B04B-B03885361661.png" id="5_0hidj"]
 [ext_resource type="Texture2D" uid="uid://cawhc7qaygqqc" path="res://Raccoon Win/Image_A1BED957-716C-4DBA-B014-C90ED7155243.png" id="6_r80wl"]
 [ext_resource type="Texture2D" uid="uid://d3jihg045x7p0" path="res://Raccoon Win/Image_F8F22F0F-0E05-40FE-BA00-AD3FD774BF9C.png" id="7_gf185"]
+[ext_resource type="Texture2D" uid="uid://o7w8nt7kpcv4" path="res://Raccoon Win/Image_B0C53D98-A5D3-461A-92AB-6407AB458282.png" id="10_blv4o"]
 [ext_resource type="Texture2D" uid="uid://b07xgdcsh6wyk" path="res://UIAssets/Image_DF311C1E-078E-412C-9288-FA5C75EDF880.png" id="10_r80wl"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{
-"frames": [],
-"loop": 1,
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_trkh6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ptgqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8svjx")
+}],
+"loop": 0,
 "name": &"Lose",
-"speed": 5.0
+"speed": 3.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -38,6 +51,9 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("6_r80wl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_blv4o")
 }, {
 "duration": 1.0,
 "texture": ExtResource("7_gf185")
@@ -71,7 +87,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(3, 3)]
+"values": [Vector2(1, 1)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -88,7 +104,7 @@ tracks/2/keys = {
 
 [sub_resource type="Animation" id="Animation_gf185"]
 resource_name = "SpeedUp"
-length = 1.5
+length = 5.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -101,10 +117,34 @@ tracks/0/keys = {
 "update": 0,
 "values": [Vector2(662.00006, -148), Vector2(660, 227), Vector2(660, 227), Vector2(660, -157)]
 }
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(4, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(960, 510), Vector2(1589, 213)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Camera2D:zoom")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(4, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(2.5, 2.5)]
+}
 
-[sub_resource type="Animation" id="Animation_kthky"]
-resource_name = "Transition"
-length = 5.0
+[sub_resource type="Animation" id="Animation_trkh6"]
+resource_name = "TransitionIn"
+length = 0.5
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -112,10 +152,10 @@ tracks/0/path = NodePath("Camera2D:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 4.0333333, 5),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(960, 510), Vector2(960, 510), Vector2(1589, 213)]
+"values": [Vector2(1589, 213), Vector2(960, 510)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -124,17 +164,45 @@ tracks/1/path = NodePath("Camera2D:zoom")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 4.0333333, 5),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(1, 1), Vector2(1, 1), Vector2(2.5, 2.5)]
+"values": [Vector2(2.5, 2.5), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_kthky"]
+resource_name = "TransitionOut"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(960, 510), Vector2(1589, 213)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera2D:zoom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(2.5, 2.5)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_erorw"]
 _data = {
 &"RESET": SubResource("Animation_erorw"),
 &"SpeedUp": SubResource("Animation_gf185"),
-&"Transition": SubResource("Animation_kthky")
+&"TransitionIn": SubResource("Animation_trkh6"),
+&"TransitionOut": SubResource("Animation_kthky")
 }
 
 [node name="Sleeping" type="Control" unique_id=407694467]
@@ -151,11 +219,9 @@ position = Vector2(990, 510)
 sprite_frames = SubResource("SpriteFrames_ryflk")
 animation = &"Sleep"
 autoplay = "Sleep"
-frame_progress = 0.25390035
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=32261322]
+[node name="TransitionPlayer" type="AnimationPlayer" parent="." unique_id=32261322]
 libraries/ = SubResource("AnimationLibrary_erorw")
-autoplay = &"Transition"
 
 [node name="LivesBar" parent="." unique_id=1821822899 instance=ExtResource("2_kthky")]
 layout_mode = 0
@@ -170,7 +236,6 @@ autostart = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2069843923]
 position = Vector2(958.99994, 506.00003)
-zoom = Vector2(3, 3)
 
 [node name="Score" parent="." unique_id=2124105632 instance=ExtResource("4_irv2v")]
 layout_mode = 1
@@ -184,4 +249,9 @@ position = Vector2(662.00006, -148)
 scale = Vector2(15, 15)
 texture = ExtResource("10_r80wl")
 
+[node name="TransitionTimer" type="Timer" parent="." unique_id=814952979]
+wait_time = 4.0
+autostart = true
+
 [connection signal="timeout" from="ChangeMinigames" to="." method="ChangeMinigames"]
+[connection signal="timeout" from="TransitionTimer" to="." method="TransitionTimer"]

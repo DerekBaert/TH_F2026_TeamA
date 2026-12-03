@@ -1,13 +1,14 @@
 extends Control
 var Minigame :int = randi_range(1,5)
 func _ready() -> void:
+	$TransitionPlayer.play("TransitionIn")
 	if Var.Lives == 0:
 		get_tree().change_scene_to_file("res://Gameover.tscn")
 	
 	if Var.SpeedupScore >=5:
 		Var.SpeedupScore = 0
 		Var.timeMult += 0.1
-		$AnimationPlayer.play("SpeedUp")
+		$TransitionPlayer.play("SpeedUp")
 	Engine.time_scale = Var.timeMult
 func SceneSwitch():
 	match Minigame:
@@ -28,4 +29,9 @@ pass
 
 func ChangeMinigames() -> void:
 	SceneSwitch()
+	pass # Replace with function body.
+
+
+func TransitionTimer() -> void:
+	$TransitionPlayer.play("TransitionOut")
 	pass # Replace with function body.
