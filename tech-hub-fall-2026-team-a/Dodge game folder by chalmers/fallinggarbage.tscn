@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cgihtcso8yyvc" path="res://Dodge game folder by chalmers/mob.gd" id="1_pbf3v"]
 [ext_resource type="Texture2D" uid="uid://chy3gte61dyuo" path="res://Dodge game folder by chalmers/Image_C0280BEE-0392-4B8A-B3BD-BC8E1E32BAF2 (1).png" id="2_xgfqv"]
+[ext_resource type="Texture2D" uid="uid://cgpeqvx0v17wj" path="res://Dodge game folder by chalmers/New Piskel (1) (1).png" id="3_pbf3v"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_pbf3v"]
 atlas = ExtResource("2_xgfqv")
@@ -10,6 +11,22 @@ region = Rect2(0, 0, 263, 256)
 [sub_resource type="AtlasTexture" id="AtlasTexture_2yfif"]
 atlas = ExtResource("2_xgfqv")
 region = Rect2(579, 0, 193, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3co1r"]
+atlas = ExtResource("3_pbf3v")
+region = Rect2(0, 0, 170, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bt6vc"]
+atlas = ExtResource("3_pbf3v")
+region = Rect2(170, 0, 170, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r4d6y"]
+atlas = ExtResource("3_pbf3v")
+region = Rect2(0, 170, 170, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12pxo"]
+atlas = ExtResource("3_pbf3v")
+region = Rect2(170, 170, 170, 170)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_4y2s6"]
 animations = [{
@@ -28,10 +45,27 @@ animations = [{
 "loop": 1,
 "name": &"Crate 2",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3co1r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bt6vc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r4d6y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_12pxo")
+}],
+"loop": 1,
+"name": &"new_animation",
+"speed": 10.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
-size = Vector2(178, 181.33334)
+size = Vector2(178, 138.66667)
 
 [node name="Mob" type="RigidBody2D" unique_id=323349407 groups=["Trash"]]
 collision_mask = 0
@@ -39,20 +73,19 @@ script = ExtResource("1_pbf3v")
 metadata/_edit_vertical_guides_ = [-182.0]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1490883678]
-position = Vector2(4, -2)
 rotation = 0.018913452
-scale = Vector2(0.78579706, 0.70023966)
+scale = Vector2(0.78579706, 0.71202517)
 sprite_frames = SubResource("SpriteFrames_4y2s6")
-animation = &"Crate 2"
+animation = &"new_animation"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=309136221]
-position = Vector2(1.7499971, 1)
+position = Vector2(1.75, 0)
 scale = Vector2(0.75, 0.75)
 shape = SubResource("RectangleShape2D_onrkg")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1734421362]
-position = Vector2(160, 130)
-rect = Rect2(-224, -197, 130, 136)
+position = Vector2(159, 117)
+rect = Rect2(-219, -158, 125, 133)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="tree_entered" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_tree_entered"]
