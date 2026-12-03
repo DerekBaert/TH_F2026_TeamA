@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://d3b1l7fgub5l8"]
+[gd_scene format=3 uid="uid://davxtejtee2p"]
 
 [ext_resource type="Script" uid="uid://bdqjgoiyxcbe8" path="res://button_mash.gd" id="1_cpwfe"]
 [ext_resource type="Texture2D" uid="uid://h6gu3vykl7gd" path="res://Image_50F634E1-FF05-4649-BE0C-C8972267C67B.png" id="2_53rd4"]
