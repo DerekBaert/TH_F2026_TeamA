@@ -6,10 +6,10 @@ func _ready():
 	$AnimatedSprite2D.animation = mob_types.pick_random()
 	$AnimatedSprite2D.play()
 	print("mob summon")
-	var mob_spawn_location = $MobPath/MobSpawnLocation
+	var mob_spawn_location = $"../MobPath/MobSpawnLocation"
 	mob_spawn_location.progress_ratio = randf()
 	print(mob_spawn_location.position)
-	position.x = mob_spawn_location.position.x
+	global_position.x = mob_spawn_location.global_position.x
 	print(seconds - 3)
 	await get_tree().create_timer(seconds - 3).timeout #change to the timer thingymabob
 	gravity_scale = 1.0
