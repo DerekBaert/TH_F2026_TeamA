@@ -15,12 +15,15 @@ func _process(_delta):
 		
 func WinCondition():
 	print("YIPPPEEEE XANDER STINKY")
-	Func.gobackWin()
+	#Func.gobackWin()
 	
 
 
 func _on_timer_timer_ended() -> void:
-	Func.gobackLose()
+	if win == true:
+		Func.gobackWin()
+	else:
+		Func.gobackLose()
 	pass # Replace with function body.
 
 

@@ -1,5 +1,5 @@
 extends Control
-var Minigame :int = randi_range(1,1)
+var Minigame :int = randi_range(1,4)
 func _ready() -> void:
 	if Var.SpeedupScore >=1:
 		Var.SpeedupScore = 0
