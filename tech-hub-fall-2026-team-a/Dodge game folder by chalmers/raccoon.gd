@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 @export var speed: int = 600
 @export var acceleration: int = 60
-@export var jump_speed: int = -speed * 2 #change this to add back jumping
+@export var jump_speed: int = -speed * 2.5 #change this to add back jumping
 @export var gravity: int = speed * 8
 @onready var animations: AnimatedSprite2D = $AnimatedSprite2D
 signal hit
