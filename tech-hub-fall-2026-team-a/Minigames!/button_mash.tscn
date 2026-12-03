@@ -48,12 +48,12 @@ offset_bottom = 895.0
 
 [node name="Button" type="Button" parent="." unique_id=1329202555]
 layout_mode = 0
-offset_left = 803.0
-offset_top = 732.0
-offset_right = 1077.0
-offset_bottom = 877.0
+offset_left = 716.0
+offset_top = 729.0
+offset_right = 1210.0
+offset_bottom = 874.0
 theme_override_font_sizes/font_size = 100
-text = "PUSH"
+text = "Click Here"
 
 [node name="BuffRaccoon" parent="." unique_id=1970439701 instance=ExtResource("3_ohfq8")]
 position = Vector2(936, 530)
