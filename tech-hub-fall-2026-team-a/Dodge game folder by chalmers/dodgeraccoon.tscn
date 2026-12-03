@@ -71,7 +71,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8arsp"]
-size = Vector2(203.375, 123.5)
+size = Vector2(203.375, 77)
 
 [node name="Player" type="CharacterBody2D" unique_id=1416292890]
 script = ExtResource("1_4flbx")
@@ -86,12 +86,13 @@ flip_h = true
 [node name="Area2D" type="Area2D" parent="." unique_id=65995784]
 
 [node name="hurt box" type="CollisionShape2D" parent="Area2D" unique_id=744724249]
-position = Vector2(-6, 45.25)
-scale = Vector2(0.84000105, 1)
+visible = false
+position = Vector2(-6, 22)
 shape = SubResource("RectangleShape2D_8arsp")
 
 [node name="physics box" type="CollisionShape2D" parent="." unique_id=1331746806]
-position = Vector2(-6, 93)
+visible = false
+position = Vector2(-7, 109.5)
 shape = SubResource("RectangleShape2D_8arsp")
 debug_color = Color(0, 0.6438681, 0.32433748, 0.41960785)
 

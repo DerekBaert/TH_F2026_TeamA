@@ -32,10 +32,6 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_7uap0")
 
-[node name="LosingProgressTimer" type="Timer" parent="." unique_id=280217049]
-wait_time = 0.6
-autostart = true
-
 [node name="Panel" type="Panel" parent="." unique_id=2035365365]
 layout_mode = 1
 anchors_preset = 15
@@ -92,5 +88,4 @@ scale = Vector2(0.4927966, 0.47804877)
 sprite_frames = SubResource("SpriteFrames_ykfwc")
 animation = &"mash"
 
-[connection signal="timeout" from="LosingProgressTimer" to="." method="_on_losing_progress_timer_timeout"]
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b4x5q0gadhler"]
 
-[ext_resource type="Texture2D" uid="uid://bc1panfyf1o2g" path="res://CHALMERS' MINIGAME #4/IMG_0003.PNG" id="1_453mu"]
+[ext_resource type="Texture2D" uid="uid://c6pn80qdeeafj" path="res://Placeholders/IMG_6200 (2).jpg" id="1_cshku"]
 [ext_resource type="Texture2D" uid="uid://bm5o2adfcaxgo" path="res://Ryan the Raccoon.png" id="2_i8u74"]
 [ext_resource type="PackedScene" uid="uid://blk2y3iy3k03w" path="res://StartButton.tscn" id="3_ih8ls"]
 [ext_resource type="Texture2D" uid="uid://djusjdwceptx" path="res://Image_ABB2F9F8-14E1-4413-89E7-7A92605A836B (1).png" id="4_453mu"]
@@ -20,8 +20,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_453mu")
+texture = ExtResource("1_cshku")
 expand_mode = 1
+flip_h = true
+flip_v = true
 
 [node name="ImageAbb2f9f814e1441389e77a92605a836b(1)" type="Sprite2D" parent="TextureRect" unique_id=1337487032]
 position = Vector2(1185, 277)
