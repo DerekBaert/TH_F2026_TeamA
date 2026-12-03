@@ -31,7 +31,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
-size = Vector2(178, 181.33334)
+size = Vector2(181.33334, 181.33334)
 
 [node name="Mob" type="RigidBody2D" unique_id=323349407 groups=["Trash"]]
 collision_mask = 0
@@ -46,13 +46,13 @@ sprite_frames = SubResource("SpriteFrames_4y2s6")
 animation = &"Crate 2"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=309136221]
-position = Vector2(1.7499971, 1)
+position = Vector2(9.536743e-07, 1)
 scale = Vector2(0.75, 0.75)
 shape = SubResource("RectangleShape2D_onrkg")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1734421362]
 position = Vector2(160, 130)
-rect = Rect2(-224, -197, 130, 136)
+rect = Rect2(-224, -197, 127, 136)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="tree_entered" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_tree_entered"]
