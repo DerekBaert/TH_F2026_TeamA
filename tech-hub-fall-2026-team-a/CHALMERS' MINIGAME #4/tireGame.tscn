@@ -2,8 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://beoux0hpw1f35" path="res://CHALMERS' MINIGAME #4/Skateboard_raccoon.tscn" id="1_8rfo0"]
 [ext_resource type="PackedScene" uid="uid://da2v4ppaf14hc" path="res://CHALMERS' MINIGAME #4/victory.tscn" id="2_qr7mb"]
-[ext_resource type="PackedScene" uid="uid://bso7lejyybem4" path="res://Dodge game folder by chalmers/land.tscn" id="3_o3jjb"]
-[ext_resource type="PackedScene" uid="uid://bso7lejyybem4" path="res://Dodge game folder by chalmers/land.tscn" id="4_qr7mb"]
+[ext_resource type="PackedScene" uid="uid://bkha484qymv8c" path="res://Dodge game folder by chalmers/land.tscn" id="4_qr7mb"]
 [ext_resource type="PackedScene" uid="uid://cultjrswldndq" path="res://CHALMERS' MINIGAME #4/TeleportBackToStart.tscn" id="5_o3jjb"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="6_ectoh"]
 [ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="7_h3j5i"]
@@ -19,19 +18,19 @@ SPEED = 350.0
 [node name="victory" parent="." unique_id=1287505344 instance=ExtResource("2_qr7mb")]
 position = Vector2(1703, 524)
 
-[node name="Platform0" parent="." unique_id=430544565 instance=ExtResource("3_o3jjb")]
+[node name="Platform0" parent="." unique_id=430544565 instance=ExtResource("4_qr7mb")]
 position = Vector2(-251, 754)
+rotation = 1.5707964
 scale = Vector2(1.6000011, 0.8)
-script = null
 
-[node name="Platform1" parent="." unique_id=1126053370 instance=ExtResource("3_o3jjb")]
+[node name="Platform1" parent="." unique_id=1126053370 instance=ExtResource("4_qr7mb")]
 position = Vector2(533, 647)
-script = null
+rotation = 1.5707964
 
-[node name="platform2" parent="." unique_id=1721238205 instance=ExtResource("3_o3jjb")]
+[node name="platform2" parent="." unique_id=1721238205 instance=ExtResource("4_qr7mb")]
 position = Vector2(1117, 729)
+rotation = 1.5707964
 scale = Vector2(0.9, 0.9)
-script = null
 
 [node name="flagplatform" parent="." unique_id=1642838507 instance=ExtResource("4_qr7mb")]
 position = Vector2(1806, 587)
