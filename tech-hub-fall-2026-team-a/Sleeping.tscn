@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://dgfund0jhvgeu" path="res://Raccoon Win/Image_52499C06-9D0F-4767-B04B-B03885361661.png" id="5_0hidj"]
 [ext_resource type="Texture2D" uid="uid://cawhc7qaygqqc" path="res://Raccoon Win/Image_A1BED957-716C-4DBA-B014-C90ED7155243.png" id="6_r80wl"]
 [ext_resource type="Texture2D" uid="uid://d3jihg045x7p0" path="res://Raccoon Win/Image_F8F22F0F-0E05-40FE-BA00-AD3FD774BF9C.png" id="7_gf185"]
+[ext_resource type="Texture2D" uid="uid://b07xgdcsh6wyk" path="res://UIAssets/Image_DF311C1E-078E-412C-9288-FA5C75EDF880.png" id="10_r80wl"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{
@@ -72,6 +73,34 @@ tracks/1/keys = {
 "update": 0,
 "values": [Vector2(3, 3)]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ImageDf311c1e078e412c9288Fa5c75edf880:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(662.00006, -148)]
+}
+
+[sub_resource type="Animation" id="Animation_gf185"]
+resource_name = "SpeedUp"
+length = 1.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ImageDf311c1e078e412c9288Fa5c75edf880:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 1, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(662.00006, -148), Vector2(660, 227), Vector2(660, 227), Vector2(660, -157)]
+}
 
 [sub_resource type="Animation" id="Animation_kthky"]
 resource_name = "Transition"
@@ -104,6 +133,7 @@ tracks/1/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_erorw"]
 _data = {
 &"RESET": SubResource("Animation_erorw"),
+&"SpeedUp": SubResource("Animation_gf185"),
 &"Transition": SubResource("Animation_kthky")
 }
 
@@ -120,6 +150,7 @@ script = ExtResource("1_erorw")
 position = Vector2(990, 510)
 sprite_frames = SubResource("SpriteFrames_ryflk")
 animation = &"Sleep"
+autoplay = "Sleep"
 frame_progress = 0.25390035
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=32261322]
@@ -147,5 +178,10 @@ offset_left = -173.0
 offset_top = -2.0
 offset_right = -173.0
 offset_bottom = -2.0
+
+[node name="ImageDf311c1e078e412c9288Fa5c75edf880" type="Sprite2D" parent="." unique_id=1330501842]
+position = Vector2(662.00006, -148)
+scale = Vector2(15, 15)
+texture = ExtResource("10_r80wl")
 
 [connection signal="timeout" from="ChangeMinigames" to="." method="ChangeMinigames"]

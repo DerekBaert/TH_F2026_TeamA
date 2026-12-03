@@ -1,6 +1,11 @@
 extends Control
-var Minigame :int = randi_range(1,4)
-
+var Minigame :int = randi_range(1,1)
+func _ready() -> void:
+	if Var.SpeedupScore >=1:
+		Var.SpeedupScore = 0
+		Var.timeMult += 0.1
+		$AnimationPlayer.play("SpeedUp")
+	Engine.time_scale = Var.timeMult
 func SceneSwitch():
 	match Minigame:
 		1:
