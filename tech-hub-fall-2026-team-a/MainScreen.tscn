@@ -34,4 +34,5 @@ scale = Vector2(0.15416665, 0.15416667)
 texture = ExtResource("2_i8u74")
 
 [node name="Node2D" parent="." unique_id=1815976959 instance=ExtResource("3_ih8ls")]
-position = Vector2(1206, 416)
+position = Vector2(1384, 484)
+scale = Vector2(0.4, 0.4)
