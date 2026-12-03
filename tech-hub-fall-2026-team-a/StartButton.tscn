@@ -1,14 +1,22 @@
 [gd_scene format=3 uid="uid://blk2y3iy3k03w"]
 
 [ext_resource type="Script" uid="uid://cghd8fkakmwde" path="res://StartButton.gd" id="1_tdweq"]
+[ext_resource type="Texture2D" uid="uid://dkibpa8pnuujr" path="res://startButton.png" id="2_tcgu8"]
 
 [node name="Node2D" type="Node2D" unique_id=1815976959]
 
-[node name="Button" type="Button" parent="." unique_id=607019954]
-offset_right = 345.48386
-offset_bottom = 85.0
+[node name="StartButton" type="Sprite2D" parent="." unique_id=808401862]
+position = Vector2(0, 21)
+scale = Vector2(0.4260417, 0.42604166)
+texture = ExtResource("2_tcgu8")
+
+[node name="Button" type="Button" parent="StartButton" unique_id=607019954]
+offset_left = -563.32513
+offset_top = -659.55994
+offset_right = 980.67487
+offset_bottom = 308.44006
 theme_override_font_sizes/font_size = 42
-text = "START BUTTON"
+icon = ExtResource("2_tcgu8")
 script = ExtResource("1_tdweq")
 
-[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="StartButton/Button" to="StartButton/Button" method="_on_pressed"]
