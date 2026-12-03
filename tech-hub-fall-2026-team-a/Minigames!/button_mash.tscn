@@ -1,8 +1,26 @@
-[gd_scene format=3 uid="uid://cyc8xljps0qib"]
+[gd_scene format=3 uid="uid://d3b1l7fgub5l8"]
 
 [ext_resource type="Script" uid="uid://bdqjgoiyxcbe8" path="res://button_mash.gd" id="1_cpwfe"]
+[ext_resource type="Texture2D" uid="uid://h6gu3vykl7gd" path="res://Image_50F634E1-FF05-4649-BE0C-C8972267C67B.png" id="2_53rd4"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="2_ohfq8"]
 [ext_resource type="PackedScene" uid="uid://b1qijfsgepwxx" path="res://buff_raccoon.tscn" id="3_ohfq8"]
+[ext_resource type="Texture2D" uid="uid://og7udb76tx4c" path="res://Image_01B4DAEA-1B17-41E0-9ECD-DB30D205EEE0.png" id="4_11exp"]
+[ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="4_o657g"]
+[ext_resource type="Texture2D" uid="uid://b5akfg1jr5mtk" path="res://Image_267D7BAF-C91F-49E6-A955-AB698A9D2DD1.png" id="5_53rd4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7qckb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_11exp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_53rd4")
+}],
+"loop": 0,
+"name": &"mash",
+"speed": 120.0
+}]
 
 [node name="ButtonMash" type="Control" unique_id=383932915]
 layout_mode = 3
@@ -20,6 +38,11 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Image50f634e1Ff054649Be0cC8972267c67b" type="Sprite2D" parent="Panel" unique_id=435289796]
+position = Vector2(989, 523)
+scale = Vector2(0.9004087, 0.84811825)
+texture = ExtResource("2_53rd4")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=342202280]
 layout_mode = 0
@@ -39,6 +62,7 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "1"
 
+<<<<<<< Updated upstream
 [node name="Timer" parent="." unique_id=1075798 instance=ExtResource("2_ohfq8")]
 layout_mode = 1
 offset_left = 126.0
@@ -55,10 +79,36 @@ offset_bottom = 874.0
 theme_override_font_sizes/font_size = 100
 text = "Click Here"
 
+=======
+>>>>>>> Stashed changes
 [node name="BuffRaccoon" parent="." unique_id=1970439701 instance=ExtResource("3_ohfq8")]
-position = Vector2(936, 530)
+position = Vector2(996.00006, 577)
 scale = Vector2(0.3, 0.3)
 
-[connection signal="timerEnded" from="Timer" to="." method="_on_timer_timer_ended"]
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="Button" to="BuffRaccoon" method="_on_button_pressed"]
+[node name="Outscreen" parent="." unique_id=264902749 instance=ExtResource("4_o657g")]
+
+[node name="Button" type="Button" parent="Outscreen" unique_id=1329202555]
+offset_left = 767.0
+offset_top = 774.0
+offset_right = 1197.0
+offset_bottom = 919.0
+theme_override_font_sizes/font_size = 100
+text = "   PUSH   "
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Outscreen/Button" unique_id=637335163]
+position = Vector2(200, -296)
+scale = Vector2(0.53233194, 0.56625706)
+sprite_frames = SubResource("SpriteFrames_7qckb")
+animation = &"mash"
+
+[node name="Timer" parent="Outscreen" unique_id=1075798 instance=ExtResource("2_ohfq8")]
+offset_left = 107.0
+offset_top = 906.0
+offset_right = 107.0
+offset_bottom = 906.0
+
+[connection signal="button_down" from="Outscreen/Button" to="." method="_on_button_button_down"]
+[connection signal="button_up" from="Outscreen/Button" to="." method="_on_button_button_up"]
+[connection signal="pressed" from="Outscreen/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Outscreen/Button" to="BuffRaccoon" method="_on_button_pressed"]
+[connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]
