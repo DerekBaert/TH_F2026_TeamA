@@ -39,3 +39,9 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		SPEED = 0
 		$AnimatedSprite2D.animation = "Stopped"
 		print(WIN) #victory thingy
+
+func _on_timer_timer_ended() -> void:
+	if WIN == true:
+		Func.gobackWin()
+	else:
+		Func.gobackLose()
