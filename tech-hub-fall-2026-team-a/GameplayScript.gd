@@ -1,7 +1,7 @@
 extends Control
-var Minigame :int = randi_range(1,4)
+var Minigame :int = randi_range(1,5)
 func _ready() -> void:
-	if Var.SpeedupScore >=1:
+	if Var.SpeedupScore >=5:
 		Var.SpeedupScore = 0
 		Var.timeMult += 0.1
 		$AnimationPlayer.play("SpeedUp")
