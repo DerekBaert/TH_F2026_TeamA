@@ -35,3 +35,10 @@ func _on_button_button_up() -> void:
 func _on_button_button_down() -> void:
 	$Outscreen/Button/AnimatedSprite2D.frame = 1
 	pass # Replace with function body.
+
+
+func _on_timer_timeout() -> void:
+	points -= 1
+	%Label2.text = str(points)
+	if 0 >= points:
+		points = 0
