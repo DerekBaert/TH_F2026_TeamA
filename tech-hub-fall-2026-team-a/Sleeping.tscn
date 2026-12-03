@@ -30,7 +30,7 @@ animations = [{
 }],
 "loop": 2,
 "name": &"Sleep",
-"speed": 1.0
+"speed": 2.0
 }, {
 "frames": [{
 "duration": 1.0,
