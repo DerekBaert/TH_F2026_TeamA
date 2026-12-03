@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 var WIN = false
-var SPEED = 400.0
+@export var SPEED = 400.0
 const JUMP_VELOCITY = -600.0
 signal hit
 

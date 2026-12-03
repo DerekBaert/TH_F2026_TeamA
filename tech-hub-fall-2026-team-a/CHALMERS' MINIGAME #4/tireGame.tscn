@@ -2,38 +2,39 @@
 
 [ext_resource type="PackedScene" uid="uid://beoux0hpw1f35" path="res://CHALMERS' MINIGAME #4/Skateboard_raccoon.tscn" id="1_8rfo0"]
 [ext_resource type="PackedScene" uid="uid://da2v4ppaf14hc" path="res://CHALMERS' MINIGAME #4/victory.tscn" id="2_qr7mb"]
-[ext_resource type="PackedScene" uid="uid://bso7lejyybem4" path="res://Dodge game folder by chalmers/land.tscn" id="4_qr7mb"]
+[ext_resource type="PackedScene" uid="uid://bso7lejyybem4" path="res://CHALMERS' MINIGAME #4/platforms.tscn" id="3_o3jjb"]
+[ext_resource type="PackedScene" uid="uid://bkha484qymv8c" path="res://Dodge game folder by chalmers/land.tscn" id="4_qr7mb"]
 [ext_resource type="PackedScene" uid="uid://cultjrswldndq" path="res://CHALMERS' MINIGAME #4/TeleportBackToStart.tscn" id="5_o3jjb"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="6_ectoh"]
+[ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="7_h3j5i"]
+[ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="7_w0fwh"]
 
 [node name="game scene" type="Node2D" unique_id=1588718868]
-position = Vector2(53, 25)
 
 [node name="Tire Raccoon" parent="." unique_id=794382885 instance=ExtResource("1_8rfo0")]
-position = Vector2(70, -27)
+position = Vector2(-153, 675)
 scale = Vector2(1.2, 1.2)
+SPEED = 350.0
 
 [node name="victory" parent="." unique_id=1287505344 instance=ExtResource("2_qr7mb")]
-position = Vector2(1951, 330)
+position = Vector2(1703, 524)
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=837730294]
-position = Vector2(1078, 16)
-zoom = Vector2(0.9, 0.9)
+[node name="Platform0" parent="." unique_id=430544565 instance=ExtResource("3_o3jjb")]
+position = Vector2(-251, 754)
+scale = Vector2(1.6000011, 0.8)
+script = null
 
-[node name="Platform0" parent="." unique_id=430544565 instance=ExtResource("4_qr7mb")]
-position = Vector2(199, 355)
-rotation = 1.5707964
+[node name="Platform1" parent="." unique_id=1126053370 instance=ExtResource("3_o3jjb")]
+position = Vector2(533, 647)
+script = null
 
-[node name="Platform1" parent="." unique_id=1126053370 instance=ExtResource("4_qr7mb")]
-position = Vector2(866, 368)
-rotation = 1.5707964
-
-[node name="platform2" parent="." unique_id=1721238205 instance=ExtResource("4_qr7mb")]
-position = Vector2(1473, 371)
-rotation = 1.5707964
+[node name="platform2" parent="." unique_id=1721238205 instance=ExtResource("3_o3jjb")]
+position = Vector2(1117, 729)
+scale = Vector2(0.9, 0.9)
+script = null
 
 [node name="flagplatform" parent="." unique_id=1642838507 instance=ExtResource("4_qr7mb")]
-position = Vector2(2018, 397)
+position = Vector2(1806, 587)
 rotation = 1.5714195
 
 [node name="teleporter" parent="." unique_id=364712057 instance=ExtResource("5_o3jjb")]
@@ -47,11 +48,17 @@ position = Vector2(2173, 140.99988)
 rotation = 1.5528715
 
 [node name="wall" parent="." unique_id=162013737 instance=ExtResource("4_qr7mb")]
-position = Vector2(-216, 573)
+position = Vector2(-432, 1078)
 rotation = -1.5765656
 
-[node name="Timer" parent="." unique_id=235282551 instance=ExtResource("6_ectoh")]
+[node name="Transition" parent="." unique_id=665164855 instance=ExtResource("7_w0fwh")]
+offset_transform_enabled = true
+
+[node name="Outscreen" parent="." unique_id=264902749 instance=ExtResource("7_h3j5i")]
+
+[node name="Timer" parent="Outscreen" unique_id=235282551 instance=ExtResource("6_ectoh")]
 offset_left = 107.0
-offset_top = -389.0
+offset_top = 910.0
 offset_right = 107.0
-offset_bottom = -389.0
+offset_bottom = 910.0
+seconds = 6

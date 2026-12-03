@@ -43,11 +43,11 @@ scale = Vector2(0.07142857, 0.5)
 texture = ExtResource("6_nisqu")
 
 [node name="Platform4" parent="." unique_id=183026001 instance=ExtResource("2_wbv6k")]
-position = Vector2(939.00006, 387.00003)
+position = Vector2(991.00006, 389)
 scale = Vector2(11.085, 1.589)
 
 [node name="Shelf1_png3" type="Sprite2D" parent="Platform4" unique_id=595143472]
-position = Vector2(-0.5412779, 8.810552)
+position = Vector2(0, 9.9999695)
 scale = Vector2(0.07142857, 0.5)
 texture = ExtResource("6_nisqu")
 
