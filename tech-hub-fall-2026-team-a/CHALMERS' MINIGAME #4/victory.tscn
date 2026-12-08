@@ -22,7 +22,7 @@ animations = [{
 "texture": ExtResource("5_m0b3d")
 }],
 "loop": 1,
-"name": &"default",
+"name": &"Waving",
 "speed": 8.0
 }]
 
@@ -36,7 +36,8 @@ script = ExtResource("1_v31sk")
 position = Vector2(7.5854187, -0.6949558)
 scale = Vector2(0.13848694, 0.12720129)
 sprite_frames = SubResource("SpriteFrames_4y2s6")
-frame_progress = 0.8036545
+animation = &"Waving"
+frame_progress = 0.90571094
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=667793164]
 position = Vector2(2.25, 1)
