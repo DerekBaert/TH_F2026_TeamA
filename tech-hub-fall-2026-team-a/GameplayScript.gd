@@ -1,6 +1,7 @@
 extends Control
-var Minigame :int = randi_range(1,5)
+var Minigame :int = randi_range(0,4)
 func _ready() -> void:
+	$Instructions.frame = Minigame
 	$TransitionPlayer.play("TransitionIn")
 	if Var.Lives == 0:
 		get_tree().change_scene_to_file("res://Gameover.tscn")
@@ -12,15 +13,15 @@ func _ready() -> void:
 	Engine.time_scale = Var.timeMult
 func SceneSwitch():
 	match Minigame:
-		1:
+		0:
 			get_tree().change_scene_to_file("res://Minigames!/Goingtobed.tscn")
-		2:
+		1:
 			get_tree().change_scene_to_file("res://Dodge game folder by chalmers/THING.tscn")
-		3:
+		2:
 			get_tree().change_scene_to_file("res://Minigames!/space_mash.tscn")
-		4:
+		3:
 			get_tree().change_scene_to_file("res://Minigames!/button_mash.tscn")
-		5:
+		4:
 			get_tree().change_scene_to_file("res://CHALMERS' MINIGAME #4/tireGame.tscn")
 		_:
 			pass
