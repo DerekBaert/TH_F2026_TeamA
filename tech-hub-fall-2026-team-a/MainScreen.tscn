@@ -28,11 +28,11 @@ position = Vector2(1185, 277)
 scale = Vector2(0.45376292, 0.44249332)
 texture = ExtResource("4_453mu")
 
+[node name="Node2D" parent="TextureRect/ImageAbb2f9f814e1441389e77a92605a836b(1)" unique_id=1815976959 instance=ExtResource("3_ih8ls")]
+position = Vector2(429.7399, 438.4247)
+scale = Vector2(0.33056912, 0.33898818)
+
 [node name="RyanTheRaccoon" type="Sprite2D" parent="." unique_id=1876532791]
 position = Vector2(1721, -75)
 scale = Vector2(0.15416665, 0.15416667)
 texture = ExtResource("2_i8u74")
-
-[node name="Node2D" parent="." unique_id=1815976959 instance=ExtResource("3_ih8ls")]
-position = Vector2(1384, 484)
-scale = Vector2(0.4, 0.4)

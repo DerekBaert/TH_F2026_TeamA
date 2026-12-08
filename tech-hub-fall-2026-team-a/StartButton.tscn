@@ -1,17 +1,18 @@
 [gd_scene format=3 uid="uid://blk2y3iy3k03w"]
 
-[ext_resource type="Texture2D" uid="uid://bsijfd8snwg05" path="res://unnamed (2).png" id="1_tcgu8"]
+[ext_resource type="Texture2D" uid="uid://bdii3ns67uqt3" path="res://Image_EC0E8CD9-4C75-4594-9C44-DD02CE3A6019.png" id="1_tcgu8"]
 [ext_resource type="Script" uid="uid://cghd8fkakmwde" path="res://StartButton.gd" id="1_tdweq"]
 
 [node name="Node2D" type="Node2D" unique_id=1815976959]
 
 [node name="Button" type="Button" parent="." unique_id=607019954]
-offset_left = -182.0
-offset_top = -179.0
-offset_right = 176.0
-offset_bottom = 85.0
+offset_left = -1186.0
+offset_top = -815.0
+offset_right = 1182.0
+offset_bottom = 833.0
 theme_override_font_sizes/font_size = 42
 icon = ExtResource("1_tcgu8")
+flat = true
 script = ExtResource("1_tdweq")
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
