@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://vogvgcfcjpbe"]
 
-[ext_resource type="Script" uid="uid://dx3ttnwipvp0g" path="res://CreditsButton.gd" id="1_10o6l"]
+[ext_resource type="Script" uid="uid://dx3ttnwipvp0g" path="res://credits things/CreditsButton.gd" id="1_10o6l"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bu23t"]
 
