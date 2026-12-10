@@ -2,19 +2,11 @@ extends StaticBody2D
 @onready var animation = $AnimationPlayer
 @onready var sprite = $Sprite2D
 
-func _physics_process(delta):
-	
-	if Input.is_action_just_pressed("jump"):
-		animation.play("Lifting")
-		
-	if animation.current_animation != "Lifting":
-		animation.play("BuffIdle")
-		
-	
-
-
 func _on_button_pressed() -> void:
 	animation.play("Lifting")
+
+	pass # Replace with function body.
+
+func _physics_process(_delta: float) -> void:
 	if animation.current_animation != "Lifting":
 		animation.play("BuffIdle")
-	pass # Replace with function body.
