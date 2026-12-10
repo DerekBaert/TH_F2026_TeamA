@@ -1,5 +1,5 @@
 extends Control
-var MinigamesMax = 4 #maximum ammount of minigames
+var MinigamesMax = 5 #maximum ammount of minigames
 
 
 func _ready() -> void:
