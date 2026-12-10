@@ -2,14 +2,17 @@
 
 [ext_resource type="PackedScene" uid="uid://beoux0hpw1f35" path="res://CHALMERS' MINIGAME #4/Skateboard_raccoon.tscn" id="1_8rfo0"]
 [ext_resource type="Texture2D" uid="uid://btpq5cwo2h5ae" path="res://Image_B0C01D37-20C1-4AB0-B788-D738DFCD432C.png" id="1_h3j5i"]
+[ext_resource type="Script" uid="uid://ckkcp6gsqkemy" path="res://TireGameScript.gd" id="1_l8enm"]
 [ext_resource type="PackedScene" uid="uid://da2v4ppaf14hc" path="res://CHALMERS' MINIGAME #4/victory.tscn" id="2_qr7mb"]
 [ext_resource type="PackedScene" uid="uid://bkha484qymv8c" path="res://Dodge game folder by chalmers/land.tscn" id="4_qr7mb"]
 [ext_resource type="PackedScene" uid="uid://cultjrswldndq" path="res://CHALMERS' MINIGAME #4/TeleportBackToStart.tscn" id="5_o3jjb"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="6_ectoh"]
 [ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="7_h3j5i"]
 [ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="7_w0fwh"]
+[ext_resource type="AudioStream" uid="uid://dl4araf1m1y6e" path="res://Songs, Music and Sound/song 2 by chalmers2.mp3" id="10_tafjb"]
 
 [node name="game scene" type="Node2D" unique_id=1588718868]
+script = ExtResource("1_l8enm")
 
 [node name="ImageB0c01d3720c14ab0B788D738dfcd432c" type="Sprite2D" parent="." unique_id=1306298095]
 position = Vector2(942, 505)
@@ -66,6 +69,8 @@ offset_left = 107.0
 offset_top = 910.0
 offset_right = 107.0
 offset_bottom = 910.0
-seconds = 6
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=2138508605]
+stream = ExtResource("10_tafjb")
 
 [connection signal="timerEnded" from="Outscreen/Timer" to="Tire Raccoon" method="_on_timer_timer_ended"]

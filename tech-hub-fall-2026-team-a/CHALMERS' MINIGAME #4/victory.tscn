@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://da2v4ppaf14hc"]
 
 [ext_resource type="Script" uid="uid://jyqmwkeb55fn" path="res://CHALMERS' MINIGAME #4/Victory.gd" id="1_v31sk"]
-[ext_resource type="Texture2D" uid="uid://1hm3v0fyrwvy" path="res://CHALMERS' MINIGAME #4/Image_4EBED90F-E519-4FC9-83FF-DBF4460BE77B.png" id="2_twqd7"]
-[ext_resource type="Texture2D" uid="uid://0ucx07alxx6t" path="res://CHALMERS' MINIGAME #4/Image_85FAA9A7-4EDF-471C-934F-CE55E25FCF59.png" id="3_khuwg"]
-[ext_resource type="Texture2D" uid="uid://wwfbfgfi3qsn" path="res://CHALMERS' MINIGAME #4/Image_D67F1410-39CA-4734-9E04-38B6318EE6D7.png" id="4_uwy54"]
-[ext_resource type="Texture2D" uid="uid://y6rm5llv00m6" path="res://CHALMERS' MINIGAME #4/Image_EBB0D38A-769D-41EC-94B0-C6800F138878.png" id="5_m0b3d"]
+[ext_resource type="Texture2D" uid="uid://1hm3v0fyrwvy" path="res://CHALMERS' MINIGAME #4/Flag.png" id="2_twqd7"]
+[ext_resource type="Texture2D" uid="uid://0ucx07alxx6t" path="res://CHALMERS' MINIGAME #4/Flag2.png" id="3_khuwg"]
+[ext_resource type="Texture2D" uid="uid://wwfbfgfi3qsn" path="res://CHALMERS' MINIGAME #4/Flag3.png" id="4_uwy54"]
+[ext_resource type="Texture2D" uid="uid://y6rm5llv00m6" path="res://CHALMERS' MINIGAME #4/Flag4.png" id="5_m0b3d"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_4y2s6"]
 animations = [{
