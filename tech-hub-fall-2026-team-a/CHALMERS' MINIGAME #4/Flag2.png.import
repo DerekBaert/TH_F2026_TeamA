@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://0ucx07alxx6t"
-path="res://.godot/imported/Image_85FAA9A7-4EDF-471C-934F-CE55E25FCF59.png-f5a1bddabf4038be3fdf0d81e12d51e2.ctex"
+path="res://.godot/imported/Flag2.png-6e3654f3b0c2e69534897dea14ecb803.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://CHALMERS' MINIGAME #4/Image_85FAA9A7-4EDF-471C-934F-CE55E25FCF59.png"
-dest_files=["res://.godot/imported/Image_85FAA9A7-4EDF-471C-934F-CE55E25FCF59.png-f5a1bddabf4038be3fdf0d81e12d51e2.ctex"]
+source_file="res://CHALMERS' MINIGAME #4/Flag2.png"
+dest_files=["res://.godot/imported/Flag2.png-6e3654f3b0c2e69534897dea14ecb803.ctex"]
 
 [params]
 
