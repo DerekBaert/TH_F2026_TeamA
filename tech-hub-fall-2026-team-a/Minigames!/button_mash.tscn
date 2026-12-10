@@ -12,6 +12,11 @@
 [ext_resource type="Texture2D" uid="uid://b2dy3m8t1igsy" path="res://Flower Minigame Assets/Shower1.png" id="10_f4q0q"]
 [ext_resource type="Texture2D" uid="uid://tc5x0i58uwqs" path="res://Flower Minigame Assets/Shower2.png" id="11_cjl1r"]
 [ext_resource type="Script" uid="uid://gsmdf2jusecq" path="res://Minigames!/shower.gd" id="12_66760"]
+[ext_resource type="Texture2D" uid="uid://4j4lkuoyfkvg" path="res://Flower Minigame Assets/Sprout.png" id="13_w21vx"]
+[ext_resource type="Texture2D" uid="uid://cy321hnwkh1gt" path="res://Flower Minigame Assets/Bloom.png" id="14_ckagd"]
+[ext_resource type="Texture2D" uid="uid://crk8206ehy3a4" path="res://Flower Minigame Assets/MoonFlower.png" id="15_lk6r0"]
+[ext_resource type="Texture2D" uid="uid://d4nv7lb26cfxj" path="res://Flower Minigame Assets/Poppy.png" id="16_lmbpj"]
+[ext_resource type="Texture2D" uid="uid://ldee4yb4gou0" path="res://Flower Minigame Assets/IDontEvenKnowWhatFlowerThisIs.png" id="17_btplv"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7qckb"]
 animations = [{
@@ -69,6 +74,27 @@ animations = [{
 }]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_wmiy7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_w21vx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ckagd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_lk6r0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lmbpj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_btplv")
+}],
+"loop": 0,
+"name": &"flower",
+"speed": 5.0
+}]
 
 [node name="ButtonMash" type="Control" unique_id=383932915]
 layout_mode = 3
@@ -152,7 +178,13 @@ autoplay = "Idle"
 script = ExtResource("12_66760")
 
 [node name="Flower" type="AnimatedSprite2D" parent="Shower" unique_id=843753089]
+position = Vector2(1144.1177, 361.76465)
+scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_wmiy7")
+animation = &"flower"
+autoplay = "flower"
+frame = 4
+frame_progress = 1.0
 
 [connection signal="button_down" from="Outscreen/Button" to="." method="_on_button_button_down"]
 [connection signal="button_up" from="Outscreen/Button" to="." method="_on_button_button_up"]
