@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://dr6l2xpevjlcx" path="res://credits things/b094c99f-74a5-4abd-bb38-780aba579123.png" id="1_ng084"]
 [ext_resource type="PackedScene" uid="uid://cnd74rt04n46o" path="res://BackToTitleScreen.tscn" id="2_fpkrc"]
 [ext_resource type="Script" uid="uid://du7hrknpl51tv" path="res://credits things/Credits screen.gd" id="2_unx56"]
-[ext_resource type="AudioStream" uid="uid://clqj8t12hv4s1" path="res://song 4 by chalmers, rain.mp3" id="4_fwdnt"]
+[ext_resource type="AudioStream" uid="uid://clqj8t12hv4s1" path="res://Songs, Music and Sound/song 4 by chalmers, rain.mp3" id="4_fwdnt"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fpkrc"]
 atlas = ExtResource("1_ng084")
@@ -41,7 +41,7 @@ script = ExtResource("2_unx56")
 position = Vector2(-5.000122, -3.999878)
 scale = Vector2(0.3347561, 0.3347561)
 sprite_frames = SubResource("SpriteFrames_4y2s6")
-frame_progress = 0.8660671
+frame_progress = 0.81957203
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1238134891]
 zoom = Vector2(1.9, 1.9)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://clqj8t12hv4s1"
+path="res://.godot/imported/song 4 by chalmers, rain.mp3-1cd7d034562dde5494e0ef55345a8db9.mp3str"
+
+[deps]
+
+source_file="res://Songs, Music and Sound/song 4 by chalmers, rain.mp3"
+dest_files=["res://.godot/imported/song 4 by chalmers, rain.mp3-1cd7d034562dde5494e0ef55345a8db9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
