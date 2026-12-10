@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://kdr7nxwc47ah"]
+
+[ext_resource type="Texture2D" uid="uid://dr6l2xpevjlcx" path="res://credits things/b094c99f-74a5-4abd-bb38-780aba579123.png" id="1_ng084"]
+[ext_resource type="PackedScene" uid="uid://cnd74rt04n46o" path="res://BackToTitleScreen.tscn" id="2_fpkrc"]
+[ext_resource type="Script" uid="uid://du7hrknpl51tv" path="res://credits things/Credits screen.gd" id="2_unx56"]
+[ext_resource type="AudioStream" uid="uid://clqj8t12hv4s1" path="res://Songs, Music and Sound/song 4 by chalmers, rain.mp3" id="4_fwdnt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fpkrc"]
+atlas = ExtResource("1_ng084")
+region = Rect2(0, 0, 2360, 1640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_unx56"]
+atlas = ExtResource("1_ng084")
+region = Rect2(2360, 0, 2360, 1640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fwdnt"]
+atlas = ExtResource("1_ng084")
+region = Rect2(0, 1640, 2360, 1640)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4y2s6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fpkrc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_unx56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fwdnt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="Credits screen" type="Node2D" unique_id=517397391]
+script = ExtResource("2_unx56")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1238906338]
+position = Vector2(-5.000122, -3.999878)
+scale = Vector2(0.3347561, 0.3347561)
+sprite_frames = SubResource("SpriteFrames_4y2s6")
+frame_progress = 0.81957203
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1238134891]
+zoom = Vector2(1.9, 1.9)
+
+[node name="Node2D" parent="." unique_id=1683695346 instance=ExtResource("2_fpkrc")]
+position = Vector2(402, 218)
+scale = Vector2(3, 3)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=244095738]
+stream = ExtResource("4_fwdnt")

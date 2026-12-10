@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://c7lwvhg6kglfn"]
+
+[ext_resource type="Script" uid="uid://ig3ujr4vu2a6" path="res://ocean_cleaning.gd" id="1_2o4i8"]
+[ext_resource type="PackedScene" uid="uid://tqb1lfenblhy" path="res://platform.tscn" id="1_8aoa7"]
+[ext_resource type="PackedScene" uid="uid://dvg6ya2opax1e" path="res://player.tscn" id="2_y5q6t"]
+[ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="3_2o4i8"]
+[ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="4_8uq6u"]
+[ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="5_i4oik"]
+[ext_resource type="PackedScene" uid="uid://dsprrqoltos7e" path="res://dolphin.tscn" id="6_y5q6t"]
+
+[node name="OceanCleaning" type="Node2D" unique_id=118109291]
+script = ExtResource("1_2o4i8")
+
+[node name="Platform3" parent="." unique_id=1346656272 instance=ExtResource("1_8aoa7")]
+position = Vector2(562, 629.99994)
+scale = Vector2(9.38, 1.34)
+
+[node name="Platform4" parent="." unique_id=832094600 instance=ExtResource("1_8aoa7")]
+position = Vector2(1671, 357)
+scale = Vector2(25.629343, -0.9547833)
+
+[node name="Ground" parent="." unique_id=2128868720 instance=ExtResource("1_8aoa7")]
+position = Vector2(954, 1167.0001)
+scale = Vector2(200.48146, 29.87828)
+
+[node name="Player" parent="." unique_id=942199509 instance=ExtResource("2_y5q6t")]
+position = Vector2(288, 803.99994)
+scale = Vector2(0.775, 0.775)
+
+[node name="Platform5" parent="." unique_id=263492199 instance=ExtResource("1_8aoa7")]
+position = Vector2(896.99994, 778.00006)
+scale = Vector2(10.168486, 28.986483)
+
+[node name="Platform6" parent="." unique_id=1763075930 instance=ExtResource("1_8aoa7")]
+position = Vector2(-107, 48.000004)
+scale = Vector2(10, 100)
+
+[node name="Platform7" parent="." unique_id=1346787988 instance=ExtResource("1_8aoa7")]
+position = Vector2(2029, 34.000004)
+scale = Vector2(10, 100)
+
+[node name="Platform8" parent="." unique_id=1051105249 instance=ExtResource("1_8aoa7")]
+position = Vector2(983, -490)
+rotation = 1.5707964
+scale = Vector2(10, 200)
+
+[node name="Platform9" parent="." unique_id=1230808869 instance=ExtResource("1_8aoa7")]
+position = Vector2(1296, 971.00006)
+scale = Vector2(10.168486, 28.986483)
+
+[node name="Move" type="Timer" parent="." unique_id=1004639007]
+wait_time = 7.33
+one_shot = true
+autostart = true
+
+[node name="Dolphin" parent="." unique_id=1175374015 instance=ExtResource("6_y5q6t")]
+position = Vector2(1705, 242)
+scale = Vector2(0.5, 0.5)
+
+[node name="Transition" parent="." unique_id=665164855 instance=ExtResource("5_i4oik")]
+metadata/_edit_use_anchors_ = true
+
+[node name="Outscreen" parent="." unique_id=264902749 instance=ExtResource("3_2o4i8")]
+
+[node name="Timer" parent="Outscreen" unique_id=235282551 instance=ExtResource("4_8uq6u")]
+z_index = 2
+offset_left = 105.0
+offset_top = 914.0
+offset_right = 110.0
+offset_bottom = 914.0
+seconds = 6
+metadata/_edit_use_anchors_ = true
+
+[connection signal="timeout" from="Move" to="." method="_on_time_timeout"]
+[connection signal="Win" from="Dolphin" to="." method="_on_dolphin_win"]
+[connection signal="Win" from="Dolphin" to="Player" method="_on_dolphin_win"]

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://nq7mwxd7ju0c"]
 
-[ext_resource type="Script" uid="uid://cvdy6hugt6p42" path="res://control.gd" id="1_0fbet"]
-[ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="2_62e2m"]
-[ext_resource type="PackedScene" uid="uid://b1qijfsgepwxx" path="res://buff_raccoon.tscn" id="3_qtu10"]
+[ext_resource type="Script" uid="uid://cvdy6hugt6p42" path="res://Liftingminigamecode.gd" id="1_n315r"]
+[ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="2_gq17h"]
+[ext_resource type="PackedScene" uid="uid://b1qijfsgepwxx" path="res://buff_raccoon.tscn" id="3_blvfh"]
 
 [node name="ButtonMash" type="Control" unique_id=383932915]
 layout_mode = 3
@@ -11,7 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_0fbet")
+script = ExtResource("1_n315r")
 
 [node name="Panel" type="Panel" parent="." unique_id=2035365365]
 layout_mode = 1
@@ -48,14 +48,14 @@ offset_bottom = 897.0
 theme_override_font_sizes/font_size = 100
 text = "PUSH"
 
-[node name="Timer" parent="." unique_id=1075798 instance=ExtResource("2_62e2m")]
+[node name="Timer" parent="." unique_id=1075798 instance=ExtResource("2_gq17h")]
 layout_mode = 1
 offset_left = 126.0
 offset_top = 895.0
 offset_right = 126.0
 offset_bottom = 895.0
 
-[node name="BuffRaccoon" parent="." unique_id=746043055 instance=ExtResource("3_qtu10")]
+[node name="BuffRaccoon" parent="." unique_id=746043055 instance=ExtResource("3_blvfh")]
 position = Vector2(1369, 607)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
