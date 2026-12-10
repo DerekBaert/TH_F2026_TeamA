@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://btkx5j1orhosi"]
+
+[ext_resource type="Script" uid="uid://dx3ttnwipvp0g" path="res://credits things/CreditsButton.gd" id="1_5wowf"]
+
+[node name="Credits" type="Node2D" unique_id=2036445328]
+
+[node name="Button" type="Button" parent="." unique_id=1986121401]
+offset_right = 8.0
+offset_bottom = 8.0
+theme_override_font_sizes/font_size = 50
+text = "Credits"
+script = ExtResource("1_5wowf")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

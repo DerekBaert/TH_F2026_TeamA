@@ -4,7 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://bm5o2adfcaxgo" path="res://Ryan the Raccoon.png" id="2_i8u74"]
 [ext_resource type="PackedScene" uid="uid://blk2y3iy3k03w" path="res://StartButton.tscn" id="3_ih8ls"]
 [ext_resource type="Texture2D" uid="uid://djusjdwceptx" path="res://Image_ABB2F9F8-14E1-4413-89E7-7A92605A836B (1).png" id="4_453mu"]
-[ext_resource type="PackedScene" uid="uid://vogvgcfcjpbe" path="res://credits things/CreditsScreenButton.tscn" id="5_7pmop"]
+[ext_resource type="PackedScene" uid="uid://deljnr8vnjqy1" path="res://Control screen/controlsButton.tscn" id="5_b26h7"]
+[ext_resource type="PackedScene" uid="uid://btkx5j1orhosi" path="res://credits things/creditsButton.tscn" id="6_a8wb5"]
 
 [node name="Control" type="Control" unique_id=1024039238]
 layout_mode = 3
@@ -33,10 +34,13 @@ texture = ExtResource("2_i8u74")
 position = Vector2(1438.0001, 472)
 scale = Vector2(0.7, 0.7)
 
-[node name="ControlsButton" parent="." unique_id=518753642 instance=ExtResource("5_7pmop")]
-position = Vector2(1432, 599)
-
 [node name="ImageAbb2f9f814e1441389e77a92605a836b(1)" type="Sprite2D" parent="." unique_id=1337487032]
 position = Vector2(1185, 277)
 scale = Vector2(0.45376292, 0.44249332)
 texture = ExtResource("4_453mu")
+
+[node name="Controls" parent="." unique_id=118464398 instance=ExtResource("5_b26h7")]
+position = Vector2(1402, 549)
+
+[node name="Credits" parent="." unique_id=2036445328 instance=ExtResource("6_a8wb5")]
+position = Vector2(1406, 635)
