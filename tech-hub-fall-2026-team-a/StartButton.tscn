@@ -3,14 +3,26 @@
 [ext_resource type="Texture2D" uid="uid://bsijfd8snwg05" path="res://unnamed (2).png" id="1_tcgu8"]
 [ext_resource type="Script" uid="uid://cghd8fkakmwde" path="res://StartButton.gd" id="1_tdweq"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5wbp7"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_10o6l"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tcgu8"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
 [node name="Node2D" type="Node2D" unique_id=1815976959]
 
 [node name="Button" type="Button" parent="." unique_id=607019954]
 offset_left = -182.0
 offset_top = -179.0
-offset_right = 176.0
+offset_right = 168.0
 offset_bottom = 85.0
 theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxFlat_5wbp7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_10o6l")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tcgu8")
 icon = ExtResource("1_tcgu8")
 script = ExtResource("1_tdweq")
 
