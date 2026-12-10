@@ -128,6 +128,10 @@ collision_mask = 1
 position = Vector2(1012, 51)
 collision_mask = 1
 
+[node name="Mob5" parent="." unique_id=2000273976 instance=ExtResource("4_0hol4")]
+position = Vector2(1412, 49)
+collision_mask = 1
+
 [node name="Timer" parent="." unique_id=235282551 instance=ExtResource("4_mgvbg")]
 offset_left = 118.0
 offset_top = 885.0
