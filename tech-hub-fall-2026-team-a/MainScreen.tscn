@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bm5o2adfcaxgo" path="res://Ryan the Raccoon.png" id="2_i8u74"]
 [ext_resource type="PackedScene" uid="uid://blk2y3iy3k03w" path="res://StartButton.tscn" id="3_ih8ls"]
 [ext_resource type="Texture2D" uid="uid://djusjdwceptx" path="res://Image_ABB2F9F8-14E1-4413-89E7-7A92605A836B (1).png" id="4_453mu"]
-[ext_resource type="PackedScene" uid="uid://vogvgcfcjpbe" path="res://ControlScreenButton.tscn" id="5_7pmop"]
+[ext_resource type="PackedScene" uid="uid://vogvgcfcjpbe" path="res://CreditsScreenButton.tscn" id="5_7pmop"]
 
 [node name="Control" type="Control" unique_id=1024039238]
 layout_mode = 3
