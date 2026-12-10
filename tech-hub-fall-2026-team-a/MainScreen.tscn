@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b4x5q0gadhler"]
 
-[ext_resource type="Texture2D" uid="uid://bc1panfyf1o2g" path="res://CHALMERS' MINIGAME #4/IMG_0003.PNG" id="1_453mu"]
+[ext_resource type="Texture2D" uid="uid://bc1panfyf1o2g" path="res://IMG_0003.PNG" id="1_453mu"]
 [ext_resource type="Texture2D" uid="uid://bm5o2adfcaxgo" path="res://Ryan the Raccoon.png" id="2_i8u74"]
 [ext_resource type="PackedScene" uid="uid://blk2y3iy3k03w" path="res://StartButton.tscn" id="3_ih8ls"]
 [ext_resource type="Texture2D" uid="uid://djusjdwceptx" path="res://Image_ABB2F9F8-14E1-4413-89E7-7A92605A836B (1).png" id="4_453mu"]

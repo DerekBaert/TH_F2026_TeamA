@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1hm3v0fyrwvy"
-path="res://.godot/imported/Image_4EBED90F-E519-4FC9-83FF-DBF4460BE77B.png-d7e9104b121d8af68fb4ae3b850459f0.ctex"
+uid="uid://tc5x0i58uwqs"
+path="res://.godot/imported/Shower2.png-437535191e87835b20de673b1ca4ee3e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://CHALMERS' MINIGAME #4/Image_4EBED90F-E519-4FC9-83FF-DBF4460BE77B.png"
-dest_files=["res://.godot/imported/Image_4EBED90F-E519-4FC9-83FF-DBF4460BE77B.png-d7e9104b121d8af68fb4ae3b850459f0.ctex"]
+source_file="res://Flower Minigame Assets/Shower2.png"
+dest_files=["res://.godot/imported/Shower2.png-437535191e87835b20de673b1ca4ee3e.ctex"]
 
 [params]
 

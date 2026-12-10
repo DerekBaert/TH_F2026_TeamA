@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://gky5a3ocno7o"
+path="res://.godot/imported/By Cameron.mp3-5bd06852a55b4565adbd94a5af40f499.mp3str"
+
+[deps]
+
+source_file="res://Songs, Music and Sound/By Cameron.mp3"
+dest_files=["res://.godot/imported/By Cameron.mp3-5bd06852a55b4565adbd94a5af40f499.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

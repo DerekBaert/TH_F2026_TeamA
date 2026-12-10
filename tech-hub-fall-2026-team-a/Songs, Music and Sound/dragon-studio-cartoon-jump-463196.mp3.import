@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dbm5rcy1ec3s8"
+path="res://.godot/imported/dragon-studio-cartoon-jump-463196.mp3-b51dd552f97d26c047a3399e06d72af0.mp3str"
+
+[deps]
+
+source_file="res://Songs, Music and Sound/dragon-studio-cartoon-jump-463196.mp3"
+dest_files=["res://.godot/imported/dragon-studio-cartoon-jump-463196.mp3-b51dd552f97d26c047a3399e06d72af0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
