@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bdqjgoiyxcbe8" path="res://button_mash.gd" id="1_cpwfe"]
 [ext_resource type="Texture2D" uid="uid://h6gu3vykl7gd" path="res://Image_50F634E1-FF05-4649-BE0C-C8972267C67B.png" id="2_53rd4"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="2_ohfq8"]
-[ext_resource type="PackedScene" uid="uid://b1qijfsgepwxx" path="res://buff_raccoon.tscn" id="3_ohfq8"]
+[ext_resource type="PackedScene" uid="uid://bjrr7sm68dg8c" path="res://flower_raccoon.tscn" id="2_r76ky"]
 [ext_resource type="Texture2D" uid="uid://og7udb76tx4c" path="res://Image_01B4DAEA-1B17-41E0-9ECD-DB30D205EEE0.png" id="4_11exp"]
 [ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="4_o657g"]
 [ext_resource type="Texture2D" uid="uid://b5akfg1jr5mtk" path="res://Image_267D7BAF-C91F-49E6-A955-AB698A9D2DD1.png" id="5_53rd4"]
@@ -24,7 +24,6 @@ animations = [{
 }]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_u5si6"]
-load_path = "res://.godot/imported/unnamed.webp-f32752f4c1fd4f8d1ba4c57eb09de3fb.ctex"
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_0204y"]
 animations = [{
@@ -39,6 +38,8 @@ animations = [{
 "name": &"default",
 "speed": 5.0
 }]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 
 [node name="ButtonMash" type="Control" unique_id=383932915]
 layout_mode = 3
@@ -58,7 +59,7 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Image50f634e1Ff054649Be0cC8972267c67b" type="Sprite2D" parent="Panel" unique_id=435289796]
-position = Vector2(989, 523)
+position = Vector2(960, 506)
 scale = Vector2(0.9004087, 0.84811825)
 texture = ExtResource("2_53rd4")
 
@@ -79,10 +80,6 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "1"
-
-[node name="BuffRaccoon" parent="." unique_id=1970439701 instance=ExtResource("3_ohfq8")]
-position = Vector2(996.00006, 577)
-scale = Vector2(0.3, 0.3)
 
 [node name="Outscreen" parent="." unique_id=264902749 instance=ExtResource("4_o657g")]
 
@@ -105,15 +102,22 @@ offset_left = 107.0
 offset_top = 906.0
 offset_right = 107.0
 offset_bottom = 906.0
+seconds = 5
 
 [node name="MouseIcon" type="AnimatedSprite2D" parent="." unique_id=1195918948]
-position = Vector2(468, 557.0002)
+position = Vector2(2152, 658)
 scale = Vector2(0.41752753, 0.41405255)
 sprite_frames = SubResource("SpriteFrames_0204y")
 frame_progress = 0.34548184
 
+[node name="FlowerRaccoon" parent="." unique_id=1970439701 instance=ExtResource("2_r76ky")]
+position = Vector2(354.99997, 342)
+scale = Vector2(0.35, 0.35)
+
+[node name="Shower" type="AnimatedSprite2D" parent="." unique_id=932948608]
+sprite_frames = SubResource("SpriteFrames_ryflk")
+
 [connection signal="button_down" from="Outscreen/Button" to="." method="_on_button_button_down"]
 [connection signal="button_up" from="Outscreen/Button" to="." method="_on_button_button_up"]
 [connection signal="pressed" from="Outscreen/Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="Outscreen/Button" to="BuffRaccoon" method="_on_button_pressed"]
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]

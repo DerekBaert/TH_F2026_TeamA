@@ -5,4 +5,4 @@ var Highscore = 0
 var SpeedupScore = 0
 var winning = false
 var timeMult = 1
-var Minigame :int
+var Minigame

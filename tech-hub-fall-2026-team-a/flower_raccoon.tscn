@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://bjrr7sm68dg8c"]
+
+[ext_resource type="Script" uid="uid://cukey4maa26ow" path="res://flower_raccoon.gd" id="1_34kja"]
+[ext_resource type="Texture2D" uid="uid://gdbhr0dpurc6" path="res://Flower Minigame Assets/FlowerIdle.png" id="2_34kja"]
+[ext_resource type="Texture2D" uid="uid://dnfojb8b6jo3n" path="res://Flower Minigame Assets/FlowerPush.png" id="3_nu0op"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_7qckb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7qckb"]
+
+[sub_resource type="Animation" id="Animation_0162k"]
+resource_name = "BuffIdle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_34kja")]
+}
+
+[sub_resource type="Animation" id="Animation_nbg4j"]
+resource_name = "Lifting"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer:speed_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.6),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [4.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-0.03333334, 0),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("3_nu0op"), ExtResource("3_nu0op")]
+}
+
+[sub_resource type="Animation" id="Animation_rmwvu"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer:speed_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [4.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_34kja")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_x1dkm"]
+_data = {
+&"BuffIdle": SubResource("Animation_0162k"),
+&"Lifting": SubResource("Animation_nbg4j"),
+&"RESET": SubResource("Animation_rmwvu")
+}
+
+[node name="FlowerRaccoon" type="StaticBody2D" unique_id=1970439701]
+physics_material_override = SubResource("PhysicsMaterial_7qckb")
+script = ExtResource("1_34kja")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=431151846]
+shape = SubResource("CircleShape2D_7qckb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1755635540]
+position = Vector2(1776, 89)
+texture = ExtResource("2_34kja")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=657044074]
+libraries/ = SubResource("AnimationLibrary_x1dkm")
+autoplay = &"BuffIdle"
+speed_scale = 4.0
