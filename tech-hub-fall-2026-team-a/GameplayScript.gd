@@ -1,18 +1,18 @@
 extends Control
-var Minigame :int = randi_range(0,4)
+var MinigamesMax = 4 #maximum ammount of minigames
+
+
 func _ready() -> void:
-	$Instructions.frame = Minigame
+	Minigame()
+	SpeedUp()
+	
+	$Instructions.frame = Var.Minigame
 	$TransitionPlayer.play("TransitionIn")
+	Engine.time_scale = Var.timeMult
 	if Var.Lives == 0:
 		get_tree().change_scene_to_file("res://Gameover.tscn")
-	
-	if Var.SpeedupScore >=5:
-		Var.SpeedupScore = 0
-		Var.timeMult += 0.1
-		$TransitionPlayer.play("SpeedUp")
-	Engine.time_scale = Var.timeMult
 func SceneSwitch():
-	match Minigame:
+	match Var.Minigame:
 		0:
 			get_tree().change_scene_to_file("res://Minigames!/Goingtobed.tscn")
 		1:
@@ -36,3 +36,15 @@ func ChangeMinigames() -> void:
 func TransitionTimer() -> void:
 	$TransitionPlayer.play("TransitionOut")
 	pass # Replace with function body.
+
+func Minigame():
+	var minigameLimiter = Var.Minigame
+	Var.Minigame = randi_range(0,MinigamesMax)
+	if Var.Minigame == minigameLimiter:
+		Var.Minigame = randi_range(0,MinigamesMax)
+		
+func SpeedUp():
+	if Var.SpeedupScore >=5:
+		Var.SpeedupScore = 0
+		Var.timeMult += 0.1
+		$TransitionPlayer.play("SpeedUp")

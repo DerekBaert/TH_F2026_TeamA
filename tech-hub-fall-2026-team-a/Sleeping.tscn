@@ -15,7 +15,6 @@
 [ext_resource type="Texture2D" uid="uid://o7w8nt7kpcv4" path="res://Raccoon Win/Image_B0C53D98-A5D3-461A-92AB-6407AB458282.png" id="10_blv4o"]
 [ext_resource type="Texture2D" uid="uid://b07xgdcsh6wyk" path="res://UIAssets/Image_DF311C1E-078E-412C-9288-FA5C75EDF880.png" id="10_r80wl"]
 [ext_resource type="Texture2D" uid="uid://cqlaksacq8p2o" path="res://Instructions/Image_CA094F61-5FA0-48A0-B3EC-DA85624D5E2A.png" id="15_m3x6j"]
-[ext_resource type="Texture2D" uid="uid://d2w15f5mk7hvv" path="res://Instructions/Image_F66422AB-E517-4FA3-90B0-CEF7B1745821.png" id="16_pu5lp"]
 [ext_resource type="Texture2D" uid="uid://cjdoks4ybrufx" path="res://Instructions/Image_92BE09D0-E16D-4771-86DB-468B92898263.png" id="17_qanwj"]
 [ext_resource type="Texture2D" uid="uid://1gemnnav3d0h" path="res://Instructions/Image_EFFB4D48-BD87-4128-9CC1-629C18671143.png" id="18_5ak4j"]
 [ext_resource type="Texture2D" uid="uid://c7unjajuf5ew4" path="res://Instructions/Image_69E3250A-02D2-4D5B-88CE-580C249C4120.png" id="19_g1psk"]
@@ -217,7 +216,7 @@ animations = [{
 "texture": ExtResource("15_m3x6j")
 }, {
 "duration": 1.0,
-"texture": ExtResource("16_pu5lp")
+"texture": null
 }, {
 "duration": 1.0,
 "texture": ExtResource("17_qanwj")
