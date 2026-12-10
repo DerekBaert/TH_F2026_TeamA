@@ -150,11 +150,15 @@ tracks/3/keys = {
 "values": [4.0]
 }
 
+[sub_resource type="Animation" id="Animation_w6nkb"]
+resource_name = "Win"
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_x1dkm"]
 _data = {
 &"BuffIdle": SubResource("Animation_0162k"),
 &"Lifting": SubResource("Animation_nbg4j"),
-&"RESET": SubResource("Animation_rmwvu")
+&"RESET": SubResource("Animation_rmwvu"),
+&"Win": SubResource("Animation_w6nkb")
 }
 
 [node name="BuffRaccoon" type="StaticBody2D" unique_id=1970439701]
