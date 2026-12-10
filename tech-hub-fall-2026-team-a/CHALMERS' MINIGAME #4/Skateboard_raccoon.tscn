@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://beoux0hpw1f35"]
 
 [ext_resource type="Script" uid="uid://jtlbn4mhhile" path="res://CHALMERS' MINIGAME #4/skateboard_raccoon.gd" id="1_3k1bt"]
+[ext_resource type="AudioStream" uid="uid://dbm5rcy1ec3s8" path="res://Songs, Music and Sound/dragon-studio-cartoon-jump-463196.mp3" id="3_qvn58"]
 [ext_resource type="Texture2D" uid="uid://bsa48gbevr6kp" path="res://CHALMERS' MINIGAME #4/download (2).png" id="6_dfic5"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sm7o8"]
@@ -93,5 +94,8 @@ shape = SubResource("CircleShape2D_4y2s6")
 position = Vector2(0, 0.99999994)
 scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("CircleShape2D_8arsp")
+
+[node name="JumpSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=2005744410]
+stream = ExtResource("3_qvn58")
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

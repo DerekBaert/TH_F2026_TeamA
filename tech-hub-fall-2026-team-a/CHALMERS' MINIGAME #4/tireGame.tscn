@@ -67,6 +67,4 @@ offset_top = 910.0
 offset_right = 107.0
 offset_bottom = 910.0
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1974163985]
-
 [connection signal="timerEnded" from="Outscreen/Timer" to="Tire Raccoon" method="_on_timer_timer_ended"]
