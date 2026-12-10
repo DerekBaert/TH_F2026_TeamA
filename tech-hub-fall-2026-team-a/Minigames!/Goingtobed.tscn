@@ -103,8 +103,10 @@ offset_top = 914.0
 offset_right = 110.0
 offset_bottom = 914.0
 seconds = 6
+metadata/_edit_use_anchors_ = true
 
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("10_t2u54")]
+metadata/_edit_use_anchors_ = true
 
 [node name="Move" type="Timer" parent="." unique_id=956549261]
 wait_time = 7.33

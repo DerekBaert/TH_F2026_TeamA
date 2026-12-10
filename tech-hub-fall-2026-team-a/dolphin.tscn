@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dsprrqoltos7e"]
+
+[ext_resource type="Script" uid="uid://ck824u5xlh5v2" path="res://dolphin.gd" id="1_0oef7"]
+[ext_resource type="Script" uid="uid://dgvlktjmp5oux" path="res://dolphin_collision_shape_2d.gd" id="2_0oef7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0oef7"]
+size = Vector2(204, 71.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cn7kt"]
+size = Vector2(191, 6.7430906)
+
+[node name="Dolphin" type="StaticBody2D" unique_id=1175374015]
+script = ExtResource("1_0oef7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1476122636]
+position = Vector2(10, 129.75)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_0oef7")
+script = ExtResource("2_0oef7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=933573446]
+offset_left = -192.0
+offset_top = 59.0
+offset_right = 213.0
+offset_bottom = 200.0
+color = Color(2.5990605e-06, 0.8640287, 0.33910406, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=627844443]
+position = Vector2(10, 129.75)
+scale = Vector2(2, 2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=19929319]
+position = Vector2(0, -71.712494)
+scale = Vector2(1, 7.96)
+shape = SubResource("RectangleShape2D_cn7kt")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
