@@ -21,7 +21,7 @@ scale = Vector2(1.2, 1.2)
 SPEED = 350.0
 
 [node name="victory" parent="." unique_id=1287505344 instance=ExtResource("2_qr7mb")]
-position = Vector2(1702, 534)
+position = Vector2(1703, 524)
 
 [node name="Platform1" parent="." unique_id=1126053370 instance=ExtResource("4_qr7mb")]
 position = Vector2(822, 744)

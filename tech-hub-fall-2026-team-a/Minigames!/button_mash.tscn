@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://og7udb76tx4c" path="res://Image_01B4DAEA-1B17-41E0-9ECD-DB30D205EEE0.png" id="4_11exp"]
 [ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="4_o657g"]
 [ext_resource type="Texture2D" uid="uid://b5akfg1jr5mtk" path="res://Image_267D7BAF-C91F-49E6-A955-AB698A9D2DD1.png" id="5_53rd4"]
-[ext_resource type="Texture2D" uid="uid://cfsw0rgns5pqy" path="res://cat folder/Image_A4D11D69-6FFA-4172-B83E-89E68D0F7A4F.png" id="8_r76ky"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7qckb"]
 animations = [{
@@ -21,23 +20,6 @@ animations = [{
 "loop": 0,
 "name": &"mash",
 "speed": 120.0
-}]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_u5si6"]
-load_path = "res://.godot/imported/unnamed.webp-f32752f4c1fd4f8d1ba4c57eb09de3fb.ctex"
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_0204y"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("8_r76ky")
-}, {
-"duration": 1.0,
-"texture": SubResource("CompressedTexture2D_u5si6")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
 }]
 
 [node name="ButtonMash" type="Control" unique_id=383932915]
@@ -105,12 +87,6 @@ offset_left = 107.0
 offset_top = 906.0
 offset_right = 107.0
 offset_bottom = 906.0
-
-[node name="MouseIcon" type="AnimatedSprite2D" parent="." unique_id=1195918948]
-position = Vector2(468, 557.0002)
-scale = Vector2(0.41752753, 0.41405255)
-sprite_frames = SubResource("SpriteFrames_0204y")
-frame_progress = 0.34548184
 
 [connection signal="button_down" from="Outscreen/Button" to="." method="_on_button_button_down"]
 [connection signal="button_up" from="Outscreen/Button" to="." method="_on_button_button_up"]

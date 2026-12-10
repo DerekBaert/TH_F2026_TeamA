@@ -14,11 +14,6 @@
 [ext_resource type="Texture2D" uid="uid://d3jihg045x7p0" path="res://Raccoon Win/Image_F8F22F0F-0E05-40FE-BA00-AD3FD774BF9C.png" id="7_gf185"]
 [ext_resource type="Texture2D" uid="uid://o7w8nt7kpcv4" path="res://Raccoon Win/Image_B0C53D98-A5D3-461A-92AB-6407AB458282.png" id="10_blv4o"]
 [ext_resource type="Texture2D" uid="uid://b07xgdcsh6wyk" path="res://UIAssets/Image_DF311C1E-078E-412C-9288-FA5C75EDF880.png" id="10_r80wl"]
-[ext_resource type="Texture2D" uid="uid://cqlaksacq8p2o" path="res://Instructions/Image_CA094F61-5FA0-48A0-B3EC-DA85624D5E2A.png" id="15_m3x6j"]
-[ext_resource type="Texture2D" uid="uid://d2w15f5mk7hvv" path="res://Instructions/Image_F66422AB-E517-4FA3-90B0-CEF7B1745821.png" id="16_pu5lp"]
-[ext_resource type="Texture2D" uid="uid://cjdoks4ybrufx" path="res://Instructions/Image_92BE09D0-E16D-4771-86DB-468B92898263.png" id="17_qanwj"]
-[ext_resource type="Texture2D" uid="uid://1gemnnav3d0h" path="res://Instructions/Image_EFFB4D48-BD87-4128-9CC1-629C18671143.png" id="18_5ak4j"]
-[ext_resource type="Texture2D" uid="uid://c7unjajuf5ew4" path="res://Instructions/Image_69E3250A-02D2-4D5B-88CE-580C249C4120.png" id="19_g1psk"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{
@@ -97,7 +92,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("SpeedUp:position")
+tracks/2/path = NodePath("ImageDf311c1e078e412c9288Fa5c75edf880:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -113,7 +108,7 @@ length = 5.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("SpeedUp:position")
+tracks/0/path = NodePath("ImageDf311c1e078e412c9288Fa5c75edf880:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -210,29 +205,6 @@ _data = {
 &"TransitionOut": SubResource("Animation_kthky")
 }
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_wmiy7"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("15_m3x6j")
-}, {
-"duration": 1.0,
-"texture": ExtResource("16_pu5lp")
-}, {
-"duration": 1.0,
-"texture": ExtResource("17_qanwj")
-}, {
-"duration": 1.0,
-"texture": ExtResource("18_5ak4j")
-}, {
-"duration": 1.0,
-"texture": ExtResource("19_g1psk")
-}],
-"loop": 1,
-"name": &"Instructions",
-"speed": 0.5
-}]
-
 [node name="Sleeping" type="Control" unique_id=407694467]
 layout_mode = 3
 anchors_preset = 15
@@ -242,7 +214,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_erorw")
 
-[node name="Raccoon" type="AnimatedSprite2D" parent="." unique_id=1807783802]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1807783802]
 position = Vector2(990, 510)
 sprite_frames = SubResource("SpriteFrames_ryflk")
 animation = &"Sleep"
@@ -272,7 +244,7 @@ offset_top = -2.0
 offset_right = -173.0
 offset_bottom = -2.0
 
-[node name="SpeedUp" type="Sprite2D" parent="." unique_id=1330501842]
+[node name="ImageDf311c1e078e412c9288Fa5c75edf880" type="Sprite2D" parent="." unique_id=1330501842]
 position = Vector2(662.00006, -148)
 scale = Vector2(15, 15)
 texture = ExtResource("10_r80wl")
@@ -280,12 +252,6 @@ texture = ExtResource("10_r80wl")
 [node name="TransitionTimer" type="Timer" parent="." unique_id=814952979]
 wait_time = 4.0
 autostart = true
-
-[node name="Instructions" type="AnimatedSprite2D" parent="." unique_id=667917726]
-position = Vector2(1631, 208)
-scale = Vector2(0.25, 0.25)
-sprite_frames = SubResource("SpriteFrames_wmiy7")
-animation = &"Instructions"
 
 [connection signal="timeout" from="ChangeMinigames" to="." method="ChangeMinigames"]
 [connection signal="timeout" from="TransitionTimer" to="." method="TransitionTimer"]
