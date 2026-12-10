@@ -68,11 +68,13 @@ position = Vector2(1003, 429)
 scale = Vector2(0.75, 0.75)
 
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("4_k8g5v")]
+visible = false
 z_index = 1
 layout_mode = 1
 
 [node name="Outscreen" parent="." unique_id=264902749 instance=ExtResource("5_53q1d")]
 layer = 0
+visible = false
 
 [node name="Timer" parent="Outscreen" unique_id=1075798 instance=ExtResource("2_yixau")]
 z_index = 3

@@ -2,9 +2,25 @@
 
 [ext_resource type="Script" uid="uid://ck824u5xlh5v2" path="res://dolphin.gd" id="1_0oef7"]
 [ext_resource type="Script" uid="uid://dgvlktjmp5oux" path="res://dolphin_collision_shape_2d.gd" id="2_0oef7"]
+[ext_resource type="Texture2D" uid="uid://dh8mcbvf8mrit" path="res://DolphinSad.png" id="3_frxow"]
+[ext_resource type="Texture2D" uid="uid://c0340jcnvwxnu" path="res://DolphinHappy.png" id="4_jv7px"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0oef7"]
 size = Vector2(204, 71.75)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qlgog"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_frxow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jv7px")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cn7kt"]
 size = Vector2(191, 6.7430906)
@@ -14,21 +30,29 @@ script = ExtResource("1_0oef7")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1476122636]
 position = Vector2(10, 129.75)
-scale = Vector2(2, 2)
+scale = Vector2(1.6800003, 2)
 shape = SubResource("RectangleShape2D_0oef7")
 script = ExtResource("2_0oef7")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=933573446]
-offset_left = -192.0
-offset_top = 59.0
-offset_right = 213.0
-offset_bottom = 200.0
+offset_left = -162.00002
+offset_top = 62.0
+offset_right = 242.99998
+offset_bottom = 203.0
+scale = Vector2(0.8538802, 1.0218335)
 color = Color(2.5990605e-06, 0.8640287, 0.33910406, 1)
 metadata/_edit_use_anchors_ = true
 
+[node name="Dolphin2" type="AnimatedSprite2D" parent="ColorRect" unique_id=298736698]
+position = Vector2(163.95744, 83.18379)
+rotation = -0.2414828
+scale = Vector2(2.5, 2)
+sprite_frames = SubResource("SpriteFrames_qlgog")
+flip_h = true
+
 [node name="Area2D" type="Area2D" parent="." unique_id=627844443]
 position = Vector2(10, 129.75)
-scale = Vector2(2, 2)
+scale = Vector2(2.1200004, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=19929319]
 position = Vector2(0, -71.712494)

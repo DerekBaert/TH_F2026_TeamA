@@ -1,5 +1,5 @@
 extends Control
-var MinigamesMax = 4 #maximum ammount of minigames
+var MinigamesMax = 5 #maximum ammount of minigames
 
 
 func _ready() -> void:
@@ -23,6 +23,8 @@ func SceneSwitch():
 			get_tree().change_scene_to_file("res://Minigames!/button_mash.tscn")
 		4:
 			get_tree().change_scene_to_file("res://CHALMERS' MINIGAME #4/tireGame.tscn")
+		5:
+			get_tree().change_scene_to_file("res://Minigames!/ocean_cleaning.tscn")
 		_:
 			pass
 pass
