@@ -1,5 +1,10 @@
 extends Node2D
 var win = false
+
+func _ready() -> void:
+	$BackgroundMusic.play()
+
+
 func TimerEnded() -> void:
 	Sig.gameEnd.emit()
 

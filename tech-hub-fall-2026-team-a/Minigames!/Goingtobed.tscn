@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="9_t2u54"]
 [ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="9_t5vfk"]
 [ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="10_t2u54"]
+[ext_resource type="AudioStream" uid="uid://cbffrw2jpsrm" path="res://Songs, Music and Sound/Also By Cameron.mp3" id="11_rqdx8"]
 
 [node name="Platformer" type="Node2D" unique_id=1892636184]
 script = ExtResource("1_dwhhm")
@@ -112,6 +113,10 @@ metadata/_edit_use_anchors_ = true
 wait_time = 7.33
 one_shot = true
 autostart = true
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=448252214]
+stream = ExtResource("11_rqdx8")
+bus = &"background Theme"
 
 [connection signal="Win" from="Bed" to="." method="_on_bed_win"]
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="TimerEnded"]
