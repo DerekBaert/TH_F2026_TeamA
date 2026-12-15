@@ -77,4 +77,9 @@ scale = Vector2(0.4927966, 0.47804877)
 sprite_frames = SubResource("SpriteFrames_ykfwc")
 animation = &"mash"
 
+[node name="Timer" type="Timer" parent="." unique_id=1967142861]
+autostart = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=189775607]
+
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]
