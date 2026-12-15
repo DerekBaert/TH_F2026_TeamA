@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cd5px3q6sfwmt" path="res://OceanBackground.png" id="2_i4oik"]
 [ext_resource type="PackedScene" uid="uid://dvg6ya2opax1e" path="res://player.tscn" id="2_y5q6t"]
 [ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="3_2o4i8"]
+[ext_resource type="PackedScene" uid="uid://bfpv83xv6hnym" path="res://victory_shine.tscn" id="3_nsbte"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="4_8uq6u"]
 [ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="5_i4oik"]
 [ext_resource type="PackedScene" uid="uid://dsprrqoltos7e" path="res://dolphin.tscn" id="6_y5q6t"]
@@ -18,6 +19,9 @@ script = ExtResource("1_2o4i8")
 [node name="OceanBackground" type="Sprite2D" parent="." unique_id=1109039871]
 position = Vector2(963, 423)
 texture = ExtResource("2_i4oik")
+
+[node name="Victory Shine" parent="." unique_id=1925788789 instance=ExtResource("3_nsbte")]
+position = Vector2(321, 328)
 
 [node name="Platform3" parent="." unique_id=1346656272 instance=ExtResource("1_8aoa7")]
 position = Vector2(1372, 638)

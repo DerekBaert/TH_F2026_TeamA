@@ -36,9 +36,12 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		WIN = true
 		hit.emit()
 		print("touched")
-		SPEED = 0
 		$AnimatedSprite2D.animation = "Stopped"
 		print(WIN) #victory thingy
+		while SPEED > 1:
+			SPEED -= 25
+			move_and_slide()
+		SPEED = 0
 
 func _on_timer_timer_ended() -> void:
 	if WIN == true:

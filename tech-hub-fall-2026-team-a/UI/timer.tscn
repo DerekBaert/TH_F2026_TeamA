@@ -23,6 +23,8 @@
 [ext_resource type="Texture2D" uid="uid://b3fj2gy14jy60" path="res://Numbers and Bomb/Image_762D7CC1-F7CE-4388-8B5C-8C98D5529A8F.png" id="12_enyem"]
 [ext_resource type="Texture2D" uid="uid://cht31jafus128" path="res://Numbers and Bomb/8 (2).png" id="12_jln7w"]
 [ext_resource type="Texture2D" uid="uid://mk1mkoec6q2v" path="res://Numbers and Bomb/10.png" id="23_oxdsp"]
+[ext_resource type="AudioStream" uid="uid://bsyoildw5we7n" path="res://Songs, Music and Sound/Clock.mp3" id="24_dopch"]
+[ext_resource type="AudioStream" uid="uid://c2hhus8btn47s" path="res://Songs, Music and Sound/KABOOM.mp3" id="25_dopch"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{
@@ -125,5 +127,14 @@ animation = &"Counter"
 
 [node name="Second Timer" type="Timer" parent="." unique_id=1058819100]
 autostart = true
+
+[node name="TickingClock" type="AudioStreamPlayer2D" parent="." unique_id=206160045]
+stream = ExtResource("24_dopch")
+volume_db = 2.0
+
+[node name="KABOOM" type="AudioStreamPlayer2D" parent="." unique_id=1008659206]
+stream = ExtResource("25_dopch")
+volume_db = 0.5
+bus = &"Sound effects"
 
 [connection signal="timeout" from="Second Timer" to="." method="_on_second_timer_timeout"]

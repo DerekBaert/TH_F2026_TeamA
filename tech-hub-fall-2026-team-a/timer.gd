@@ -12,5 +12,6 @@ func _process(_delta: float) -> void:
 
 func _on_second_timer_timeout() -> void:
 	seconds -=1
+	$TickingClock.play()
 	print(seconds)
 	pass # Replace with function body.
