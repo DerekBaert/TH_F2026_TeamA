@@ -1,5 +1,9 @@
 extends Node2D
 var win = false
+
+func _ready() -> void:
+	$"Victory Shine".hide()
+
 func TimerEnded() -> void:
 	Sig.gameEnd.emit()
 
@@ -12,4 +16,4 @@ func _on_time_timeout() -> void:
 
 func _on_dolphin_win() -> void:
 	win = true
-	pass # Replace with function body.
+	$"Victory Shine".show()

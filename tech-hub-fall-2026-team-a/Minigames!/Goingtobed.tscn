@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://ubbf3xllj4ax" path="res://Image_FC5E930E-73AB-43BA-9B91-C8FD1BF47EBC.png" id="1_56lom"]
 [ext_resource type="Script" uid="uid://eyykomdkdcus" path="res://goingtobed.gd" id="1_dwhhm"]
 [ext_resource type="PackedScene" uid="uid://tqb1lfenblhy" path="res://platform.tscn" id="2_wbv6k"]
+[ext_resource type="PackedScene" uid="uid://bfpv83xv6hnym" path="res://victory_shine.tscn" id="3_c1tvh"]
 [ext_resource type="PackedScene" uid="uid://dvg6ya2opax1e" path="res://player.tscn" id="3_dwhhm"]
 [ext_resource type="Texture2D" uid="uid://d2ox480u0vtkk" path="res://Floor.png" id="4_t5vfk"]
 [ext_resource type="PackedScene" uid="uid://bji8casij8s52" path="res://bed.tscn" id="5_t2u54"]
@@ -24,6 +25,10 @@ texture = ExtResource("1_56lom")
 position = Vector2(1130, 0.9174466)
 scale = Vector2(1, 1.0024556)
 texture = ExtResource("1_56lom")
+
+[node name="Victory Shine" parent="Background" unique_id=1925788789 instance=ExtResource("3_c1tvh")]
+position = Vector2(1113, -14.064347)
+scale = Vector2(0.3, 0.20091926)
 
 [node name="Platform" parent="." unique_id=1230808869 instance=ExtResource("2_wbv6k")]
 position = Vector2(396, 499.99997)
@@ -116,6 +121,7 @@ autostart = true
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=448252214]
 stream = ExtResource("11_rqdx8")
+volume_db = -1.0
 bus = &"background Theme"
 
 [connection signal="Win" from="Bed" to="." method="_on_bed_win"]

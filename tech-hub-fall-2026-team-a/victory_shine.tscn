@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bfpv83xv6hnym"]
+
+[ext_resource type="Texture2D" uid="uid://caokldv6mnyqn" path="res://shine gif.png" id="1_niaal"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8504f"]
+atlas = ExtResource("1_niaal")
+region = Rect2(0, 0, 2048, 2048)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_883mv"]
+atlas = ExtResource("1_niaal")
+region = Rect2(2048, 0, 2048, 2048)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ddjey"]
+atlas = ExtResource("1_niaal")
+region = Rect2(0, 2048, 2048, 2048)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y5nr3"]
+atlas = ExtResource("1_niaal")
+region = Rect2(2048, 2048, 2048, 2048)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4y2s6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8504f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_883mv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ddjey")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y5nr3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="Victory Shine" type="Node2D" unique_id=1925788789]
+scale = Vector2(0.3, 0.3)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=865057728]
+sprite_frames = SubResource("SpriteFrames_4y2s6")
+autoplay = "default"
+frame_progress = 0.91491973

@@ -3,6 +3,7 @@ var win = false
 
 func _ready() -> void:
 	$BackgroundMusic.play()
+	$"Background/Victory Shine".hide()
 
 
 func TimerEnded() -> void:
@@ -17,4 +18,5 @@ func _on_time_timeout() -> void:
 
 func _on_bed_win() -> void:
 	win = true
+	$"Background/Victory Shine".show()
 	pass # Replace with function body.
