@@ -1,6 +1,6 @@
 extends Control
 var MinigamesMax = 5 #maximum ammount of minigames
-
+@onready var minigameLimiter = Var.Minigame
 
 func _ready() -> void:
 	Minigame()
@@ -40,10 +40,11 @@ func TransitionTimer() -> void:
 	pass # Replace with function body.
 
 func Minigame():
-	var minigameLimiter = Var.Minigame
 	Var.Minigame = randi_range(0,MinigamesMax)
+	print(Var.Minigame)
+	print(minigameLimiter)
 	if Var.Minigame == minigameLimiter:
-		Var.Minigame = randi_range(0,MinigamesMax)
+		Minigame()
 		
 func SpeedUp():
 	if Var.SpeedupScore >=5:
