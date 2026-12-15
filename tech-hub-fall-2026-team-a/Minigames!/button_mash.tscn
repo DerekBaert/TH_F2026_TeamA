@@ -4,7 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://h6gu3vykl7gd" path="res://Image_50F634E1-FF05-4649-BE0C-C8972267C67B.png" id="2_53rd4"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="2_ohfq8"]
 [ext_resource type="PackedScene" uid="uid://bjrr7sm68dg8c" path="res://flower_raccoon.tscn" id="2_r76ky"]
+[ext_resource type="Texture2D" uid="uid://bl0eo6mkyuhws" path="res://Flower Minigame Assets/Button1.png" id="4_ckagd"]
 [ext_resource type="PackedScene" uid="uid://bppcclo2qa3ds" path="res://UI/outscreen.tscn" id="4_o657g"]
+[ext_resource type="Texture2D" uid="uid://bwtkwbvw5evep" path="res://Flower Minigame Assets/Button2.png" id="5_lk6r0"]
 [ext_resource type="Texture2D" uid="uid://cfsw0rgns5pqy" path="res://cat folder/Image_A4D11D69-6FFA-4172-B83E-89E68D0F7A4F.png" id="8_r76ky"]
 [ext_resource type="Texture2D" uid="uid://db0ia8o360b0a" path="res://Flower Minigame Assets/ShowerIdle.png" id="9_ll1u0"]
 [ext_resource type="Texture2D" uid="uid://b2dy3m8t1igsy" path="res://Flower Minigame Assets/Shower1.png" id="10_f4q0q"]
@@ -16,14 +18,26 @@
 [ext_resource type="Texture2D" uid="uid://crk8206ehy3a4" path="res://Flower Minigame Assets/MoonFlower.png" id="15_lk6r0"]
 [ext_resource type="Texture2D" uid="uid://d4nv7lb26cfxj" path="res://Flower Minigame Assets/Poppy.png" id="16_lmbpj"]
 [ext_resource type="Texture2D" uid="uid://ldee4yb4gou0" path="res://Flower Minigame Assets/IDontEvenKnowWhatFlowerThisIs.png" id="17_btplv"]
+[ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="19_lk6r0"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7qckb"]
 animations = [{
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ckagd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_lk6r0")
+}],
 "loop": 0,
 "name": &"mash",
-"speed": 120.0
+"speed": 1.0
 }]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ryflk"]
+font_size = 100
+outline_size = 100
+outline_color = Color(0.6117647, 0.14901961, 0.12941177, 1)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_u5si6"]
 
@@ -63,7 +77,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"Water",
-"speed": 5.0
+"speed": 2.0
 }]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_wmiy7"]
@@ -123,26 +137,35 @@ offset_bottom = 272.0
 
 [node name="Outscreen" parent="." unique_id=264902749 instance=ExtResource("4_o657g")]
 
-[node name="Button" type="Button" parent="Outscreen" unique_id=1329202555]
-offset_left = 386.0
-offset_top = 769.0
-offset_right = 575.0
-offset_bottom = 914.0
-theme_override_font_sizes/font_size = 100
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Outscreen/Button" unique_id=637335163]
-position = Vector2(157, -145)
-scale = Vector2(0.53233194, 0.56625706)
-sprite_frames = SubResource("SpriteFrames_7qckb")
-animation = &"mash"
-
 [node name="Timer" parent="Outscreen" unique_id=1075798 instance=ExtResource("2_ohfq8")]
-visible = false
 offset_left = 107.0
 offset_top = 906.0
 offset_right = 107.0
 offset_bottom = 906.0
 seconds = 5
+
+[node name="Button" type="Button" parent="Outscreen" unique_id=1329202555]
+z_index = 3
+offset_left = 475.0
+offset_top = 635.0
+offset_right = 722.0
+offset_bottom = 900.0
+theme_override_font_sizes/font_size = 100
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Outscreen/Button" unique_id=637335163]
+position = Vector2(121.00002, 128)
+scale = Vector2(0.55297285, 0.4957652)
+sprite_frames = SubResource("SpriteFrames_7qckb")
+animation = &"mash"
+
+[node name="Label" type="Label" parent="Outscreen/Button/AnimatedSprite2D" unique_id=1310926058]
+offset_left = -126.588486
+offset_top = -108.92253
+offset_right = 148.41151
+offset_bottom = 168.07747
+text = "CLICK
+  ME!"
+label_settings = SubResource("LabelSettings_ryflk")
 
 [node name="MouseIcon" type="AnimatedSprite2D" parent="." unique_id=1195918948]
 position = Vector2(2152, 658)
@@ -171,9 +194,12 @@ autoplay = "flower"
 frame = 4
 frame_progress = 1.0
 
+[node name="Transition" parent="." unique_id=665164855 instance=ExtResource("19_lk6r0")]
+layout_mode = 1
+
+[connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]
 [connection signal="button_down" from="Outscreen/Button" to="." method="_on_button_button_down"]
 [connection signal="button_up" from="Outscreen/Button" to="." method="_on_button_button_up"]
 [connection signal="pressed" from="Outscreen/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Outscreen/Button" to="FlowerRaccoon" method="_on_button_pressed"]
 [connection signal="pressed" from="Outscreen/Button" to="Shower" method="_on_button_pressed"]
-[connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]
