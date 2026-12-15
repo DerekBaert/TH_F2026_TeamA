@@ -10,9 +10,14 @@ func _on_button_pressed() -> void:
 	pass # Replace with function body.
 
 func _physics_process(_delta: float) -> void:
-	if flowercounter >= 5:
+	if flowercounter == 5:
 		flowercounter = 0
 		flowerstage += 1
+		
+
+	if flowerstage == 3:
+		flowerstage = randi_range(3,5)
+		flowercounter = 6
 	if animation.current_animation != "Lifting":
 		animation.play("BuffIdle")
 	$"../Shower/Flower".frame = flowerstage
