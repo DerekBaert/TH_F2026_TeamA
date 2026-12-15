@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c2hhus8btn47s"
+path="res://.godot/imported/KABOOM.mp3-89c75c0a5fcc005c4cc08caf0fff9130.mp3str"
+
+[deps]
+
+source_file="res://Songs, Music and Sound/KABOOM.mp3"
+dest_files=["res://.godot/imported/KABOOM.mp3-89c75c0a5fcc005c4cc08caf0fff9130.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
