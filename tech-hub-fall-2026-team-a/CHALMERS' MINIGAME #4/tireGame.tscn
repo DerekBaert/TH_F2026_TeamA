@@ -72,5 +72,6 @@ offset_bottom = 910.0
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=2138508605]
 stream = ExtResource("10_tafjb")
+bus = &"background Theme"
 
 [connection signal="timerEnded" from="Outscreen/Timer" to="Tire Raccoon" method="_on_timer_timer_ended"]
