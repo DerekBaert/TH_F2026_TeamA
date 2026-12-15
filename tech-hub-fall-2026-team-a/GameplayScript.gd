@@ -8,6 +8,7 @@ func _ready() -> void:
 	
 	$Instructions.frame = Var.Minigame
 	$TransitionPlayer.play("TransitionIn")
+	$"Song Of Garbage".play()
 	Engine.time_scale = Var.timeMult
 	if Var.Lives == 0:
 		get_tree().change_scene_to_file("res://Gameover.tscn")

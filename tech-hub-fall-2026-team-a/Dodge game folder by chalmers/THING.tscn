@@ -142,6 +142,7 @@ offset_bottom = -8.0
 
 [node name="background music" type="AudioStreamPlayer" parent="." unique_id=812060766]
 stream = ExtResource("7_6k38g")
+bus = &"background Theme"
 
 [connection signal="hit" from="Player" to="." method="_on_player_hit"]
 [connection signal="timeout" from="MobTimer" to="." method="_on_mob_timer_timeout"]
