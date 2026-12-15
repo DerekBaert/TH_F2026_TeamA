@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://ccya6kn8b0jmr" path="res://Dodge game folder by chalmers/fallinggarbage.tscn" id="4_0hol4"]
 [ext_resource type="PackedScene" uid="uid://fisx5v5gi0k7" path="res://UI/timer.tscn" id="4_mgvbg"]
 [ext_resource type="PackedScene" uid="uid://bq131wp0vutvj" path="res://UI/transition.tscn" id="5_u6k2w"]
+[ext_resource type="AudioStream" uid="uid://cbffrw2jpsrm" path="res://Songs, Music and Sound/Also By Cameron.mp3" id="7_6k38g"]
 
 [sub_resource type="GDScript" id="GDScript_epypp"]
 script/source = "extends Node
@@ -14,18 +15,12 @@ script/source = "extends Node
 var score
 var Win: bool = true
 
-func game_over() -> void: ### <SIGNAL> Connect with \"hit\" signal of Player scene
-	$ScoreTimer.stop()
-	$MobTimer.stop()
-	$HUD.show_game_over()
-	$Music.stop()
-	$DeathSound.play()
-	
+
 func _ready(): ### <SIGNAL> Connect with \"start_game\" signal of HUD scene
 	get_tree().call_group(\"mobs\", \"queue_free\")
 	score = 0
 	print(\"Game Started\")
-	
+	$\"background music\".play()
 
 	
 #func _on_mob_timer_timeout() -> void:  ### <SIGNAL> Connect with \"MobTimer\" signal
@@ -144,6 +139,9 @@ offset_left = 10.0
 offset_top = -8.0
 offset_right = 10.0
 offset_bottom = -8.0
+
+[node name="background music" type="AudioStreamPlayer" parent="." unique_id=812060766]
+stream = ExtResource("7_6k38g")
 
 [connection signal="hit" from="Player" to="." method="_on_player_hit"]
 [connection signal="timeout" from="MobTimer" to="." method="_on_mob_timer_timeout"]
