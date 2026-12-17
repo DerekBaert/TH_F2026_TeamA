@@ -20,6 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://1gemnnav3d0h" path="res://Instructions/Image_EFFB4D48-BD87-4128-9CC1-629C18671143.png" id="18_5ak4j"]
 [ext_resource type="Texture2D" uid="uid://c7unjajuf5ew4" path="res://Instructions/Image_69E3250A-02D2-4D5B-88CE-580C249C4120.png" id="19_g1psk"]
 [ext_resource type="AudioStream" uid="uid://c7wk5esbyg75n" path="res://Songs, Music and Sound/song-of-garbage-sleepy-ver-cfurtado10.custom_score.mp3" id="20_pu5lp"]
+[ext_resource type="Texture2D" uid="uid://dcje6pgkxa1qj" path="res://Instructions/SaveTheAnimals.png" id="20_qanwj"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{
@@ -228,6 +229,9 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("16_pu5lp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_qanwj")
 }],
 "loop": 1,
 "name": &"Instructions",
@@ -305,10 +309,11 @@ position = Vector2(1631, 208)
 scale = Vector2(0.25, 0.25)
 sprite_frames = SubResource("SpriteFrames_wmiy7")
 animation = &"Instructions"
+frame_progress = 0.12749773
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Instructions" unique_id=1463788366]
 sprite_frames = SubResource("SpriteFrames_pbbx2")
-animation = &"space"
+animation = &"mouse"
 
 [node name="Song Of Garbage" type="AudioStreamPlayer2D" parent="." unique_id=1386274086]
 stream = ExtResource("20_pu5lp")
