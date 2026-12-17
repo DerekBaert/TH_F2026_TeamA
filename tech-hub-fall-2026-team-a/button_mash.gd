@@ -8,7 +8,7 @@ func _on_button_pressed() -> void:
 
 func _ready() -> void:
 	Var.canPlay = true
-	pass
+	$"FlowerRaccoon/Victory Shine".hide()
 
 func _process(delta: float) -> void:
 	pass

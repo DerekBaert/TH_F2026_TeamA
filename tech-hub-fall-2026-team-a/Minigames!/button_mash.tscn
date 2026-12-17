@@ -178,6 +178,10 @@ frame_progress = 0.34548184
 position = Vector2(354.99997, 342)
 scale = Vector2(0.35, 0.35)
 
+[node name="Victory Shine" parent="FlowerRaccoon" unique_id=1925788789 instance=ExtResource("13_lmbpj")]
+position = Vector2(3245.714, 540)
+scale = Vector2(0.85714275, 0.85714275)
+
 [node name="Shower" type="AnimatedSprite2D" parent="." unique_id=932948608]
 position = Vector2(1105, 438)
 scale = Vector2(0.34, 0.34)
@@ -185,10 +189,6 @@ sprite_frames = SubResource("SpriteFrames_ryflk")
 animation = &"Water"
 autoplay = "Idle"
 script = ExtResource("12_66760")
-
-[node name="Victory Shine" parent="Shower" unique_id=1925788789 instance=ExtResource("13_lmbpj")]
-position = Vector2(1135.2937, 294.11768)
-scale = Vector2(0.8823529, 0.8823529)
 
 [node name="Flower" type="AnimatedSprite2D" parent="Shower" unique_id=843753089]
 position = Vector2(1144.1177, 361.76465)
