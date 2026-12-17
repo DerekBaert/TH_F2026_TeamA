@@ -3,6 +3,7 @@ var win = false
 
 func _ready() -> void:
 	$"Victory Shine".hide()
+	$backgroundSTREAMPlayer.play()
 
 func TimerEnded() -> void:
 	Sig.gameEnd.emit()
