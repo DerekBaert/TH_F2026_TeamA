@@ -3,12 +3,13 @@ var MinigamesMax = 5 #maximum ammount of minigames
 @onready var minigameLimiter = Var.Minigame
 
 func _ready() -> void:
+	$TransitionPlayer.play("TransitionIn")
+	$"Song Of Garbage".play()
 	Minigame()
 	SpeedUp()
 	
 	$Instructions.frame = Var.Minigame
-	$TransitionPlayer.play("TransitionIn")
-	$"Song Of Garbage".play()
+
 	Engine.time_scale = Var.timeMult
 	if Var.Lives == 0:
 		get_tree().change_scene_to_file("res://Gameover.tscn")
