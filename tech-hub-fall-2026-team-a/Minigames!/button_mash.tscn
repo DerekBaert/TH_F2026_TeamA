@@ -143,7 +143,7 @@ offset_left = 107.0
 offset_top = 906.0
 offset_right = 107.0
 offset_bottom = 906.0
-seconds = 5
+seconds = 6
 
 [node name="Button" type="Button" parent="Outscreen" unique_id=1329202555]
 z_index = 3
