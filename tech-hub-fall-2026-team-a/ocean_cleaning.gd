@@ -18,3 +18,8 @@ func _on_time_timeout() -> void:
 func _on_dolphin_win() -> void:
 	win = true
 	$"Victory Shine".show()
+
+
+func _on_shark_win() -> void:
+	win = true
+	$"Victory Shine".show()
