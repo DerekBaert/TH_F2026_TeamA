@@ -6,8 +6,7 @@ extends CharacterBody2D
 @export var gravity: int = speed * 8
 @onready var animations: AnimatedSprite2D = $AnimatedSprite2D
 signal hit
-var Win: bool = true
-
+var Win :bool = true
 enum State{IDLE, WALK, JUMP, DOWN, Squished}
 var current_state: State = State.IDLE
 

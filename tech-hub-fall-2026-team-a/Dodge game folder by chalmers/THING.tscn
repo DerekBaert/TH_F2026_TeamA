@@ -17,6 +17,7 @@ var Win: bool = true
 
 
 func _ready(): ### <SIGNAL> Connect with \"start_game\" signal of HUD scene
+	Var.gameWin = false
 	get_tree().call_group(\"mobs\", \"queue_free\")
 	score = 0
 	print(\"Game Started\")
@@ -55,10 +56,9 @@ func _on_player_hit() -> void:
 
 
 func _on_timer_timer_ended() -> void: #THIS IS A PLACEHOLDER, WILL BE REPLACED LATER
-	if Win == false:
-		Func.gobackLose()
-	else:
-		Func.gobackWin()
+	if Win == true:
+		Var.gameWin = true
+	Sig.gameEnd.emit()
 "
 
 [sub_resource type="Curve2D" id="Curve2D_mgvbg"]
@@ -132,7 +132,7 @@ offset_left = 118.0
 offset_top = 885.0
 offset_right = 118.0
 offset_bottom = 885.0
-seconds = 6
+seconds = 5
 
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("5_u6k2w")]
 offset_left = 10.0
