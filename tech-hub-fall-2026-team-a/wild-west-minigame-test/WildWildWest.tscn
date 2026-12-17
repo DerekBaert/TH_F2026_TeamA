@@ -1,0 +1,182 @@
+[gd_scene format=3 uid="uid://dyy3nsnj1yppe"]
+
+[ext_resource type="Script" uid="uid://cui57k33wntu" path="res://WildWildWest.gd" id="1_8yck4"]
+[ext_resource type="Texture2D" uid="uid://b10mkoye3t130" path="res://Image_12FE8116-A1BE-455F-8109-7D06ED31E876.png" id="2_pyv48"]
+[ext_resource type="Texture2D" uid="uid://1251l6v8pdwy" path="res://Image_14F0A58D-85BD-4230-B84E-CE809446B876.png" id="3_6er70"]
+[ext_resource type="Texture2D" uid="uid://i5qcujpj3b2f" path="res://Image_F94AD33C-11FC-4735-9BF2-3507CFC82484.png" id="4_dygyt"]
+[ext_resource type="Texture2D" uid="uid://15i1c48tjlnn" path="res://Image_9235B6C5-93C9-4191-9A94-5EC372A948A0.png" id="5_ks26d"]
+[ext_resource type="Texture2D" uid="uid://sl5v31kp5b68" path="res://Image_BB33E354-07FC-4C57-BABA-5EFE25B3FF84.png" id="6_nbadx"]
+[ext_resource type="Texture2D" uid="uid://b8kimtv0v0qh3" path="res://Image_DA5534FE-24CE-41AD-88D7-1A2E8A40F9B5.png" id="7_84mud"]
+[ext_resource type="Texture2D" uid="uid://ba6bl4yv1i2ij" path="res://Image_1A6861FA-6E46-4A12-8152-FCFE2DB868A0.png" id="8_ikl5c"]
+[ext_resource type="Texture2D" uid="uid://dv4nxfwc70ffb" path="res://Image_AACC56A9-C33A-4BA2-9603-0295D719C5E4.png" id="9_pyv48"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_honjq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_pyv48")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_6er70")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_dygyt")
+}],
+"loop": 0,
+"name": &"ShotOne",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ks26d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nbadx")
+}],
+"loop": 0,
+"name": &"ShotThree",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_84mud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ikl5c")
+}],
+"loop": 0,
+"name": &"ShotTwo",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_pyv48"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Button:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Button2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Button3:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_6er70"]
+resource_name = "Target"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Button:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Button2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.01, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Button3:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dygyt"]
+_data = {
+&"RESET": SubResource("Animation_pyv48"),
+&"Target": SubResource("Animation_6er70")
+}
+
+[node name="Node2D" type="Node2D" unique_id=97009626]
+script = ExtResource("1_8yck4")
+
+[node name="Shooting" type="AnimatedSprite2D" parent="." unique_id=1813356287]
+position = Vector2(585, 323)
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_honjq")
+animation = &"ShotOne"
+autoplay = "Idle"
+
+[node name="Button" type="Button" parent="Shooting" unique_id=2058254663]
+visible = false
+offset_left = 203.33337
+offset_top = 63.333313
+offset_right = 526.3334
+offset_bottom = 350.3333
+icon = ExtResource("9_pyv48")
+
+[node name="Button2" type="Button" parent="Shooting" unique_id=631347483]
+visible = false
+offset_left = 983.3333
+offset_top = -540.0
+offset_right = 1323.3333
+offset_bottom = -253.0
+icon = ExtResource("9_pyv48")
+
+[node name="Button3" type="Button" parent="Shooting" unique_id=1373439039]
+visible = false
+offset_left = 1339.9999
+offset_top = 293.3333
+offset_right = 1679.9999
+offset_bottom = 459.99994
+icon = ExtResource("9_pyv48")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Shooting" unique_id=395809126]
+libraries/ = SubResource("AnimationLibrary_dygyt")
+autoplay = &"Target"
+
+[connection signal="pressed" from="Shooting/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Shooting/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Shooting/Button3" to="." method="_on_button_3_pressed"]
