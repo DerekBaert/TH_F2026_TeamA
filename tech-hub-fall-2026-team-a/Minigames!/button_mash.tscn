@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://b2dy3m8t1igsy" path="res://Flower Minigame Assets/Shower1.png" id="10_f4q0q"]
 [ext_resource type="Texture2D" uid="uid://tc5x0i58uwqs" path="res://Flower Minigame Assets/Shower2.png" id="11_cjl1r"]
 [ext_resource type="Script" uid="uid://gsmdf2jusecq" path="res://shower.gd" id="12_66760"]
+[ext_resource type="PackedScene" uid="uid://bfpv83xv6hnym" path="res://victory_shine.tscn" id="13_lmbpj"]
 [ext_resource type="Texture2D" uid="uid://4j4lkuoyfkvg" path="res://Flower Minigame Assets/Sprout.png" id="13_w21vx"]
 [ext_resource type="Texture2D" uid="uid://cy321hnwkh1gt" path="res://Flower Minigame Assets/Bloom.png" id="14_ckagd"]
 [ext_resource type="Texture2D" uid="uid://c2spxkxp4ur2" path="res://Flower Minigame Assets/MidstageFlower.png" id="14_lk6r0"]
@@ -185,6 +186,10 @@ animation = &"Water"
 autoplay = "Idle"
 script = ExtResource("12_66760")
 
+[node name="Victory Shine" parent="Shower" unique_id=1925788789 instance=ExtResource("13_lmbpj")]
+position = Vector2(1135.2937, 294.11768)
+scale = Vector2(0.8823529, 0.8823529)
+
 [node name="Flower" type="AnimatedSprite2D" parent="Shower" unique_id=843753089]
 position = Vector2(1144.1177, 361.76465)
 scale = Vector2(3, 3)
@@ -195,6 +200,7 @@ frame = 4
 frame_progress = 1.0
 
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("19_lk6r0")]
+visible = false
 layout_mode = 1
 
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]
