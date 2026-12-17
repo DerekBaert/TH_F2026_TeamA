@@ -114,11 +114,6 @@ metadata/_edit_use_anchors_ = true
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("10_t2u54")]
 metadata/_edit_use_anchors_ = true
 
-[node name="Move" type="Timer" parent="." unique_id=956549261]
-wait_time = 7.33
-one_shot = true
-autostart = true
-
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=448252214]
 stream = ExtResource("11_rqdx8")
 volume_db = -1.0
@@ -126,4 +121,3 @@ bus = &"background Theme"
 
 [connection signal="Win" from="Bed" to="." method="_on_bed_win"]
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="TimerEnded"]
-[connection signal="timeout" from="Move" to="." method="_on_time_timeout"]

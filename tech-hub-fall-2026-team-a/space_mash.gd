@@ -18,6 +18,7 @@ func WinCondition():
 
 
 func timerEnd() -> void:
+	Sig.gameEnd.emit()
 	if Var.liftWin == true:
 		Func.gobackWin()
 	else:

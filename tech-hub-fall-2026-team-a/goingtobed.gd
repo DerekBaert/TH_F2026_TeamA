@@ -4,11 +4,12 @@ var win = false
 func _ready() -> void:
 	$BackgroundMusic.play()
 	$"Background/Victory Shine".hide()
+	pass
 
 
 func TimerEnded() -> void:
 	Sig.gameEnd.emit()
-
+	
 func _on_time_timeout() -> void:
 	if win == false:
 		Func.gobackLose()
