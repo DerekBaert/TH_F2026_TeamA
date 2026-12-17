@@ -12,13 +12,15 @@
 [ext_resource type="Texture2D" uid="uid://d2ehnup2xr6od" path="res://PlatformOfGarbage.png" id="9_7v4ii"]
 [ext_resource type="Texture2D" uid="uid://5y8hg1lcrm7s" path="res://TrashPiller.png" id="10_7v4ii"]
 [ext_resource type="Texture2D" uid="uid://cpx5sget762by" path="res://OceanFloor.png" id="11_72qxr"]
+[ext_resource type="PackedScene" uid="uid://cl2qhnctb75a0" path="res://Shark.tscn" id="12_nqdbh"]
 [ext_resource type="AudioStream" uid="uid://tofygo7ppcga" path="res://Songs, Music and Sound/By Chalmers.mp3" id="13_nqdbh"]
 
 [node name="OceanCleaning" type="Node2D" unique_id=118109291]
 script = ExtResource("1_2o4i8")
 
 [node name="OceanBackground" type="Sprite2D" parent="." unique_id=1109039871]
-position = Vector2(963, 423)
+position = Vector2(963, 474.5)
+scale = Vector2(1, 0.8990196)
 texture = ExtResource("2_i4oik")
 
 [node name="Victory Shine" parent="." unique_id=1925788789 instance=ExtResource("3_nsbte")]
@@ -35,10 +37,6 @@ scale = Vector2(25.629343, -0.9547833)
 [node name="Ground" parent="." unique_id=2128868720 instance=ExtResource("1_8aoa7")]
 position = Vector2(954, 1167.0001)
 scale = Vector2(200.48146, 29.87828)
-
-[node name="Player" parent="." unique_id=942199509 instance=ExtResource("2_y5q6t")]
-position = Vector2(1679.9999, 789.99994)
-scale = Vector2(0.775, 0.775)
 
 [node name="Platform5" parent="." unique_id=263492199 instance=ExtResource("1_8aoa7")]
 position = Vector2(956.99994, 722)
@@ -81,6 +79,18 @@ offset_bottom = 914.0
 seconds = 6
 metadata/_edit_use_anchors_ = true
 
+[node name="Shark" parent="." unique_id=587351955 instance=ExtResource("12_nqdbh")]
+position = Vector2(333, 276)
+
+[node name="Dolphin" parent="." unique_id=1175374015 instance=ExtResource("6_y5q6t")]
+visible = false
+position = Vector2(295, 294)
+scale = Vector2(0.3, 0.3)
+
+[node name="Player" parent="." unique_id=942199509 instance=ExtResource("2_y5q6t")]
+position = Vector2(1679.9999, 789.99994)
+scale = Vector2(0.775, 0.775)
+
 [node name="PlatformOfGarbage" type="Sprite2D" parent="." unique_id=363655077]
 position = Vector2(1379, 639)
 scale = Vector2(0.38886762, 0.34064493)
@@ -106,13 +116,7 @@ position = Vector2(963, 733)
 scale = Vector2(1.0078125, 0.7147059)
 texture = ExtResource("11_72qxr")
 
-[node name="Dolphin" parent="." unique_id=1175374015 instance=ExtResource("6_y5q6t")]
-position = Vector2(303.00006, 324.00006)
-scale = Vector2(0.3, 0.3)
-
 [node name="backgroundSTREAMPlayer" type="AudioStreamPlayer" parent="." unique_id=369042387]
 stream = ExtResource("13_nqdbh")
 
 [connection signal="timeout" from="Move" to="." method="_on_time_timeout"]
-[connection signal="Win" from="Dolphin" to="." method="_on_dolphin_win"]
-[connection signal="Win" from="Dolphin" to="Player" method="_on_dolphin_win"]

@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cukj850rcq24t" path="res://Saved_shark.png" id="2_7fcev"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4y2s6"]
-size = Vector2(137, 89)
+size = Vector2(849.99976, 1055.0001)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ugpi5"]
 atlas = ExtResource("1_7vowk")
@@ -141,32 +141,35 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_q014c")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"SavedShark",
 "speed": 10.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8arsp"]
-size = Vector2(1337, 1502)
+size = Vector2(1270.0009, 1521.7506)
 
 [node name="StaticBody2D" type="StaticBody2D" unique_id=587351955]
+scale = Vector2(0.2, 0.2)
 script = ExtResource("1_7fcev")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1074617403]
-position = Vector2(2, -2)
+position = Vector2(-539.99963, 157.49991)
+scale = Vector2(0.99999964, 0.99999964)
 shape = SubResource("RectangleShape2D_4y2s6")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=990913026]
 sprite_frames = SubResource("SpriteFrames_4y2s6")
-animation = &"SadShark"
+animation = &"SavedShark"
 autoplay = "SadShark"
-frame = 1
-frame_progress = 0.15822847
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1802058563]
+light_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=728868506]
-position = Vector2(-293.5, -91)
+position = Vector2(-259.99997, -84.12525)
+scale = Vector2(0.9999991, 0.9999991)
 shape = SubResource("RectangleShape2D_8arsp")
+debug_color = Color(0.81457007, 0.35631782, 0.52736604, 0.41960785)
 
-[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
