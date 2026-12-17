@@ -5,6 +5,7 @@ extends StaticBody2D
 @onready var sprite = $Sprite2D
 
 func _ready() -> void:
+	Var.canPlay = true
 	Sig.raccoonmanExplosion.connect(_Explosion)
 func _physics_process(_delta):
 	if Var.canPlay == true:

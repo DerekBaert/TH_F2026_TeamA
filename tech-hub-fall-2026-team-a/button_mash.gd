@@ -7,6 +7,7 @@ func _on_button_pressed() -> void:
 	points += 1
 
 func _ready() -> void:
+	Var.canPlay = true
 	pass
 
 func _process(delta: float) -> void:
