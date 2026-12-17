@@ -3,6 +3,7 @@ var MinigamesMax = 5 #maximum ammount of minigames
 @onready var minigameLimiter = Var.Minigame
 
 func _ready() -> void:
+	Var.gameWin = false
 	$TransitionPlayer.play("TransitionIn")
 	$"Song Of Garbage".play()
 	Minigame()

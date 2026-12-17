@@ -7,5 +7,8 @@ func endTransition():
 	$AnimationPlayer.play("MinigameEnd")
 
 func moveGame():
-	get_tree().change_scene_to_file("res://Sleeping.tscn")
+	if Var.gameWin == true:
+		Func.gobackWin()
+	else:
+		Func.gobackLose()
 	pass
