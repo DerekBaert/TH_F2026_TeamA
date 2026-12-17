@@ -20,3 +20,6 @@ func _physics_process(_delta: float) -> void:
 	if animation.current_animation != "Lifting":
 		animation.play("BuffIdle")
 	$"../Shower/Flower".frame = flowerstage
+	if flowerstage == 5:
+		print("Grown")
+		$"Victory Shine".show()
