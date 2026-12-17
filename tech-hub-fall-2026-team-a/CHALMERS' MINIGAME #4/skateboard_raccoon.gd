@@ -1,12 +1,12 @@
 extends CharacterBody2D
 
-var WIN = false
 @export var SPEED = 400.0
 const JUMP_VELOCITY = -600.0
 signal hit
 
 
 func _ready():
+	Var.gameWin = false
 	$AnimatedSprite2D.play()
 	$AnimatedSprite2D.animation = "roll"
 	await get_tree().create_timer(1).timeout
@@ -33,18 +33,15 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		print("touched teleporter")
 		position = Vector2(70, 199)
 	else:
-		WIN = true
+		Var.gameWin = true
 		hit.emit()
 		print("touched")
 		$AnimatedSprite2D.animation = "Stopped"
-		print(WIN) #victory thingy
+		print(Var.gameWin) #victory thingy
 		while SPEED > 1:
 			SPEED -= 25
 			move_and_slide()
 		SPEED = 0
 
 func _on_timer_timer_ended() -> void:
-	if WIN == true:
-		Func.gobackWin()
-	else:
-		Func.gobackLose()
+	Sig.gameEnd.emit()

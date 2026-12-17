@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://cpx5sget762by" path="res://OceanFloor.png" id="11_72qxr"]
 [ext_resource type="PackedScene" uid="uid://cl2qhnctb75a0" path="res://Shark.tscn" id="12_nqdbh"]
 [ext_resource type="AudioStream" uid="uid://tofygo7ppcga" path="res://Songs, Music and Sound/By Chalmers.mp3" id="13_nqdbh"]
+[ext_resource type="Texture2D" uid="uid://ba6n7o7tk22ds" path="res://Minigames!/ItsAnArrowIDKWhatElseToSay.png" id="15_f2xgn"]
 
 [node name="OceanCleaning" type="Node2D" unique_id=118109291]
 script = ExtResource("1_2o4i8")
@@ -27,12 +28,17 @@ texture = ExtResource("2_i4oik")
 position = Vector2(321, 328)
 
 [node name="Platform3" parent="." unique_id=1346656272 instance=ExtResource("1_8aoa7")]
-position = Vector2(1372, 638)
+position = Vector2(1361, 646)
 scale = Vector2(9.38, 1.34)
 
+[node name="PlatformOfGarbage" type="Sprite2D" parent="Platform3" unique_id=363655077]
+position = Vector2(0.7462616, 0.74627686)
+scale = Vector2(0.0414571, 0.25421262)
+texture = ExtResource("9_7v4ii")
+
 [node name="Platform4" parent="." unique_id=832094600 instance=ExtResource("1_8aoa7")]
-position = Vector2(156, 404)
-scale = Vector2(25.629343, -0.9547833)
+position = Vector2(165, 402.99997)
+scale = Vector2(28.184229, -1.2324423)
 
 [node name="Ground" parent="." unique_id=2128868720 instance=ExtResource("1_8aoa7")]
 position = Vector2(954, 1167.0001)
@@ -40,7 +46,7 @@ scale = Vector2(200.48146, 29.87828)
 
 [node name="Platform5" parent="." unique_id=263492199 instance=ExtResource("1_8aoa7")]
 position = Vector2(956.99994, 722)
-scale = Vector2(10.168486, 28.986483)
+scale = Vector2(11.3284855, 28.607834)
 
 [node name="Platform6" parent="." unique_id=1763075930 instance=ExtResource("1_8aoa7")]
 position = Vector2(-107, 48.000004)
@@ -49,6 +55,25 @@ scale = Vector2(10, 100)
 [node name="Platform7" parent="." unique_id=1346787988 instance=ExtResource("1_8aoa7")]
 position = Vector2(2029, 34.000004)
 scale = Vector2(10, 100)
+
+[node name="Platform" parent="." unique_id=664160875 instance=ExtResource("1_8aoa7")]
+position = Vector2(134.99988, 849)
+scale = Vector2(26.56805, 34.7285)
+
+[node name="TrashPiller" type="Sprite2D" parent="Platform" unique_id=90480942]
+position = Vector2(1.34656, -3.9448862)
+scale = Vector2(0.026675075, 0.016985433)
+texture = ExtResource("10_7v4ii")
+
+[node name="TrashPiller2" type="Sprite2D" parent="Platform" unique_id=1972682052]
+position = Vector2(-4.6296167, -3.6281438)
+scale = Vector2(0.026675075, 0.016985433)
+texture = ExtResource("10_7v4ii")
+
+[node name="TrashPiller3" type="Sprite2D" parent="Platform" unique_id=491007075]
+position = Vector2(6.7374206, -5.3270373)
+scale = Vector2(0.026675075, 0.016985433)
+texture = ExtResource("10_7v4ii")
 
 [node name="Platform8" parent="." unique_id=1051105249 instance=ExtResource("1_8aoa7")]
 position = Vector2(983, -490)
@@ -84,19 +109,14 @@ position = Vector2(1679.9999, 789.99994)
 scale = Vector2(0.775, 0.775)
 acceleration = 30
 
-[node name="PlatformOfGarbage" type="Sprite2D" parent="." unique_id=363655077]
-position = Vector2(1379, 639)
-scale = Vector2(0.38886762, 0.34064493)
-texture = ExtResource("9_7v4ii")
-
 [node name="PlatformOfGarbage2" type="Sprite2D" parent="." unique_id=918952318]
-position = Vector2(193, 454)
+position = Vector2(192, 442)
 scale = Vector2(1, 0.92293066)
 texture = ExtResource("9_7v4ii")
 
 [node name="TrashPiller" type="Sprite2D" parent="." unique_id=2144352691]
-position = Vector2(949, 707.00006)
-scale = Vector2(0.9012236, 0.76803553)
+position = Vector2(948.5, 723.00006)
+scale = Vector2(1.004662, 0.76803553)
 texture = ExtResource("10_7v4ii")
 
 [node name="TrashPiller2" type="Sprite2D" parent="." unique_id=1776963128]
@@ -112,8 +132,20 @@ texture = ExtResource("11_72qxr")
 [node name="backgroundSTREAMPlayer" type="AudioStreamPlayer" parent="." unique_id=369042387]
 stream = ExtResource("13_nqdbh")
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=413605911]
+
+[node name="ItsAnArrowIdkWhatElseToSay" type="Sprite2D" parent="." unique_id=304367511]
+position = Vector2(1476, 280)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("15_f2xgn")
+
+[node name="ItsAnArrowIdkWhatElseToSay" type="Sprite2D" parent="ItsAnArrowIdkWhatElseToSay" unique_id=1996570978]
+position = Vector2(-3216, 1307.9998)
+rotation = 2.3125613
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("15_f2xgn")
+
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("5_i4oik")]
-visible = false
 metadata/_edit_use_anchors_ = true
 
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="TimerEnded"]

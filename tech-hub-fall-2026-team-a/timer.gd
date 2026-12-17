@@ -7,7 +7,7 @@ func _process(_delta: float) -> void:
 	bomb.frame = seconds
 	counter.frame = seconds
 	if Var.gameWin == true:
-		$"Second Timer".wait_time = 0.75
+		$"Second Timer".wait_time = 0.50
 	if seconds < 0:
 		timerEnded.emit()
 	pass

@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://dthjbussdqe0n" path="res://GameOverAssets/Image_11D9738F-6152-4156-B6E5-2031897D032A.png" id="11_tfpya"]
 [ext_resource type="AudioStream" uid="uid://bjjoayb3ye5ey" path="res://Songs, Music and Sound/death-sound-1-fixed-cfurtado10.custom_score.mp3" id="12_2kxuh"]
 [ext_resource type="PackedScene" uid="uid://cnd74rt04n46o" path="res://BackToTitleScreen.tscn" id="14_wkjtq"]
+[ext_resource type="PackedScene" uid="uid://dn0so0b8s8dyl" path="res://UI/scorebar.tscn" id="15_fnw3h"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{
@@ -78,3 +79,10 @@ stream = ExtResource("12_2kxuh")
 [node name="Node2D" parent="." unique_id=1683695346 instance=ExtResource("14_wkjtq")]
 position = Vector2(1720, 924)
 scale = Vector2(3, 3)
+
+[node name="Score" parent="." unique_id=2124105632 instance=ExtResource("15_fnw3h")]
+layout_mode = 1
+offset_left = 590.0
+offset_top = -2.0
+offset_right = 590.0
+offset_bottom = -2.0
