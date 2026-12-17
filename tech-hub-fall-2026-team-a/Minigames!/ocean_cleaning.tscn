@@ -31,8 +31,8 @@ position = Vector2(1372, 638)
 scale = Vector2(9.38, 1.34)
 
 [node name="Platform4" parent="." unique_id=832094600 instance=ExtResource("1_8aoa7")]
-position = Vector2(156, 404)
-scale = Vector2(25.629343, -0.9547833)
+position = Vector2(137, 452)
+scale = Vector2(31.395, 4.4316463)
 
 [node name="Ground" parent="." unique_id=2128868720 instance=ExtResource("1_8aoa7")]
 position = Vector2(954, 1167.0001)
@@ -76,7 +76,7 @@ seconds = 6
 metadata/_edit_use_anchors_ = true
 
 [node name="Shark" parent="." unique_id=587351955 instance=ExtResource("12_nqdbh")]
-position = Vector2(333, 276)
+position = Vector2(335, 297)
 
 [node name="Dolphin" parent="." unique_id=1175374015 instance=ExtResource("6_y5q6t")]
 visible = false
