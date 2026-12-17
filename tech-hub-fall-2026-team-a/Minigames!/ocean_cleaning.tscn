@@ -38,7 +38,7 @@ texture = ExtResource("9_7v4ii")
 
 [node name="Platform4" parent="." unique_id=832094600 instance=ExtResource("1_8aoa7")]
 position = Vector2(137, 452)
-scale = Vector2(31.395, 4.4316463)
+scale = Vector2(31.395, 3.0316463)
 
 [node name="Ground" parent="." unique_id=2128868720 instance=ExtResource("1_8aoa7")]
 position = Vector2(954, 1167.0001)
@@ -101,6 +101,7 @@ seconds = 6
 metadata/_edit_use_anchors_ = true
 
 [node name="Shark" parent="." unique_id=587351955 instance=ExtResource("12_nqdbh")]
+visible = false
 position = Vector2(335, 297)
 
 [node name="Dolphin" parent="." unique_id=1175374015 instance=ExtResource("6_y5q6t")]
@@ -120,7 +121,7 @@ texture = ExtResource("9_7v4ii")
 
 [node name="TrashPiller" type="Sprite2D" parent="." unique_id=2144352691]
 position = Vector2(952, 714)
-scale = Vector2(0.9012236, 0.76803553)
+scale = Vector2(1.1412235, 0.76803553)
 texture = ExtResource("10_7v4ii")
 
 [node name="TrashPiller2" type="Sprite2D" parent="." unique_id=1776963128]
@@ -153,5 +154,6 @@ texture = ExtResource("15_f2xgn")
 metadata/_edit_use_anchors_ = true
 
 [connection signal="timeout" from="Move" to="." method="_on_time_timeout"]
+[connection signal="timerEnded" from="Outscreen/Timer" to="." method="TimerEnded"]
 [connection signal="Win" from="Shark" to="." method="_on_shark_win"]
 [connection signal="Win" from="Dolphin" to="." method="_on_dolphin_win"]
