@@ -234,6 +234,24 @@ animations = [{
 "speed": 0.5
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_pbbx2"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"mouse",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"space",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"wasd",
+"speed": 5.0
+}]
+
 [node name="Sleeping" type="Control" unique_id=407694467]
 layout_mode = 3
 anchors_preset = 15
@@ -260,7 +278,7 @@ offset_right = 289.0
 offset_bottom = 1115.0
 
 [node name="ChangeMinigames" type="Timer" parent="." unique_id=462532374]
-wait_time = 5.0
+wait_time = 6.0
 autostart = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2069843923]
@@ -279,7 +297,7 @@ scale = Vector2(15, 15)
 texture = ExtResource("10_r80wl")
 
 [node name="TransitionTimer" type="Timer" parent="." unique_id=814952979]
-wait_time = 4.0
+wait_time = 5.0
 autostart = true
 
 [node name="Instructions" type="AnimatedSprite2D" parent="." unique_id=667917726]
@@ -288,9 +306,13 @@ scale = Vector2(0.25, 0.25)
 sprite_frames = SubResource("SpriteFrames_wmiy7")
 animation = &"Instructions"
 
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Instructions" unique_id=1463788366]
+sprite_frames = SubResource("SpriteFrames_pbbx2")
+animation = &"space"
+
 [node name="Song Of Garbage" type="AudioStreamPlayer2D" parent="." unique_id=1386274086]
 stream = ExtResource("20_pu5lp")
-volume_db = 1.0
+volume_db = 10.0
 
 [connection signal="timeout" from="ChangeMinigames" to="." method="ChangeMinigames"]
 [connection signal="timeout" from="TransitionTimer" to="." method="TransitionTimer"]
