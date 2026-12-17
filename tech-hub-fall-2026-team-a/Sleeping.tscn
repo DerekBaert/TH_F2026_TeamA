@@ -290,6 +290,7 @@ animation = &"Instructions"
 
 [node name="Song Of Garbage" type="AudioStreamPlayer2D" parent="." unique_id=1386274086]
 stream = ExtResource("20_pu5lp")
+volume_db = 1.0
 
 [connection signal="timeout" from="ChangeMinigames" to="." method="ChangeMinigames"]
 [connection signal="timeout" from="TransitionTimer" to="." method="TransitionTimer"]

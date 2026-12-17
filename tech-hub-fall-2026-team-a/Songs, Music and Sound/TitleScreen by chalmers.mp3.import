@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://chd5raeloc7hb"
+path="res://.godot/imported/TitleScreen by chalmers.mp3-9f6aad033a28004097d262b858a61259.mp3str"
+
+[deps]
+
+source_file="res://Songs, Music and Sound/TitleScreen by chalmers.mp3"
+dest_files=["res://.godot/imported/TitleScreen by chalmers.mp3-9f6aad033a28004097d262b858a61259.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
