@@ -130,11 +130,11 @@ autostart = true
 
 [node name="TickingClock" type="AudioStreamPlayer2D" parent="." unique_id=206160045]
 stream = ExtResource("24_dopch")
-volume_db = 2.0
+volume_db = 15.0
 
 [node name="KABOOM" type="AudioStreamPlayer2D" parent="." unique_id=1008659206]
 stream = ExtResource("25_dopch")
-volume_db = 0.5
+volume_db = 24.0
 bus = &"Sound effects"
 
 [connection signal="timeout" from="Second Timer" to="." method="_on_second_timer_timeout"]
