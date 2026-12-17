@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dmycru5lc1pgj"
+path="res://.godot/imported/Flowersong by chalmers.mp3-e32f787b0d02608e7d8e42d6a868f879.mp3str"
+
+[deps]
+
+source_file="res://Songs, Music and Sound/Flowersong by chalmers.mp3"
+dest_files=["res://.godot/imported/Flowersong by chalmers.mp3-e32f787b0d02608e7d8e42d6a868f879.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
