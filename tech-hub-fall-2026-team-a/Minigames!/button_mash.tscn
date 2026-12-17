@@ -179,7 +179,7 @@ position = Vector2(354.99997, 342)
 scale = Vector2(0.35, 0.35)
 
 [node name="Victory Shine" parent="FlowerRaccoon" unique_id=1925788789 instance=ExtResource("13_lmbpj")]
-position = Vector2(3245.7139, 560)
+position = Vector2(3245.714, 540)
 scale = Vector2(0.85714275, 0.85714275)
 
 [node name="Shower" type="AnimatedSprite2D" parent="." unique_id=932948608]
