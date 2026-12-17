@@ -2,6 +2,9 @@ extends Control
 var points : int = 0
 var pointsmax = 15
 
+func _ready():
+	Var.liftWin = false
+
 func _process(_delta):
 	if Var.canPlay == true:
 		if Input.is_action_just_pressed("jump"):
@@ -19,9 +22,8 @@ func WinCondition():
 
 func timerEnd() -> void:
 	if Var.liftWin == true:
-		Func.gobackWin()
-	else:
-		Func.gobackLose()
+		Var.gameWin = true
+	Sig.gameEnd.emit()
 	pass # Replace with function body.
 
 

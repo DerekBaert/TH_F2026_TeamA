@@ -6,6 +6,7 @@ var SpeedupScore = 0
 var winning = false
 var timeMult = 1
 var Minigame
+var gameWin = false
 
 var canPlay = true
 

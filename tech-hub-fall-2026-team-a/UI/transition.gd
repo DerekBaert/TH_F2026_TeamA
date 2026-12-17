@@ -5,3 +5,10 @@ func _ready() -> void:
 
 func endTransition():
 	$AnimationPlayer.play("MinigameEnd")
+
+func moveGame():
+	if Var.gameWin == true:
+		Func.gobackWin()
+	else:
+		Func.gobackLose()
+	pass
