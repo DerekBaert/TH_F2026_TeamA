@@ -20,7 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://1gemnnav3d0h" path="res://Instructions/Image_EFFB4D48-BD87-4128-9CC1-629C18671143.png" id="18_5ak4j"]
 [ext_resource type="Texture2D" uid="uid://c7unjajuf5ew4" path="res://Instructions/Image_69E3250A-02D2-4D5B-88CE-580C249C4120.png" id="19_g1psk"]
 [ext_resource type="AudioStream" uid="uid://c7wk5esbyg75n" path="res://Songs, Music and Sound/song-of-garbage-sleepy-ver-cfurtado10.custom_score.mp3" id="20_pu5lp"]
-[ext_resource type="Texture2D" uid="uid://dcje6pgkxa1qj" path="res://Instructions/SaveTheAnimals.png" id="20_qanwj"]
+[ext_resource type="Texture2D" uid="uid://yvk22m3jsjvu" path="res://Instructions/SaveTheAnimals.png" id="20_qanwj"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{

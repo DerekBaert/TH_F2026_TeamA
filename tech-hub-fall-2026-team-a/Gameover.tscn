@@ -76,13 +76,13 @@ frame_progress = 1.0
 [node name="GameOver" type="AudioStreamPlayer" parent="." unique_id=1948354149]
 stream = ExtResource("12_2kxuh")
 
-[node name="Node2D" parent="." unique_id=1683695346 instance=ExtResource("14_wkjtq")]
-position = Vector2(1720, 924)
-scale = Vector2(3, 3)
-
 [node name="Score" parent="." unique_id=2124105632 instance=ExtResource("15_fnw3h")]
 layout_mode = 1
 offset_left = 590.0
 offset_top = -2.0
 offset_right = 590.0
 offset_bottom = -2.0
+
+[node name="Node2D" parent="." unique_id=1683695346 instance=ExtResource("14_wkjtq")]
+position = Vector2(1720, 924)
+scale = Vector2(3, 3)
