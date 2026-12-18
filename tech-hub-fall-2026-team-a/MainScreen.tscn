@@ -34,19 +34,18 @@ scale = Vector2(0.15416665, 0.15416667)
 texture = ExtResource("2_i8u74")
 
 [node name="Startbutton" parent="." unique_id=1815976959 instance=ExtResource("3_ih8ls")]
-position = Vector2(1438.0001, 472)
-scale = Vector2(0.7, 0.7)
+position = Vector2(1141, 514)
 
 [node name="ImageAbb2f9f814e1441389e77a92605a836b(1)" type="Sprite2D" parent="." unique_id=1337487032]
-position = Vector2(1185, 277)
+position = Vector2(1194, 205.99997)
 scale = Vector2(0.45376292, 0.44249332)
 texture = ExtResource("4_453mu")
 
 [node name="Controls" parent="." unique_id=118464398 instance=ExtResource("5_b26h7")]
-position = Vector2(1402, 549)
+position = Vector2(1344, 382)
 
 [node name="Credits" parent="." unique_id=2036445328 instance=ExtResource("6_a8wb5")]
-position = Vector2(1406, 635)
+position = Vector2(1366, 522)
 
 [node name="BackgroundTrack" type="AudioStreamPlayer2D" parent="." unique_id=915459116]
 stream = ExtResource("8_6maps")
