@@ -13,12 +13,10 @@ scale = Vector2(0.4837176, 0.43105057)
 animation = &"walk"
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=309136221]
-visible = true
 position = Vector2(0.50000286, 33.5)
 scale = Vector2(0.9688668, 1.1499991)
 shape = SubResource("RectangleShape2D_t8kyd")
 
 [node name="VisibleOnScreenNotifier2D" parent="." index="2" unique_id=1734421362]
-visible = true
 position = Vector2(166, 153)
 rect = Rect2(-300, -199, 270, 168)

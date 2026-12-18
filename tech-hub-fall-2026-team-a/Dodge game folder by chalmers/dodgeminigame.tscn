@@ -6,23 +6,7 @@
 
 [node name="Main microgame" unique_id=1186444040 instance=ExtResource("1_igc17")]
 
-[node name="Mob" parent="." index="0" unique_id=323349407]
-position = Vector2(-115, -524)
-
-[node name="Mob2" parent="." index="1" unique_id=1764495173]
-position = Vector2(-300, -517)
-
-[node name="Mob3" parent="." index="2" unique_id=479433716]
-position = Vector2(116, -524)
-
-[node name="Mob4" parent="." index="3" unique_id=198716036]
-position = Vector2(294, -500)
-
-[node name="Mob5" parent="." index="4" unique_id=870371796 instance=ExtResource("2_nxpny")]
-position = Vector2(11, -491)
-collision_mask = 1
-
-[node name="Timer" parent="Node2D3" parent_id_path=PackedInt32Array(623883196) index="2" unique_id=1075798 instance=ExtResource("3_nxpny")]
+[node name="Node2D3#Timer" parent="." index="2" unique_id=1075798 instance=ExtResource("3_nxpny")]
 offset_left = 172.30634
 offset_top = 1895.0061
 offset_right = 172.30634
@@ -33,4 +17,6 @@ size_flags_vertical = 0
 seconds = 6
 metadata/_edit_use_anchors_ = true
 
-[connection signal="timerEnded" from="Node2D3/Timer" to="." method="_on_timer_timer_ended"]
+[node name="Mob5" parent="." index="3" unique_id=870371796 instance=ExtResource("2_nxpny")]
+position = Vector2(11, -491)
+collision_mask = 1
