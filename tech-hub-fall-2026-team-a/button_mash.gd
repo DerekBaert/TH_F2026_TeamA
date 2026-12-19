@@ -2,15 +2,17 @@ extends Control
 
 var points : int = 0
 var pointsmax = 15
-var win = false
 func _on_button_pressed() -> void:
 	points += 1
 
 func _ready() -> void:
+	Var.gameWin = false
 	Var.canPlay = true
 	$"FlowerRaccoon/Victory Shine".hide()
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
+	if points == pointsmax:
+		Var.gameWin = true
 	pass
 func WinCondition():
 	print("YIPPPEEE")
@@ -18,11 +20,7 @@ func WinCondition():
 
 
 func _on_timer_timer_ended() -> void:
-	if points >= pointsmax and win == false:
-		win = true
-		WinCondition()
-	else:
-		Func.gobackLose()
+	Sig.gameEnd.emit()
 	pass # Replace with function body.
 
 

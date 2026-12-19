@@ -69,7 +69,7 @@ offset_left = 105.0
 offset_top = 917.0
 offset_right = 105.0
 offset_bottom = 917.0
-seconds = 4
+seconds = 5
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Outscreen/Timer" unique_id=1560543478]
 position = Vector2(848.00006, -331)
@@ -80,7 +80,7 @@ animation = &"mash"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=189775607]
 
 [node name="Timer" type="Timer" parent="." unique_id=525498230]
-wait_time = 3.0
+wait_time = 4.0
 autostart = true
 
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="timerEnd"]

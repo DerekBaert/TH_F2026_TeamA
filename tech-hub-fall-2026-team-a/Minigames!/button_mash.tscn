@@ -200,7 +200,6 @@ frame = 4
 frame_progress = 1.0
 
 [node name="Transition" parent="." unique_id=665164855 instance=ExtResource("19_lk6r0")]
-visible = false
 layout_mode = 1
 
 [connection signal="timerEnded" from="Outscreen/Timer" to="." method="_on_timer_timer_ended"]
