@@ -54,3 +54,4 @@ func SpeedUp():
 		Var.SpeedupScore = 0
 		Var.timeMult += 0.1
 		$TransitionPlayer.play("SpeedUp")
+		$"Sound Effects".play()

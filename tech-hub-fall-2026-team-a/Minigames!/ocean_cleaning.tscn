@@ -110,7 +110,7 @@ position = Vector2(295, 294)
 scale = Vector2(0.3, 0.3)
 
 [node name="Player" parent="." unique_id=942199509 instance=ExtResource("2_y5q6t")]
-position = Vector2(1679.9999, 789.99994)
+position = Vector2(1492, 792)
 scale = Vector2(0.775, 0.775)
 acceleration = 30
 

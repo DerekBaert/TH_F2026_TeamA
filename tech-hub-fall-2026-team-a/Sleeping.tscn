@@ -21,6 +21,17 @@
 [ext_resource type="Texture2D" uid="uid://c7unjajuf5ew4" path="res://Instructions/Image_69E3250A-02D2-4D5B-88CE-580C249C4120.png" id="19_g1psk"]
 [ext_resource type="AudioStream" uid="uid://c7wk5esbyg75n" path="res://Songs, Music and Sound/song-of-garbage-sleepy-ver-cfurtado10.custom_score.mp3" id="20_pu5lp"]
 [ext_resource type="Texture2D" uid="uid://yvk22m3jsjvu" path="res://Instructions/SaveTheAnimals.png" id="20_qanwj"]
+[ext_resource type="AudioStream" uid="uid://4rq16elftk54" path="res://Songs, Music and Sound/Speed.mp3" id="22_5ak4j"]
+[ext_resource type="Texture2D" uid="uid://bb1tgym642l0x" path="res://LoadingAnim/Recycle1.png" id="22_da6ut"]
+[ext_resource type="Texture2D" uid="uid://bfd2mgwem42xv" path="res://LoadingAnim/Recycle2.png" id="23_ty6ia"]
+[ext_resource type="Texture2D" uid="uid://7dtuh6dvax8f" path="res://LoadingAnim/Recycle3.png" id="24_sc2vg"]
+[ext_resource type="Texture2D" uid="uid://dpraie2swx1hd" path="res://LoadingAnim/Recycle4.png" id="25_rieo7"]
+[ext_resource type="Texture2D" uid="uid://b5f3718agstiu" path="res://LoadingAnim/Recycle5.png" id="26_k7b3f"]
+[ext_resource type="Texture2D" uid="uid://ctm7y4w617t7t" path="res://LoadingAnim/Recycle6.png" id="27_gmlem"]
+[ext_resource type="Texture2D" uid="uid://4b3vbavc4cpg" path="res://Instructions/Mouse1.png" id="28_k7b3f"]
+[ext_resource type="Texture2D" uid="uid://dunge4epcpxpo" path="res://Instructions/Mouse2.png" id="29_gmlem"]
+[ext_resource type="Texture2D" uid="uid://ce2qhydlwcktl" path="res://Instructions/Space2.png" id="30_vvylu"]
+[ext_resource type="Texture2D" uid="uid://dqwxigbf2xxey" path="res://Instructions/Space1.png" id="31_ucvso"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ryflk"]
 animations = [{
@@ -111,7 +122,7 @@ tracks/2/keys = {
 
 [sub_resource type="Animation" id="Animation_gf185"]
 resource_name = "SpeedUp"
-length = 5.0
+length = 2.1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -119,7 +130,7 @@ tracks/0/path = NodePath("SpeedUp:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.26666668, 1, 1.5),
+"times": PackedFloat32Array(0, 0.26666668, 1.5333333, 2.0333333),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Vector2(662.00006, -148), Vector2(660, 227), Vector2(660, 227), Vector2(660, -157)]
@@ -212,6 +223,93 @@ _data = {
 &"TransitionOut": SubResource("Animation_kthky")
 }
 
+[sub_resource type="Animation" id="Animation_vvylu"]
+resource_name = "Instructions"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("InstructionsPlayer/Loading:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.3666666, 2.3666666),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Instructions:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.4333334, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ucvso"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("InstructionsPlayer/Loading:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Instructions:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sydvi"]
+_data = {
+&"Instructions": SubResource("Animation_vvylu"),
+&"RESET": SubResource("Animation_ucvso")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g1psk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_da6ut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ty6ia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_sc2vg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_rieo7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_k7b3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_gmlem")
+}],
+"loop": 1,
+"name": &"loading",
+"speed": 5.0
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_wmiy7"]
 animations = [{
 "frames": [{
@@ -240,15 +338,27 @@ animations = [{
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pbbx2"]
 animations = [{
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_k7b3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_gmlem")
+}],
 "loop": 1,
 "name": &"mouse",
-"speed": 5.0
+"speed": 2.5
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_vvylu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ucvso")
+}],
 "loop": 1,
 "name": &"space",
-"speed": 5.0
+"speed": 2.5
 }, {
 "frames": [],
 "loop": 1,
@@ -304,6 +414,27 @@ texture = ExtResource("10_r80wl")
 wait_time = 5.0
 autostart = true
 
+[node name="Song Of Garbage" type="AudioStreamPlayer2D" parent="." unique_id=1386274086]
+stream = ExtResource("20_pu5lp")
+volume_db = 10.0
+
+[node name="Sound Effects" type="AudioStreamPlayer2D" parent="." unique_id=1024670543]
+stream = ExtResource("22_5ak4j")
+
+[node name="Win" type="AudioStreamPlayer2D" parent="Sound Effects" unique_id=2143028044]
+
+[node name="InstructionsPlayer" type="AnimationPlayer" parent="." unique_id=1060243531]
+libraries/ = SubResource("AnimationLibrary_sydvi")
+autoplay = &"Instructions"
+
+[node name="Loading" type="AnimatedSprite2D" parent="InstructionsPlayer" unique_id=312615189]
+position = Vector2(1561, 348)
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_g1psk")
+animation = &"loading"
+autoplay = "loading"
+frame_progress = 0.06758627
+
 [node name="Instructions" type="AnimatedSprite2D" parent="." unique_id=667917726]
 position = Vector2(1631, 208)
 scale = Vector2(0.25, 0.25)
@@ -311,13 +442,13 @@ sprite_frames = SubResource("SpriteFrames_wmiy7")
 animation = &"Instructions"
 frame_progress = 0.12749773
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Instructions" unique_id=1463788366]
+[node name="Controls" type="AnimatedSprite2D" parent="Instructions" unique_id=1463788366]
+visible = false
+position = Vector2(-1248, -56)
+scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_pbbx2")
-animation = &"mouse"
-
-[node name="Song Of Garbage" type="AudioStreamPlayer2D" parent="." unique_id=1386274086]
-stream = ExtResource("20_pu5lp")
-volume_db = 10.0
+animation = &"space"
+frame_progress = 0.9958712
 
 [connection signal="timeout" from="ChangeMinigames" to="." method="ChangeMinigames"]
 [connection signal="timeout" from="TransitionTimer" to="." method="TransitionTimer"]
